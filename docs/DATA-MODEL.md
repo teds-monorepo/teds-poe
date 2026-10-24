@@ -16,6 +16,7 @@ type ExchangeCost = {
   id: string;
   name: string; // e.g. "Divine Orb"
   group: string; // one of EXCHANGE_GROUPS; "Other" when missing/unrecognised
+  // "Fragment" (singular) is an alias folded onto "Fragments" — see normalizeExchangeGroup
   cost: number | null; // price in one shared unit; null = not priced yet
 };
 
@@ -213,6 +214,12 @@ group → { name → price } map and is read by `parseExchangeCosts`, which retu
 payload file it is **not** kept in hook state: every row is editable and
 deletable, seeded ones included, so there is no bundled/own split to draw.
 
+The file is a snapshot of the in-game **Currency Exchange gold cost** table
+(poe2db's `Currency_Exchange` page), one entry per market-tradable item across
+all fourteen of its tabs. The seed only ever adds names the browser doesn't
+already have, so re-copying the table in updates the file for a fresh browser
+and leaves an existing one's edited and deleted rows alone.
+
 Each tab's `Export .json` writes its own file back out, so a download can
 replace the file in `public/poe/` as it stands.
 
@@ -263,12 +270,17 @@ rounds that touch it can't be valued. Nothing in the tab assumes a particular
 currency.
 
 The **Exchange Cost tab** splits its list into the buckets in
-`EXCHANGE_GROUPS` — Currency, Fragment, Ritual, Abyss, Other — one sub-tab each.
+`EXCHANGE_GROUPS` — Currency, Essences, Delirium, Breach, Abyss, Atziri's Temple,
+Fragments, Runes, Ritual, Soul Cores, Idols, Uncut Gems, Expedition, Gems — one
+sub-tab each, plus a trailing Other. The fourteen named buckets are the tabs the
+in-game Currency Exchange shows, so a row is filed the way the game files it;
+Other is only the fallback and a fresh seed never writes it.
 `group` is one of those; `normalizeExchangeGroup` folds anything missing or
-unrecognised (an older saved row, a hand-edited file) into "Other". The add form
-writes into the group whose sub-tab is active, and each row's group select moves
-it between buckets. Names stay unique across the whole list, since the trade tabs
-look items up by name regardless of group.
+unrecognised (an older saved row, a hand-edited file) into "Other", and maps the
+one group name an earlier split used — singular "Fragment" — onto "Fragments" so
+a browser seeded before that split keeps its rows in the right tab. The add form
+writes into the group whose sub-tab is active. Names stay unique across the whole
+list, since the trade tabs look items up by name regardless of group.
 
 **A trade group is a chain of trades** through the cost list back to where it
 started — two trades for a Duo group (A → B → A), three for a Triple one
