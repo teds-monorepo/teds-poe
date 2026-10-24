@@ -1,6 +1,6 @@
 'use client';
 
-export default function Modal({ open, title, onClose, children }) {
+export default function Modal({ open, title, onClose, children, wide = false }) {
   if (!open) return null;
   return (
     <div
@@ -9,7 +9,11 @@ export default function Modal({ open, title, onClose, children }) {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="bg-panel border border-border rounded-card w-full max-w-[520px] max-h-[85vh] overflow-y-auto p-5">
+      <div
+        className={`bg-panel border border-border rounded-card w-full max-h-[85vh] p-5 ${
+          wide ? 'max-w-[820px] flex flex-col overflow-hidden' : 'max-w-[520px] overflow-y-auto'
+        }`}
+      >
         <div className="flex justify-between items-center mb-3.5">
           <div className="text-base font-semibold">{title}</div>
           <div

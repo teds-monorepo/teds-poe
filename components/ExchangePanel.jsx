@@ -2,6 +2,7 @@
 
 import { Fragment, useEffect, useState } from 'react';
 import { EmptyState } from '@/components/EmptyState';
+import Modal from './Modal';
 import NumberField from './NumberField';
 import { downloadBlob } from '@/lib/zip';
 import {
@@ -82,25 +83,162 @@ function NameInput({ value, onCommit }) {
 }
 
 /**
- * Picks one item out of the cost list. A group can outlive the item it names —
- * deleting a cost row is allowed — so a name the list no longer has stays
- * selected and is marked rather than silently jumping to another item.
+ * Picks one item out of the cost list, from a dialog rather than a `<select>`.
+ * The list runs to hundreds of entries across fifteen groups, which a native
+ * dropdown answers with one undifferentiated column; the dialog puts the groups
+ * in a sidebar so an item is narrowed to a category first, and adds a filter for
+ * when the name is already known.
+ *
+ * The trigger keeps the dropdown's footprint so the card's grid does not move.
+ * A group can outlive the item it names — deleting a cost row is allowed — so a
+ * name the list no longer has stays selected and is marked rather than silently
+ * jumping to another item.
  */
-function ItemSelect({ value, names, onChange }) {
-  const missing = value && !names.includes(value);
+function ItemSelect({ value, items, onChange }) {
+  const [open, setOpen] = useState(false);
+  const missing = value && !items.some((item) => item.name === value);
+
   return (
-    <select
-      value={value}
-      onChange={(e) => onChange(e.target.value)}
-      className="w-full min-w-0 bg-bg border border-border text-text rounded-lg px-2 py-1.5 text-[12.5px] [color-scheme:dark]"
-    >
-      {missing ? <option value={value}>{value} (not in cost list)</option> : null}
-      {names.map((name) => (
-        <option key={name} value={name}>
-          {name}
-        </option>
-      ))}
-    </select>
+    <>
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        title={missing ? `${value} is not in the cost list` : 'Pick an item'}
+        className={`w-full min-w-0 text-left bg-bg border rounded-lg px-2 py-1.5 text-[12.5px] truncate ${
+          missing ? 'border-red-400/50 text-red-400' : 'border-border text-text hover:border-accent'
+        }`}
+      >
+        {value || 'Pick an item'}
+      </button>
+
+      <ItemPicker
+        open={open}
+        value={value}
+        items={items}
+        onPick={(name) => {
+          onChange(name);
+          setOpen(false);
+        }}
+        onClose={() => setOpen(false)}
+      />
+    </>
+  );
+}
+
+/**
+ * The dialog `ItemSelect` opens: the cost list as a category sidebar beside the
+ * items in the chosen category, with a filter over the whole list.
+ *
+ * The sidebar is the same bucket list the Exchange Cost tab uses, minus the
+ * empty ones — a category with nothing in it has nothing to pick, and showing it
+ * would only cost a click. Counts sit beside each name so the picker agrees with
+ * the cost tab at a glance. A filter matches anywhere in the name and cuts
+ * across categories, so typing is the fast path once the item is known while the
+ * sidebar stays the way to browse.
+ */
+function ItemPicker({ open, value, items, onPick, onClose }) {
+  const [group, setGroup] = useState(null);
+  const [query, setQuery] = useState('');
+
+  // Reset to a clean slate each time the dialog opens, on the group holding the
+  // current pick — so reopening returns you to where that item lives.
+  useEffect(() => {
+    if (!open) return;
+    setQuery('');
+    const found = items.find((item) => item.name === value);
+    setGroup(found ? normalizeExchangeGroup(found.group) : null);
+  }, [open, value, items]);
+
+  // The list is bucketed on every render, so a closed dialog stops here rather
+  // than sorting six hundred items for nothing.
+  if (!open) return null;
+
+  const buckets = EXCHANGE_GROUPS.map((name) => ({
+    name,
+    items: items.filter((item) => normalizeExchangeGroup(item.group) === name),
+  })).filter((bucket) => bucket.items.length > 0);
+
+  const needle = query.trim().toLowerCase();
+  // The category the list is showing — the one clicked, else the first there is.
+  const activeGroup = buckets.some((bucket) => bucket.name === group) ? group : buckets[0]?.name;
+  const shown = needle
+    ? items.filter((item) => item.name.toLowerCase().includes(needle))
+    : (buckets.find((bucket) => bucket.name === activeGroup)?.items ?? []);
+
+  return (
+    <Modal open={open} title="Pick an item" onClose={onClose} wide>
+      <input
+        type="text"
+        autoFocus
+        value={query}
+        placeholder="Filter by name"
+        onChange={(e) => setQuery(e.target.value)}
+        className="bg-bg border border-border text-text px-2.5 py-1.5 rounded-lg text-[13px] mb-3"
+      />
+
+      <div className="flex-1 min-h-0 flex gap-4">
+        <div className="w-44 flex-shrink-0 flex flex-col gap-0.5 overflow-y-auto">
+          {buckets.map((bucket) => {
+            const selected = !needle && bucket.name === activeGroup;
+            return (
+              <button
+                key={bucket.name}
+                type="button"
+                onClick={() => {
+                  setGroup(bucket.name);
+                  setQuery('');
+                }}
+                className={`w-full text-left px-2.5 py-1.5 rounded-[9px] border text-[12.5px] flex items-center justify-between gap-2 ${
+                  selected
+                    ? 'bg-accent/[0.14] border-accent/30 text-text'
+                    : 'border-transparent text-muted hover:text-text hover:bg-panel2'
+                }`}
+              >
+                <span className="min-w-0 truncate">{bucket.name}</span>
+                <span className="text-muted flex-shrink-0">{bucket.items.length}</span>
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="flex-1 min-w-0 overflow-y-auto border-l border-border pl-4">
+          {shown.length === 0 ? (
+            <div className="text-[12.5px] text-muted py-2">No item matches that name.</div>
+          ) : (
+            <div className="flex flex-col gap-0.5">
+              {shown.map((item) => {
+                const picked = item.name === value;
+                return (
+                  <button
+                    key={item.name}
+                    type="button"
+                    onClick={() => onPick(item.name)}
+                    title={item.name}
+                    className={`w-full text-left px-2.5 py-1.5 rounded-[9px] text-[12.5px] flex items-center justify-between gap-3 ${
+                      picked ? 'bg-accent/[0.14] text-text' : 'text-muted hover:text-text hover:bg-panel2'
+                    }`}
+                  >
+                    <span className="min-w-0 flex items-baseline gap-2">
+                      <span className="truncate">{item.name}</span>
+                      {/* A filtered list mixes the groups, so each row says
+                          which one it came from; browsing a group doesn't. */}
+                      {needle ? (
+                        <span className="flex-shrink-0 text-[10.5px] uppercase tracking-wide text-muted">
+                          {normalizeExchangeGroup(item.group)}
+                        </span>
+                      ) : null}
+                    </span>
+                    <span className="flex-shrink-0 font-mono text-[11.5px] text-muted">
+                      {groupNumber(item.cost)}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          )}
+        </div>
+      </div>
+    </Modal>
   );
 }
 
@@ -394,7 +532,7 @@ function RateBox({ itemName, role, value, onCommit }) {
  * The items are held by name so the card can mark one the cost list no longer
  * has rather than dropping the group.
  */
-function ChainCard({ shape, group, costs, names, onUpdate, onRemove }) {
+function ChainCard({ shape, group, costs, onUpdate, onRemove }) {
   const set = (patch) => onUpdate(group.id, patch);
   const { itemFields, rateFields, amountFields, chain } = shape;
 
@@ -447,7 +585,7 @@ function ChainCard({ shape, group, costs, names, onUpdate, onRemove }) {
               {index < itemFields.length - 1 ? (
                 <ItemSelect
                   value={group[got]}
-                  names={names}
+                  items={costs}
                   onChange={(next) => set({ [got]: next })}
                 />
               ) : (
@@ -476,7 +614,7 @@ function ChainCard({ shape, group, costs, names, onUpdate, onRemove }) {
               {index === 0 ? (
                 <ItemSelect
                   value={group[spentItem]}
-                  names={names}
+                  items={costs}
                   onChange={(next) => set({ [spentItem]: next })}
                 />
               ) : (
@@ -605,7 +743,6 @@ function ChainPanel({ shape, costs, groups, onAdd, onUpdate, onRemove }) {
               shape={shape}
               group={group}
               costs={costs}
-              names={names}
               onUpdate={onUpdate}
               onRemove={onRemove}
             />
