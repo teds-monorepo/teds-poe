@@ -13,6 +13,7 @@ import {
   buildExchangeCostMap,
   chainRun,
   exchangeCost,
+  exchangeGroupBuckets,
   formatRate,
   formatRateFixed,
   groupNumber,
@@ -126,6 +127,62 @@ function ItemSelect({ value, items, onChange }) {
 }
 
 /**
+ * The group list the cost tab and the item picker both browse by: one row per
+ * group that has items, with its count. `onPick` gets the group's name; passing
+ * `null` for `active` drops the highlight, which is what the picker does while a
+ * filter is narrowing the list across every group.
+ */
+function GroupSidebar({ buckets, active, onPick }) {
+  return (
+    <div className="w-44 flex-shrink-0 flex flex-col gap-0.5 overflow-y-auto">
+      {buckets.map((bucket) => {
+        const selected = bucket.name === active;
+        return (
+          <button
+            key={bucket.name}
+            type="button"
+            onClick={() => onPick(bucket.name)}
+            className={`w-full text-left px-2.5 py-1.5 rounded-[9px] border text-[12.5px] flex items-center justify-between gap-2 ${
+              selected
+                ? 'bg-accent/[0.14] border-accent/30 text-text'
+                : 'border-transparent text-muted hover:text-text hover:bg-panel2'
+            }`}
+          >
+            <span className="min-w-0 truncate">{bucket.name}</span>
+            <span className="text-muted flex-shrink-0">{bucket.count}</span>
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
+/** The name filter both the tab and the picker put above the list. */
+function CostFilter({ value, onChange, autoFocus = false }) {
+  return (
+    <input
+      type="text"
+      autoFocus={autoFocus}
+      value={value}
+      placeholder="Filter by name"
+      onChange={(e) => onChange(e.target.value)}
+      className="w-full bg-bg border border-border text-text px-2.5 py-1.5 rounded-lg text-[13px]"
+    />
+  );
+}
+
+/**
+ * The cost rows a name filter leaves, matching anywhere in the name and across
+ * every group. Returns null for a blank filter, which tells the caller to show
+ * the active group instead rather than the whole list.
+ */
+function filterCosts(items, query) {
+  const needle = query.trim().toLowerCase();
+  if (!needle) return null;
+  return items.filter((item) => item.name.toLowerCase().includes(needle));
+}
+
+/**
  * The dialog `ItemSelect` opens: the cost list as a category sidebar beside the
  * items in the chosen category, with a filter over the whole list.
  *
@@ -153,53 +210,33 @@ function ItemPicker({ open, value, items, onPick, onClose }) {
   // than sorting six hundred items for nothing.
   if (!open) return null;
 
-  const buckets = EXCHANGE_GROUPS.map((name) => ({
-    name,
-    items: items.filter((item) => normalizeExchangeGroup(item.group) === name),
-  })).filter((bucket) => bucket.items.length > 0);
+  const buckets = exchangeGroupBuckets(items);
 
-  const needle = query.trim().toLowerCase();
+  const filtered = filterCosts(items, query);
+  const needle = filtered !== null;
   // The category the list is showing — the one clicked, else the first there is.
   const activeGroup = buckets.some((bucket) => bucket.name === group) ? group : buckets[0]?.name;
-  const shown = needle
-    ? items.filter((item) => item.name.toLowerCase().includes(needle))
-    : (buckets.find((bucket) => bucket.name === activeGroup)?.items ?? []);
+  const shown = filtered ?? buckets.find((bucket) => bucket.name === activeGroup)?.items ?? [];
 
   return (
     <Modal open={open} title="Pick an item" onClose={onClose} wide>
-      <input
-        type="text"
-        autoFocus
-        value={query}
-        placeholder="Filter by name"
-        onChange={(e) => setQuery(e.target.value)}
-        className="bg-bg border border-border text-text px-2.5 py-1.5 rounded-lg text-[13px] mb-3"
-      />
+      <div className="mb-3">
+        <CostFilter
+          autoFocus
+          value={query}
+          onChange={setQuery}
+        />
+      </div>
 
       <div className="flex-1 min-h-0 flex gap-4">
-        <div className="w-44 flex-shrink-0 flex flex-col gap-0.5 overflow-y-auto">
-          {buckets.map((bucket) => {
-            const selected = !needle && bucket.name === activeGroup;
-            return (
-              <button
-                key={bucket.name}
-                type="button"
-                onClick={() => {
-                  setGroup(bucket.name);
-                  setQuery('');
-                }}
-                className={`w-full text-left px-2.5 py-1.5 rounded-[9px] border text-[12.5px] flex items-center justify-between gap-2 ${
-                  selected
-                    ? 'bg-accent/[0.14] border-accent/30 text-text'
-                    : 'border-transparent text-muted hover:text-text hover:bg-panel2'
-                }`}
-              >
-                <span className="min-w-0 truncate">{bucket.name}</span>
-                <span className="text-muted flex-shrink-0">{bucket.items.length}</span>
-              </button>
-            );
-          })}
-        </div>
+        <GroupSidebar
+          buckets={buckets}
+          active={needle ? null : activeGroup}
+          onPick={(next) => {
+            setGroup(next);
+            setQuery('');
+          }}
+        />
 
         <div className="flex-1 min-w-0 overflow-y-auto border-l border-border pl-4">
           {shown.length === 0 ? (
@@ -246,17 +283,32 @@ function ItemPicker({ open, value, items, onPick, onClose }) {
  * One item and the price the Duo tab compares rates against. Every row is
  * editable and deletable, including the ones the bundled file seeded — the seed
  * only runs once, so removing a seeded item sticks.
+ *
+ * Laid out the way the item picker is: the groups down a sidebar and the rows of
+ * the chosen one beside it, with a name filter over the lot. The list runs to
+ * hundreds of entries, so browsing by group and typing a name both have to work
+ * — a single flat tab row of fifteen pills was neither.
  */
 function ExchangeCostPanel({ costs, onAdd, onUpdate, onRemove }) {
   const [tab, setTab] = useState(EXCHANGE_GROUPS[0]);
+  const [query, setQuery] = useState('');
   const [editingId, setEditingId] = useState(null);
   const [name, setName] = useState('');
   const [costText, setCostText] = useState('');
   const [error, setError] = useState('');
 
-  const activeGroup = EXCHANGE_GROUPS.includes(tab) ? tab : EXCHANGE_GROUPS[0];
-  const items = costs.filter((c) => normalizeExchangeGroup(c.group) === activeGroup);
-  const countIn = (group) => costs.filter((c) => normalizeExchangeGroup(c.group) === group).length;
+  const buckets = exchangeGroupBuckets(costs);
+  // The chosen group, falling back to the first that has rows — a tab whose
+  // group emptied out (its last row deleted) has nothing to show — and to the
+  // first group of all when the list is empty, so the add form still files a
+  // new row somewhere named rather than into "Other".
+  const activeGroup = buckets.some((bucket) => bucket.name === tab)
+    ? tab
+    : buckets[0]?.name ?? EXCHANGE_GROUPS[0];
+
+  const filtered = filterCosts(costs, query);
+  const needle = filtered !== null;
+  const items = filtered ?? buckets.find((bucket) => bucket.name === activeGroup)?.items ?? [];
 
   function add() {
     const value = parseNumberField(costText);
@@ -298,30 +350,6 @@ function ExchangeCostPanel({ costs, onAdd, onUpdate, onRemove }) {
 
   return (
     <>
-      <div className="flex items-center gap-1.5 flex-wrap pb-2.5 mb-3 border-b border-border">
-        {EXCHANGE_GROUPS.map((g) => {
-          const active = g === activeGroup;
-          return (
-            <button
-              key={g}
-              type="button"
-              onClick={() => {
-                setTab(g);
-                setEditingId(null);
-              }}
-              className={`px-3 py-1.5 rounded-lg text-[12.5px] border ${
-                active
-                  ? 'bg-accent/[0.14] border-accent/30 text-text'
-                  : 'border-transparent text-muted hover:text-text hover:bg-panel2'
-              }`}
-            >
-              {g}
-              <span className="text-muted ml-1">({countIn(g)})</span>
-            </button>
-          );
-        })}
-      </div>
-
       <div className="flex justify-between items-center gap-3 flex-wrap mb-2.5">
         <div className="text-[12.5px] text-muted">
           {summarizeExchangeCosts(costs)} — each priced in one shared unit, so only the ratios
@@ -332,102 +360,134 @@ function ExchangeCostPanel({ costs, onAdd, onUpdate, onRemove }) {
         </button>
       </div>
 
-      {items.length === 0 ? (
-        <EmptyState
-          text={
-            costs.length === 0
-              ? `No items yet — add one below, or drop entries into public/poe/${EXCHANGE_COST_FILE}.`
-              : `No ${activeGroup} items — add one below.`
-          }
+      <div className="flex gap-4">
+        <GroupSidebar
+          buckets={buckets}
+          active={needle ? null : activeGroup}
+          onPick={(next) => {
+            setTab(next);
+            setEditingId(null);
+            setQuery('');
+          }}
         />
-      ) : (
-        <div className="flex flex-col gap-2">
-          {items.map((entry) =>
-            editingId === entry.id ? (
-              <div
-                key={entry.id}
-                className="flex items-center gap-2 bg-panel2 border border-border rounded-xl px-3 py-2"
-              >
-                <NameInput value={entry.name} onCommit={(text) => rename(entry, text)} />
-                <NumberField
-                  className="w-28"
-                  align="right"
-                  group
-                  placeholder="cost"
-                  value={entry.cost}
-                  onCommit={(text) => onUpdate(entry.id, { cost: parseNumberField(text) })}
-                />
-                <button onClick={() => setEditingId(null)} className={editBtn}>
-                  Done
-                </button>
-                <div
-                  title="Remove this item"
-                  className={removeBtn}
-                  onClick={() => onRemove(entry.id)}
-                >
-                  ×
-                </div>
-              </div>
-            ) : (
-              <div
-                key={entry.id}
-                className="flex items-center gap-2 bg-panel2 border border-border rounded-xl px-3 py-2"
-              >
-                <span className="flex-1 min-w-0 truncate text-[13px] text-text">{entry.name}</span>
-                <span className="w-28 flex-shrink-0 text-right font-mono text-[12.5px] text-text">
-                  {groupNumber(entry.cost)}
-                </span>
-                <button onClick={() => setEditingId(entry.id)} className={editBtn}>
-                  Edit
-                </button>
-                <div
-                  title="Remove this item"
-                  className={removeBtn}
-                  onClick={() => onRemove(entry.id)}
-                >
-                  ×
-                </div>
-              </div>
-            )
+
+        <div className="flex-1 min-w-0 border-l border-border pl-4">
+          <div className="mb-2.5">
+            <CostFilter value={query} onChange={setQuery} />
+          </div>
+
+          {items.length === 0 ? (
+            <EmptyState
+              text={
+                costs.length === 0
+                  ? `No items yet — add one below, or drop entries into public/poe/${EXCHANGE_COST_FILE}.`
+                  : needle
+                    ? 'No item matches that name.'
+                    : `No ${activeGroup} items — add one below.`
+              }
+            />
+          ) : (
+            <div className="flex flex-col gap-2">
+              {items.map((entry) =>
+                editingId === entry.id ? (
+                  <div
+                    key={entry.id}
+                    className="flex items-center gap-2 bg-panel2 border border-border rounded-xl px-3 py-2"
+                  >
+                    <NameInput value={entry.name} onCommit={(text) => rename(entry, text)} />
+                    <NumberField
+                      className="w-28"
+                      align="right"
+                      group
+                      placeholder="cost"
+                      value={entry.cost}
+                      onCommit={(text) => onUpdate(entry.id, { cost: parseNumberField(text) })}
+                    />
+                    <button onClick={() => setEditingId(null)} className={editBtn}>
+                      Done
+                    </button>
+                    <div
+                      title="Remove this item"
+                      className={removeBtn}
+                      onClick={() => onRemove(entry.id)}
+                    >
+                      ×
+                    </div>
+                  </div>
+                ) : (
+                  <div
+                    key={entry.id}
+                    className="flex items-center gap-2 bg-panel2 border border-border rounded-xl px-3 py-2"
+                  >
+                    <span className="flex-1 min-w-0 flex items-baseline gap-2">
+                      <span className="truncate text-[13px] text-text">{entry.name}</span>
+                      {/* A filtered list mixes the groups, so each row says
+                          which one it came from; browsing a group doesn't. */}
+                      {needle ? (
+                        <span className="flex-shrink-0 text-[10.5px] uppercase tracking-wide text-muted">
+                          {normalizeExchangeGroup(entry.group)}
+                        </span>
+                      ) : null}
+                    </span>
+                    <span className="w-28 flex-shrink-0 text-right font-mono text-[12.5px] text-text">
+                      {groupNumber(entry.cost)}
+                    </span>
+                    <button onClick={() => setEditingId(entry.id)} className={editBtn}>
+                      Edit
+                    </button>
+                    <div
+                      title="Remove this item"
+                      className={removeBtn}
+                      onClick={() => onRemove(entry.id)}
+                    >
+                      ×
+                    </div>
+                  </div>
+                )
+              )}
+            </div>
           )}
+
+          {/* Adding files the new row under the group being browsed — while a
+              filter is on that is whichever group was last picked, not one the
+              filtered rows happen to share. */}
+          <div className="flex items-center gap-2 mt-2.5 bg-panel2 border border-dashed border-border rounded-xl px-3 py-2">
+            <input
+              type="text"
+              value={name}
+              placeholder={`Add to ${activeGroup}`}
+              onChange={(e) => {
+                setName(e.target.value);
+                setError('');
+              }}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter') add();
+              }}
+              className={`flex-1 min-w-0 ${fieldClass}`}
+            />
+            <input
+              type="number"
+              step="any"
+              inputMode="decimal"
+              value={costText}
+              placeholder="cost"
+              onChange={(e) => {
+                setCostText(e.target.value);
+                setError('');
+              }}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter') add();
+              }}
+              className={`w-24 flex-shrink-0 text-right font-mono ${fieldClass}`}
+            />
+            <button onClick={add} className={ghostBtn}>
+              + Add
+            </button>
+          </div>
+
+          {error ? <div className="text-[12.5px] text-red-400 mt-2">{error}</div> : null}
         </div>
-      )}
-
-      <div className="flex items-center gap-2 mt-2.5 bg-panel2 border border-dashed border-border rounded-xl px-3 py-2">
-        <input
-          type="text"
-          value={name}
-          placeholder={`Add to ${activeGroup}`}
-          onChange={(e) => {
-            setName(e.target.value);
-            setError('');
-          }}
-          onKeyDown={(e) => {
-            if (e.key === 'Enter') add();
-          }}
-          className={`flex-1 min-w-0 ${fieldClass}`}
-        />
-        <input
-          type="number"
-          step="any"
-          inputMode="decimal"
-          value={costText}
-          placeholder="cost"
-          onChange={(e) => {
-            setCostText(e.target.value);
-            setError('');
-          }}
-          onKeyDown={(e) => {
-            if (e.key === 'Enter') add();
-          }}
-          className={`w-24 flex-shrink-0 text-right font-mono ${fieldClass}`}
-        />
-        <button onClick={add} className={ghostBtn}>
-          + Add
-        </button>
       </div>
-
-      {error ? <div className="text-[12.5px] text-red-400 mt-2">{error}</div> : null}
     </>
   );
 }
