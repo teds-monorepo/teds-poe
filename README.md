@@ -49,7 +49,9 @@ public/poe/
   poe2-payloads.json      Trade seed
   poe2-group-stats.json   Maker library
   poe2-exchange-cost.json Exchange Cost seed
-  extension/              MV3 extension that runs a Snippet against the trade API
+  extension/              MV3 extension: runs a Snippet against the trade API,
+                          and captures a search run on the trade site for its
+                          popup to copy into a Trade config
 docs/
   DESIGN.md        design tokens — read before touching styles
   DATA-MODEL.md    data shapes, seeds, backup format, Exchange maths

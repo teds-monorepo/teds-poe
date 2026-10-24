@@ -184,8 +184,9 @@ export default function SystemPanel({
           Runner extension
         </div>
         <div className="text-[12.5px] text-muted mb-2.5">
-          Runs a snippet straight from the Snippet dialog instead of a DevTools paste. Chrome or
-          Edge only.
+          Runs a snippet straight from the Snippet dialog instead of a DevTools paste, and keeps the
+          last search you run on the trade site so its payload can be copied out. Chrome or Edge
+          only.
         </div>
 
         <button onClick={downloadExtension} disabled={zipping} className={primaryBtn}>
@@ -214,6 +215,13 @@ export default function SystemPanel({
           <li>
             Reload this tab, then press <span className="text-text">Open With Extensions</span> in a
             Snippet — the search runs and its results open in a new tab.
+          </li>
+          <li>
+            To save a search you built on <span className="text-text">pathofexile.com</span>, run it
+            once with the extension installed, then click the extension icon and press{' '}
+            <span className="text-text">Copy payload</span>. Paste it into{' '}
+            <span className="text-text">+ New config</span> on the Trade tab. It keeps the most
+            recent search only.
           </li>
         </ol>
       </div>

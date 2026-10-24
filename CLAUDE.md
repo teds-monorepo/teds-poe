@@ -50,7 +50,9 @@ lib/
   zip.js           store-only ZIP writer + downloadBlob — no zip dependency
 public/poe/
   poe2-payloads.json, poe2-group-stats.json, poe2-exchange-cost.json
-  extension/       MV3 extension that runs a Snippet against the trade API
+  extension/       MV3 extension: runs a Snippet against the trade API, and
+                   captures a search run on the trade site (trade-hook.js +
+                   trade-bridge.js) for its popup to copy out (popup.*)
                    (the page fetch is CORS-blocked). System tab zips it;
                    the file list is EXTENSION_FILES in lib/poe.js
 docs/
