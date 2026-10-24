@@ -34,7 +34,7 @@ app/
   page.js          `/` — sections in the sub-sidebar, panel in the content pane
   actions.js       server action: poe2 league list + stat texts (see lib/poe.js)
 components/
-  SubSidebar.js    SubSidebar / SubItem / SubAction / ContentPane shell
+  SubSidebar.js    SubSidebar / SubItem / ContentPane shell
   Modal.js         shared modal wrapper — reuse it for any new dialog
   EmptyState.js    empty-list text
   TradePanel.jsx   saved configs, stat-filter editor, console snippet
