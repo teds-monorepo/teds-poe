@@ -1925,5 +1925,328 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "Tower Shield": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "armour.towershield"
+            }
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 180
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3484657501",
+              "value": {
+                "min": 249
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1062208444",
+              "value": {
+                "min": 101
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2481353198",
+              "value": {
+                "min": 25
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2881298780",
+              "value": {
+                "min": 126.5
+              },
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          },
+          "disabled": true
+        },
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 160
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3484657501",
+              "value": {
+                "min": 222
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1062208444",
+              "value": {
+                "min": 92
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2481353198",
+              "value": {
+                "min": 20
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2881298780",
+              "value": {
+                "min": 81
+              },
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          },
+          "disabled": true
+        },
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 31
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 41
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 41
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 41
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 24
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -35
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_915769802",
+              "value": {
+                "min": 254
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3771516363",
+              "value": {
+                "min": 8
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4095671657",
+              "value": {
+                "min": 3
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3676141501",
+              "value": {
+                "min": 3
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1011760251",
+              "value": {
+                "min": 3
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1301765461",
+              "value": {
+                "min": 3
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1978899297",
+              "value": {
+                "min": 2
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3362812763",
+              "value": {
+                "min": 44
+              },
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          },
+          "disabled": true
+        },
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 28
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 36
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 36
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 36
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 20
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -30
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_915769802",
+              "value": {
+                "min": 207
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3771516363",
+              "value": {
+                "min": 7
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4095671657",
+              "value": {
+                "min": 2
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3676141501",
+              "value": {
+                "min": 2
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1011760251",
+              "value": {
+                "min": 2
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1301765461",
+              "value": {
+                "min": 2
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1978899297",
+              "value": {
+                "min": 1
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3362812763",
+              "value": {
+                "min": 38
+              },
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          },
+          "disabled": true
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
   }
 }
