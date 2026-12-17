@@ -6,14 +6,28 @@ import { usePoeData } from '@/lib/usePoeData';
 import { FALLBACK_LEAGUES, extractStatFilters } from '@/lib/poe';
 import TradePanel from '@/components/TradePanel';
 import MakerPanel from '@/components/MakerPanel';
+import EnchantNotablePanel from '@/components/EnchantNotablePanel';
+import SkillGemPanel from '@/components/SkillGemPanel';
 import ExchangePanel from '@/components/ExchangePanel';
 import LeaguePanel from '@/components/LeaguePanel';
 import SystemPanel from '@/components/SystemPanel';
-import { fetchPoe2Leagues, fetchStatTexts } from './actions';
+import { getPoe2Leagues, getStatTexts } from '@/lib/poeClientApi';
 
 const SECTIONS = [
   { id: 'trade', label: 'Trade', desc: 'Saved trade searches', icon: '⇄' },
   { id: 'maker', label: 'Maker', desc: 'Merge stat groups into a search', icon: '⊕' },
+  {
+    id: 'enchant-notable',
+    label: 'Enchant Notable',
+    desc: 'Combine notable enchants into one count group',
+    icon: '✦',
+  },
+  {
+    id: 'skill-gem',
+    label: 'Skill Gem',
+    desc: 'Build skill gem level, quality and socket filters',
+    icon: '◈',
+  },
   { id: 'exchange', label: 'Exchange', desc: 'Cost list, duo and triple cycles', icon: '⇅' },
   { id: 'league', label: 'League', desc: 'Trade league', icon: '◍' },
   { id: 'system', label: 'System', desc: 'Export / import data', icon: '⛁' },
@@ -63,7 +77,7 @@ export default function PoePage() {
 
   const refreshLeagues = useCallback(async () => {
     setRefreshing(true);
-    const res = await fetchPoe2Leagues();
+    const res = await getPoe2Leagues();
     if (res.ok) {
       setLeagues(res.leagues);
       setLeagueError('');
@@ -97,7 +111,7 @@ export default function PoePage() {
     }
     if (wanted.length === 0) return;
 
-    fetchStatTexts(wanted).then((res) => {
+    getStatTexts(wanted).then((res) => {
       if (res.ok) {
         setStatTexts((prev) => ({ ...prev, ...res.texts }));
       } else {
@@ -133,7 +147,10 @@ export default function PoePage() {
             <div className="text-[12.5px] text-muted mt-0.5">
               {active.id === 'league'
                 ? `Selected: ${poeLeague}`
-                : active.id === 'trade' || active.id === 'maker'
+                : active.id === 'trade' ||
+                    active.id === 'maker' ||
+                    active.id === 'enchant-notable' ||
+                    active.id === 'skill-gem'
                   ? `${active.desc} — run against ${poeLeague}`
                   : active.desc}
             </div>
@@ -161,6 +178,14 @@ export default function PoePage() {
               onRemoveGroup={removeMakerGroup}
               onAddConfig={addTradeConfig}
             />
+          )}
+
+          {activeId === 'enchant-notable' && (
+            <EnchantNotablePanel league={poeLeague} onAddConfig={addTradeConfig} />
+          )}
+
+          {activeId === 'skill-gem' && (
+            <SkillGemPanel league={poeLeague} onAddConfig={addTradeConfig} />
           )}
 
           {activeId === 'exchange' && (

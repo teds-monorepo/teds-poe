@@ -1,13 +1,36 @@
 {
-  "[Prefix] Gloves and Boots T1": {
+  "[Prefix] Gloves T1": {
     "query": {
       "status": {
         "option": "securable"
       },
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "armour.gloves"
+            }
+          }
+        }
+      },
       "stats": [
         {
-          "type": "and",
+          "type": "count",
           "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 140
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 105
+              },
+              "disabled": false
+            },
             {
               "id": "explicit.stat_3484657501",
               "value": {
@@ -23,13 +46,93 @@
               "disabled": false
             },
             {
-              "id": "explicit.stat_3299347043",
+              "id": "explicit.stat_53045048",
               "value": {
-                "min": 120
+                "min": 147
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_124859000",
+              "value": {
+                "min": 92
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4052037485",
+              "value": {
+                "min": 48
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4015621042",
+              "value": {
+                "min": 92
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2451402625",
+              "value": {
+                "min": 92
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3321629045",
+              "value": {
+                "min": 92
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1999113824",
+              "value": {
+                "min": 92
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_803737631",
+              "value": {
+                "min": 451
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3032590688",
+              "value": {
+                "min": 17
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1573130764",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4067062424",
+              "value": {
+                "min": 26.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1754445556",
+              "value": {
+                "min": 30.5
               },
               "disabled": false
             }
-          ]
+          ],
+          "value": {
+            "min": 1
+          }
         }
       ]
     },
@@ -37,15 +140,186 @@
       "price": "asc"
     }
   },
-  "[Prefix] Gloves and Boots T2": {
+  "[Prefix] Gloves T2": {
     "query": {
       "status": {
         "option": "securable"
       },
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "armour.gloves"
+            }
+          }
+        }
+      },
       "stats": [
         {
-          "type": "and",
+          "type": "count",
           "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 120
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 90
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3484657501",
+              "value": {
+                "min": 128
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1062208444",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_53045048",
+              "value": {
+                "min": 117
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_124859000",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4052037485",
+              "value": {
+                "min": 42
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4015621042",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2451402625",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3321629045",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1999113824",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_803737631",
+              "value": {
+                "min": 347
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3032590688",
+              "value": {
+                "min": 14
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1573130764",
+              "value": {
+                "min": 26.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4067062424",
+              "value": {
+                "min": 20.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1754445556",
+              "value": {
+                "min": 24.5
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Prefix] Boots T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "armour.boots"
+            }
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_2250533757",
+              "value": {
+                "min": 35
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 140
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 105
+              },
+              "disabled": false
+            },
             {
               "id": "explicit.stat_3484657501",
               "value": {
@@ -61,13 +335,185 @@
               "disabled": false
             },
             {
+              "id": "explicit.stat_53045048",
+              "value": {
+                "min": 147
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_124859000",
+              "value": {
+                "min": 92
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4052037485",
+              "value": {
+                "min": 48
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4015621042",
+              "value": {
+                "min": 92
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2451402625",
+              "value": {
+                "min": 92
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3321629045",
+              "value": {
+                "min": 92
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1999113824",
+              "value": {
+                "min": 92
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_915769802",
+              "value": {
+                "min": 95
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Prefix] Boots T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "armour.boots"
+            }
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_2250533757",
+              "value": {
+                "min": 30
+              },
+              "disabled": false
+            },
+            {
               "id": "explicit.stat_3299347043",
               "value": {
                 "min": 120
               },
               "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 90
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3484657501",
+              "value": {
+                "min": 128
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1062208444",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_53045048",
+              "value": {
+                "min": 117
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_124859000",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4052037485",
+              "value": {
+                "min": 42
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4015621042",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2451402625",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3321629045",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1999113824",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_915769802",
+              "value": {
+                "min": 64
+              },
+              "disabled": false
             }
-          ]
+          ],
+          "value": {
+            "min": 1
+          }
         }
       ]
     },
@@ -75,28 +521,47 @@
       "price": "asc"
     }
   },
-  "[Prefix] Add Damage to Attacks": {
+  "[Prefix] Add Damage to Attacks T1": {
     "query": {
       "status": {
         "option": "securable"
       },
       "stats": [
         {
+          "type": "count",
           "filters": [
             {
-              "id": "explicit.stat_3032590688"
+              "id": "explicit.stat_3032590688",
+              "value": {
+                "min": 17
+              },
+              "disabled": false
             },
             {
-              "id": "explicit.stat_1754445556"
+              "id": "explicit.stat_1754445556",
+              "value": {
+                "min": 30.5
+              },
+              "disabled": false
             },
             {
-              "id": "explicit.stat_4067062424"
+              "id": "explicit.stat_4067062424",
+              "value": {
+                "min": 26.5
+              },
+              "disabled": false
             },
             {
-              "id": "explicit.stat_1573130764"
+              "id": "explicit.stat_1573130764",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
             }
           ],
-          "type": "and"
+          "value": {
+            "min": 1
+          }
         }
       ]
     },
@@ -104,28 +569,239 @@
       "price": "asc"
     }
   },
-  "[Prefix] Add damage": {
+  "[Prefix] Add Damage to Attacks T2": {
     "query": {
       "status": {
         "option": "securable"
       },
       "stats": [
         {
+          "type": "count",
           "filters": [
             {
-              "id": "explicit.stat_1940865751"
+              "id": "explicit.stat_3032590688",
+              "value": {
+                "min": 14
+              },
+              "disabled": false
             },
             {
-              "id": "explicit.stat_3336890334"
+              "id": "explicit.stat_1754445556",
+              "value": {
+                "min": 24.5
+              },
+              "disabled": false
             },
             {
-              "id": "explicit.stat_709508406"
+              "id": "explicit.stat_4067062424",
+              "value": {
+                "min": 20.5
+              },
+              "disabled": false
             },
             {
-              "id": "explicit.stat_1037193709"
+              "id": "explicit.stat_1573130764",
+              "value": {
+                "min": 26.5
+              },
+              "disabled": false
             }
           ],
-          "type": "and"
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Prefix] Add Damage (1H/Bow) T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_1940865751",
+              "value": {
+                "min": 35
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3336890334",
+              "value": {
+                "min": 101.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_709508406",
+              "value": {
+                "min": 110.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1037193709",
+              "value": {
+                "min": 91
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Prefix] Add Damage (1H/Bow) T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_1940865751",
+              "value": {
+                "min": 28.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3336890334",
+              "value": {
+                "min": 79
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_709508406",
+              "value": {
+                "min": 81.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1037193709",
+              "value": {
+                "min": 69
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Prefix] Add Damage (2H) T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_1940865751",
+              "value": {
+                "min": 46
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3336890334",
+              "value": {
+                "min": 142
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_709508406",
+              "value": {
+                "min": 155
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1037193709",
+              "value": {
+                "min": 128
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Prefix] Add Damage (2H) T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_1940865751",
+              "value": {
+                "min": 36.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3336890334",
+              "value": {
+                "min": 110
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_709508406",
+              "value": {
+                "min": 117.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1037193709",
+              "value": {
+                "min": 96
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
         }
       ]
     },
@@ -273,6 +949,545 @@
                 "min": 13
               },
               "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Implicit] Ring Base": {
+    "query": {
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "accessory.ring"
+            }
+          }
+        }
+      },
+      "stats": [
+        {
+          "filters": [],
+          "type": "and"
+        },
+        {
+          "filters": [
+            {
+              "id": "implicit.stat_4220027924"
+            },
+            {
+              "id": "implicit.stat_1671376347"
+            },
+            {
+              "id": "implicit.stat_3372524247"
+            },
+            {
+              "id": "implicit.stat_2923486259"
+            },
+            {
+              "id": "implicit.stat_2901986750"
+            }
+          ],
+          "type": "count",
+          "value": {
+            "min": 1
+          }
+        }
+      ],
+      "status": {
+        "option": "securable"
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Implicit] Tablet": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "map.tablet"
+            }
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "implicit.stat_4041853756"
+            },
+            {
+              "id": "implicit.stat_2219129443"
+            },
+            {
+              "id": "implicit.stat_3879011313"
+            },
+            {
+              "id": "implicit.stat_3376302538"
+            },
+            {
+              "id": "implicit.stat_3166002380"
+            },
+            {
+              "id": "implicit.stat_1714888636"
+            },
+            {
+              "id": "implicit.stat_2369421690"
+            },
+            {
+              "id": "implicit.stat_3035440454"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Prefix] Tablet": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "map.tablet"
+            }
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_2065500219"
+            },
+            {
+              "id": "explicit.stat_2306002879"
+            },
+            {
+              "id": "explicit.stat_2017682521"
+            },
+            {
+              "id": "explicit.stat_3873704640"
+            },
+            {
+              "id": "explicit.stat_3793155082"
+            },
+            {
+              "id": "explicit.stat_4142653832"
+            },
+            {
+              "id": "explicit.stat_1276056105"
+            },
+            {
+              "id": "explicit.stat_57434274"
+            },
+            {
+              "id": "explicit.stat_231864447"
+            },
+            {
+              "id": "explicit.stat_395808938"
+            },
+            {
+              "id": "explicit.stat_358129101"
+            },
+            {
+              "id": "explicit.stat_3550168289"
+            },
+            {
+              "id": "explicit.stat_2839545956"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Suffix] Tablet": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "map.tablet"
+            }
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_2777224821"
+            },
+            {
+              "id": "explicit.stat_689816330"
+            },
+            {
+              "id": "explicit.stat_1468737867"
+            },
+            {
+              "id": "explicit.stat_4279535856"
+            },
+            {
+              "id": "explicit.stat_3240183538"
+            },
+            {
+              "id": "explicit.stat_1825943485"
+            },
+            {
+              "id": "explicit.stat_3815617979"
+            },
+            {
+              "id": "explicit.stat_1352729973"
+            },
+            {
+              "id": "explicit.stat_267210597"
+            },
+            {
+              "id": "explicit.stat_588512487"
+            },
+            {
+              "id": "explicit.stat_3371085671"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Pseudo] Resistance": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_total_cold_resistance"
+            },
+            {
+              "id": "pseudo.pseudo_total_fire_resistance"
+            },
+            {
+              "id": "pseudo.pseudo_total_lightning_resistance"
+            },
+            {
+              "id": "pseudo.pseudo_total_elemental_resistance"
+            },
+            {
+              "id": "pseudo.pseudo_total_chaos_resistance"
+            },
+            {
+              "id": "pseudo.pseudo_total_resistance"
+            },
+            {
+              "id": "pseudo.pseudo_count_resistances"
+            },
+            {
+              "id": "pseudo.pseudo_count_elemental_resistances"
+            },
+            {
+              "id": "pseudo.pseudo_total_all_elemental_resistances"
+            }
+          ]
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Pseudo] Modifier": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_number_of_prefix_mods"
+            },
+            {
+              "id": "pseudo.pseudo_number_of_suffix_mods"
+            },
+            {
+              "id": "pseudo.pseudo_number_of_affix_mods"
+            },
+            {
+              "id": "pseudo.pseudo_number_of_empty_prefix_mods"
+            },
+            {
+              "id": "pseudo.pseudo_number_of_empty_suffix_mods"
+            },
+            {
+              "id": "pseudo.pseudo_number_of_empty_affix_mods"
+            },
+            {
+              "id": "pseudo.pseudo_number_of_desecrated_prefix_mods"
+            },
+            {
+              "id": "pseudo.pseudo_number_of_desecrated_suffix_mods"
+            },
+            {
+              "id": "pseudo.pseudo_number_of_desecrated_mods"
+            },
+            {
+              "id": "pseudo.pseudo_number_of_unrevealed_prefix_mods"
+            },
+            {
+              "id": "pseudo.pseudo_number_of_unrevealed_suffix_mods"
+            },
+            {
+              "id": "pseudo.pseudo_number_of_unrevealed_mods"
+            },
+            {
+              "id": "pseudo.pseudo_number_of_fractured_mods"
+            },
+            {
+              "id": "pseudo.pseudo_number_of_crafted_mods"
+            },
+            {
+              "id": "pseudo.pseudo_number_of_implicit_mods"
+            },
+            {
+              "id": "pseudo.pseudo_number_of_enchant_mods"
+            }
+          ]
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Enchant] Notable - Minion": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|31826"
+            },
+            {
+              "id": "enchant.stat_2954116742|49088"
+            },
+            {
+              "id": "enchant.stat_2954116742|20388"
+            },
+            {
+              "id": "enchant.stat_2954116742|31129"
+            },
+            {
+              "id": "enchant.stat_2954116742|14945"
+            },
+            {
+              "id": "enchant.stat_2954116742|34553"
+            },
+            {
+              "id": "enchant.stat_2954116742|8397"
+            },
+            {
+              "id": "enchant.stat_2954116742|41905"
+            },
+            {
+              "id": "enchant.stat_2954116742|55375"
+            },
+            {
+              "id": "enchant.stat_2954116742|17229"
+            },
+            {
+              "id": "enchant.stat_2954116742|48565"
+            },
+            {
+              "id": "enchant.stat_2954116742|30523"
+            },
+            {
+              "id": "enchant.stat_2954116742|38972"
+            },
+            {
+              "id": "enchant.stat_2954116742|59541"
+            },
+            {
+              "id": "enchant.stat_2954116742|36507"
+            },
+            {
+              "id": "enchant.stat_2954116742|42660"
+            },
+            {
+              "id": "enchant.stat_2954116742|62887"
+            },
+            {
+              "id": "enchant.stat_2954116742|27009"
+            },
+            {
+              "id": "enchant.stat_2954116742|61026"
+            },
+            {
+              "id": "enchant.stat_2954116742|35560"
+            },
+            {
+              "id": "enchant.stat_2954116742|23078"
+            },
+            {
+              "id": "enchant.stat_2954116742|11376"
+            },
+            {
+              "id": "enchant.stat_2954116742|20558"
+            },
+            {
+              "id": "enchant.stat_2954116742|30720"
+            },
+            {
+              "id": "enchant.stat_2954116742|47420"
+            },
+            {
+              "id": "enchant.stat_2954116742|46365"
+            },
+            {
+              "id": "enchant.stat_2954116742|31175"
+            },
+            {
+              "id": "enchant.stat_2954116742|21784"
+            },
+            {
+              "id": "enchant.stat_2954116742|21164"
+            },
+            {
+              "id": "enchant.stat_2954116742|55180"
+            },
+            {
+              "id": "enchant.stat_2954116742|8957"
+            },
+            {
+              "id": "enchant.stat_2954116742|19644"
+            },
+            {
+              "id": "enchant.stat_2954116742|33240"
+            },
+            {
+              "id": "enchant.stat_2954116742|27779"
+            },
+            {
+              "id": "enchant.stat_2954116742|21251"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Enchant] Notable - Companion": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|1448"
+            },
+            {
+              "id": "enchant.stat_2954116742|32655"
+            },
+            {
+              "id": "enchant.stat_2954116742|5191"
+            },
+            {
+              "id": "enchant.stat_2954116742|34478"
+            },
+            {
+              "id": "enchant.stat_2954116742|47853"
+            },
+            {
+              "id": "enchant.stat_2954116742|47088"
+            },
+            {
+              "id": "enchant.stat_2954116742|52568"
+            },
+            {
+              "id": "enchant.stat_2954116742|33585"
+            },
+            {
+              "id": "enchant.stat_2954116742|31129"
+            },
+            {
+              "id": "enchant.stat_2954116742|37266"
+            },
+            {
+              "id": "enchant.stat_2954116742|8791"
+            },
+            {
+              "id": "enchant.stat_2954116742|17600"
+            },
+            {
+              "id": "enchant.stat_2954116742|16150"
+            },
+            {
+              "id": "enchant.stat_2954116742|60992"
+            },
+            {
+              "id": "enchant.stat_2954116742|32799"
+            },
+            {
+              "id": "enchant.stat_2954116742|712"
+            },
+            {
+              "id": "enchant.stat_2954116742|55450"
+            },
+            {
+              "id": "enchant.stat_2954116742|10315"
             }
           ],
           "value": {

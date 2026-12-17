@@ -1,0 +1,7146 @@
+{
+  "Minion": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|20558"
+            },
+            {
+              "id": "enchant.stat_2954116742|49088"
+            },
+            {
+              "id": "enchant.stat_2954116742|35560"
+            },
+            {
+              "id": "enchant.stat_2954116742|48565"
+            },
+            {
+              "id": "enchant.stat_2954116742|42660"
+            },
+            {
+              "id": "enchant.stat_2954116742|61026"
+            },
+            {
+              "id": "enchant.stat_2954116742|30523"
+            },
+            {
+              "id": "enchant.stat_2954116742|34553"
+            },
+            {
+              "id": "enchant.stat_2954116742|8397"
+            },
+            {
+              "id": "enchant.stat_2954116742|30720"
+            },
+            {
+              "id": "enchant.stat_2954116742|47420"
+            },
+            {
+              "id": "enchant.stat_2954116742|21164"
+            },
+            {
+              "id": "enchant.stat_2954116742|46365"
+            },
+            {
+              "id": "enchant.stat_2954116742|41905"
+            },
+            {
+              "id": "enchant.stat_2954116742|31175"
+            },
+            {
+              "id": "enchant.stat_2954116742|14945"
+            },
+            {
+              "id": "enchant.stat_2954116742|23078"
+            },
+            {
+              "id": "enchant.stat_2954116742|19644"
+            },
+            {
+              "id": "enchant.stat_2954116742|55375"
+            },
+            {
+              "id": "enchant.stat_2954116742|31129"
+            },
+            {
+              "id": "enchant.stat_2954116742|62887"
+            },
+            {
+              "id": "enchant.stat_2954116742|31826"
+            },
+            {
+              "id": "enchant.stat_2954116742|33240"
+            },
+            {
+              "id": "enchant.stat_2954116742|27779"
+            },
+            {
+              "id": "enchant.stat_2954116742|27009"
+            },
+            {
+              "id": "enchant.stat_2954116742|11376"
+            },
+            {
+              "id": "enchant.stat_2954116742|59541"
+            },
+            {
+              "id": "enchant.stat_2954116742|21784"
+            },
+            {
+              "id": "enchant.stat_2954116742|20388"
+            },
+            {
+              "id": "enchant.stat_2954116742|55180"
+            },
+            {
+              "id": "enchant.stat_2954116742|21251"
+            },
+            {
+              "id": "enchant.stat_2954116742|38972"
+            },
+            {
+              "id": "enchant.stat_2954116742|8957"
+            },
+            {
+              "id": "enchant.stat_2954116742|17229"
+            },
+            {
+              "id": "enchant.stat_2954116742|36507"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Companion": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|712"
+            },
+            {
+              "id": "enchant.stat_2954116742|1448"
+            },
+            {
+              "id": "enchant.stat_2954116742|47853"
+            },
+            {
+              "id": "enchant.stat_2954116742|52568"
+            },
+            {
+              "id": "enchant.stat_2954116742|34478"
+            },
+            {
+              "id": "enchant.stat_2954116742|5191"
+            },
+            {
+              "id": "enchant.stat_2954116742|17600"
+            },
+            {
+              "id": "enchant.stat_2954116742|32799"
+            },
+            {
+              "id": "enchant.stat_2954116742|10315"
+            },
+            {
+              "id": "enchant.stat_2954116742|32655"
+            },
+            {
+              "id": "enchant.stat_2954116742|16150"
+            },
+            {
+              "id": "enchant.stat_2954116742|31129"
+            },
+            {
+              "id": "enchant.stat_2954116742|37266"
+            },
+            {
+              "id": "enchant.stat_2954116742|60992"
+            },
+            {
+              "id": "enchant.stat_2954116742|55450"
+            },
+            {
+              "id": "enchant.stat_2954116742|47088"
+            },
+            {
+              "id": "enchant.stat_2954116742|8791"
+            },
+            {
+              "id": "enchant.stat_2954116742|33585"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Energy Shield": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|7338"
+            },
+            {
+              "id": "enchant.stat_2954116742|5728"
+            },
+            {
+              "id": "enchant.stat_2954116742|2226"
+            },
+            {
+              "id": "enchant.stat_2954116742|42045"
+            },
+            {
+              "id": "enchant.stat_2954116742|12661"
+            },
+            {
+              "id": "enchant.stat_2954116742|50062"
+            },
+            {
+              "id": "enchant.stat_2954116742|15825"
+            },
+            {
+              "id": "enchant.stat_2954116742|32799"
+            },
+            {
+              "id": "enchant.stat_2954116742|32664"
+            },
+            {
+              "id": "enchant.stat_2954116742|21213"
+            },
+            {
+              "id": "enchant.stat_2954116742|45751"
+            },
+            {
+              "id": "enchant.stat_2954116742|34617"
+            },
+            {
+              "id": "enchant.stat_2954116742|36623"
+            },
+            {
+              "id": "enchant.stat_2954116742|56776"
+            },
+            {
+              "id": "enchant.stat_2954116742|6133"
+            },
+            {
+              "id": "enchant.stat_2954116742|4931"
+            },
+            {
+              "id": "enchant.stat_2954116742|58894"
+            },
+            {
+              "id": "enchant.stat_2954116742|11838"
+            },
+            {
+              "id": "enchant.stat_2954116742|3894"
+            },
+            {
+              "id": "enchant.stat_2954116742|43633"
+            },
+            {
+              "id": "enchant.stat_2954116742|34541"
+            },
+            {
+              "id": "enchant.stat_2954116742|44299"
+            },
+            {
+              "id": "enchant.stat_2954116742|42077"
+            },
+            {
+              "id": "enchant.stat_2954116742|52191"
+            },
+            {
+              "id": "enchant.stat_2954116742|59214"
+            },
+            {
+              "id": "enchant.stat_2954116742|49356"
+            },
+            {
+              "id": "enchant.stat_2954116742|59657"
+            },
+            {
+              "id": "enchant.stat_2954116742|21164"
+            },
+            {
+              "id": "enchant.stat_2954116742|23940"
+            },
+            {
+              "id": "enchant.stat_2954116742|23939"
+            },
+            {
+              "id": "enchant.stat_2954116742|34531"
+            },
+            {
+              "id": "enchant.stat_2954116742|27491"
+            },
+            {
+              "id": "enchant.stat_2954116742|4031"
+            },
+            {
+              "id": "enchant.stat_2954116742|1823"
+            },
+            {
+              "id": "enchant.stat_2954116742|19156"
+            },
+            {
+              "id": "enchant.stat_2954116742|51871"
+            },
+            {
+              "id": "enchant.stat_2954116742|30562"
+            },
+            {
+              "id": "enchant.stat_2954116742|116"
+            },
+            {
+              "id": "enchant.stat_2954116742|48649"
+            },
+            {
+              "id": "enchant.stat_2954116742|31724"
+            },
+            {
+              "id": "enchant.stat_2954116742|3215"
+            },
+            {
+              "id": "enchant.stat_2954116742|9652"
+            },
+            {
+              "id": "enchant.stat_2954116742|64770"
+            },
+            {
+              "id": "enchant.stat_2954116742|34316"
+            },
+            {
+              "id": "enchant.stat_2954116742|62230"
+            },
+            {
+              "id": "enchant.stat_2954116742|40325"
+            },
+            {
+              "id": "enchant.stat_2954116742|18959"
+            },
+            {
+              "id": "enchant.stat_2954116742|60619"
+            },
+            {
+              "id": "enchant.stat_2954116742|44917"
+            },
+            {
+              "id": "enchant.stat_2954116742|13457"
+            },
+            {
+              "id": "enchant.stat_2954116742|53941"
+            },
+            {
+              "id": "enchant.stat_2954116742|5335"
+            },
+            {
+              "id": "enchant.stat_2954116742|51169"
+            },
+            {
+              "id": "enchant.stat_2954116742|34324"
+            },
+            {
+              "id": "enchant.stat_2954116742|36808"
+            },
+            {
+              "id": "enchant.stat_2954116742|1546"
+            },
+            {
+              "id": "enchant.stat_2954116742|2138"
+            },
+            {
+              "id": "enchant.stat_2954116742|1603"
+            },
+            {
+              "id": "enchant.stat_2954116742|55193"
+            },
+            {
+              "id": "enchant.stat_2954116742|52971"
+            },
+            {
+              "id": "enchant.stat_2954116742|53823"
+            },
+            {
+              "id": "enchant.stat_2954116742|31955"
+            },
+            {
+              "id": "enchant.stat_2954116742|31925"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Attack Damage": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|12822"
+            },
+            {
+              "id": "enchant.stat_2954116742|17340"
+            },
+            {
+              "id": "enchant.stat_2954116742|6655"
+            },
+            {
+              "id": "enchant.stat_2954116742|56493"
+            },
+            {
+              "id": "enchant.stat_2954116742|20558"
+            },
+            {
+              "id": "enchant.stat_2954116742|3608"
+            },
+            {
+              "id": "enchant.stat_2954116742|2394"
+            },
+            {
+              "id": "enchant.stat_2954116742|25753"
+            },
+            {
+              "id": "enchant.stat_2954116742|20916"
+            },
+            {
+              "id": "enchant.stat_2954116742|54990"
+            },
+            {
+              "id": "enchant.stat_2954116742|42177"
+            },
+            {
+              "id": "enchant.stat_2954116742|5191"
+            },
+            {
+              "id": "enchant.stat_2954116742|9535"
+            },
+            {
+              "id": "enchant.stat_2954116742|50795"
+            },
+            {
+              "id": "enchant.stat_2954116742|31433"
+            },
+            {
+              "id": "enchant.stat_2954116742|25362"
+            },
+            {
+              "id": "enchant.stat_2954116742|28963"
+            },
+            {
+              "id": "enchant.stat_2954116742|29306"
+            },
+            {
+              "id": "enchant.stat_2954116742|21213"
+            },
+            {
+              "id": "enchant.stat_2954116742|42660"
+            },
+            {
+              "id": "enchant.stat_2954116742|36931"
+            },
+            {
+              "id": "enchant.stat_2954116742|45488"
+            },
+            {
+              "id": "enchant.stat_2954116742|18505"
+            },
+            {
+              "id": "enchant.stat_2954116742|38895"
+            },
+            {
+              "id": "enchant.stat_2954116742|13708"
+            },
+            {
+              "id": "enchant.stat_2954116742|40166"
+            },
+            {
+              "id": "enchant.stat_2954116742|24387"
+            },
+            {
+              "id": "enchant.stat_2954116742|10727"
+            },
+            {
+              "id": "enchant.stat_2954116742|61404"
+            },
+            {
+              "id": "enchant.stat_2954116742|31172"
+            },
+            {
+              "id": "enchant.stat_2954116742|35477"
+            },
+            {
+              "id": "enchant.stat_2954116742|38969"
+            },
+            {
+              "id": "enchant.stat_2954116742|5780"
+            },
+            {
+              "id": "enchant.stat_2954116742|3985"
+            },
+            {
+              "id": "enchant.stat_2954116742|53607"
+            },
+            {
+              "id": "enchant.stat_2954116742|59208"
+            },
+            {
+              "id": "enchant.stat_2954116742|39911"
+            },
+            {
+              "id": "enchant.stat_2954116742|27704"
+            },
+            {
+              "id": "enchant.stat_2954116742|27687"
+            },
+            {
+              "id": "enchant.stat_2954116742|48215"
+            },
+            {
+              "id": "enchant.stat_2954116742|11826"
+            },
+            {
+              "id": "enchant.stat_2954116742|53150"
+            },
+            {
+              "id": "enchant.stat_2954116742|50912"
+            },
+            {
+              "id": "enchant.stat_2954116742|37302"
+            },
+            {
+              "id": "enchant.stat_2954116742|56453"
+            },
+            {
+              "id": "enchant.stat_2954116742|2397"
+            },
+            {
+              "id": "enchant.stat_2954116742|18496"
+            },
+            {
+              "id": "enchant.stat_2954116742|56999"
+            },
+            {
+              "id": "enchant.stat_2954116742|41580"
+            },
+            {
+              "id": "enchant.stat_2954116742|63830"
+            },
+            {
+              "id": "enchant.stat_2954116742|2113"
+            },
+            {
+              "id": "enchant.stat_2954116742|27108"
+            },
+            {
+              "id": "enchant.stat_2954116742|10500"
+            },
+            {
+              "id": "enchant.stat_2954116742|4709"
+            },
+            {
+              "id": "enchant.stat_2954116742|40292"
+            },
+            {
+              "id": "enchant.stat_2954116742|57388"
+            },
+            {
+              "id": "enchant.stat_2954116742|21784"
+            },
+            {
+              "id": "enchant.stat_2954116742|49661"
+            },
+            {
+              "id": "enchant.stat_2954116742|34308"
+            },
+            {
+              "id": "enchant.stat_2954116742|6178"
+            },
+            {
+              "id": "enchant.stat_2954116742|13895"
+            },
+            {
+              "id": "enchant.stat_2954116742|19337"
+            },
+            {
+              "id": "enchant.stat_2954116742|37872"
+            },
+            {
+              "id": "enchant.stat_2954116742|19442"
+            },
+            {
+              "id": "enchant.stat_2954116742|62609"
+            },
+            {
+              "id": "enchant.stat_2954116742|7604"
+            },
+            {
+              "id": "enchant.stat_2954116742|10602"
+            },
+            {
+              "id": "enchant.stat_2954116742|59263"
+            },
+            {
+              "id": "enchant.stat_2954116742|61112"
+            },
+            {
+              "id": "enchant.stat_2954116742|25619"
+            },
+            {
+              "id": "enchant.stat_2954116742|42070"
+            },
+            {
+              "id": "enchant.stat_2954116742|52392"
+            },
+            {
+              "id": "enchant.stat_2954116742|12906"
+            },
+            {
+              "id": "enchant.stat_2954116742|36808"
+            },
+            {
+              "id": "enchant.stat_2954116742|26104"
+            },
+            {
+              "id": "enchant.stat_2954116742|23736"
+            },
+            {
+              "id": "enchant.stat_2954116742|7163"
+            },
+            {
+              "id": "enchant.stat_2954116742|63086"
+            },
+            {
+              "id": "enchant.stat_2954116742|45177"
+            },
+            {
+              "id": "enchant.stat_2954116742|65265"
+            },
+            {
+              "id": "enchant.stat_2954116742|25971"
+            },
+            {
+              "id": "enchant.stat_2954116742|53185"
+            },
+            {
+              "id": "enchant.stat_2954116742|25711"
+            },
+            {
+              "id": "enchant.stat_2954116742|15606"
+            },
+            {
+              "id": "enchant.stat_2954116742|38888"
+            },
+            {
+              "id": "enchant.stat_2954116742|31189"
+            },
+            {
+              "id": "enchant.stat_2954116742|10774"
+            },
+            {
+              "id": "enchant.stat_2954116742|4238"
+            },
+            {
+              "id": "enchant.stat_2954116742|65193"
+            },
+            {
+              "id": "enchant.stat_2954116742|46060"
+            },
+            {
+              "id": "enchant.stat_2954116742|37514"
+            },
+            {
+              "id": "enchant.stat_2954116742|57921"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Armour": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|5728"
+            },
+            {
+              "id": "enchant.stat_2954116742|53853"
+            },
+            {
+              "id": "enchant.stat_2954116742|50062"
+            },
+            {
+              "id": "enchant.stat_2954116742|59720"
+            },
+            {
+              "id": "enchant.stat_2954116742|15825"
+            },
+            {
+              "id": "enchant.stat_2954116742|17029"
+            },
+            {
+              "id": "enchant.stat_2954116742|10772"
+            },
+            {
+              "id": "enchant.stat_2954116742|21453"
+            },
+            {
+              "id": "enchant.stat_2954116742|9535"
+            },
+            {
+              "id": "enchant.stat_2954116742|63541"
+            },
+            {
+              "id": "enchant.stat_2954116742|32799"
+            },
+            {
+              "id": "enchant.stat_2954116742|5686"
+            },
+            {
+              "id": "enchant.stat_2954116742|21213"
+            },
+            {
+              "id": "enchant.stat_2954116742|45751"
+            },
+            {
+              "id": "enchant.stat_2954116742|34617"
+            },
+            {
+              "id": "enchant.stat_2954116742|56776"
+            },
+            {
+              "id": "enchant.stat_2954116742|42981"
+            },
+            {
+              "id": "enchant.stat_2954116742|35739"
+            },
+            {
+              "id": "enchant.stat_2954116742|32354"
+            },
+            {
+              "id": "enchant.stat_2954116742|58894"
+            },
+            {
+              "id": "enchant.stat_2954116742|23940"
+            },
+            {
+              "id": "enchant.stat_2954116742|53607"
+            },
+            {
+              "id": "enchant.stat_2954116742|35855"
+            },
+            {
+              "id": "enchant.stat_2954116742|17150"
+            },
+            {
+              "id": "enchant.stat_2954116742|27687"
+            },
+            {
+              "id": "enchant.stat_2954116742|16820"
+            },
+            {
+              "id": "enchant.stat_2954116742|372"
+            },
+            {
+              "id": "enchant.stat_2954116742|59589"
+            },
+            {
+              "id": "enchant.stat_2954116742|41935"
+            },
+            {
+              "id": "enchant.stat_2954116742|48014"
+            },
+            {
+              "id": "enchant.stat_2954116742|65023"
+            },
+            {
+              "id": "enchant.stat_2954116742|9736"
+            },
+            {
+              "id": "enchant.stat_2954116742|48649"
+            },
+            {
+              "id": "enchant.stat_2954116742|31724"
+            },
+            {
+              "id": "enchant.stat_2954116742|22626"
+            },
+            {
+              "id": "enchant.stat_2954116742|9863"
+            },
+            {
+              "id": "enchant.stat_2954116742|1861"
+            },
+            {
+              "id": "enchant.stat_2954116742|51446"
+            },
+            {
+              "id": "enchant.stat_2954116742|44952"
+            },
+            {
+              "id": "enchant.stat_2954116742|27513"
+            },
+            {
+              "id": "enchant.stat_2954116742|51868"
+            },
+            {
+              "id": "enchant.stat_2954116742|44765"
+            },
+            {
+              "id": "enchant.stat_2954116742|64770"
+            },
+            {
+              "id": "enchant.stat_2954116742|50239"
+            },
+            {
+              "id": "enchant.stat_2954116742|34316"
+            },
+            {
+              "id": "enchant.stat_2954116742|56016"
+            },
+            {
+              "id": "enchant.stat_2954116742|51129"
+            },
+            {
+              "id": "enchant.stat_2954116742|27950"
+            },
+            {
+              "id": "enchant.stat_2954116742|62034"
+            },
+            {
+              "id": "enchant.stat_2954116742|19236"
+            },
+            {
+              "id": "enchant.stat_2954116742|13482"
+            },
+            {
+              "id": "enchant.stat_2954116742|61309"
+            },
+            {
+              "id": "enchant.stat_2954116742|40325"
+            },
+            {
+              "id": "enchant.stat_2954116742|3188"
+            },
+            {
+              "id": "enchant.stat_2954116742|25823"
+            },
+            {
+              "id": "enchant.stat_2954116742|18959"
+            },
+            {
+              "id": "enchant.stat_2954116742|35743"
+            },
+            {
+              "id": "enchant.stat_2954116742|62237"
+            },
+            {
+              "id": "enchant.stat_2954116742|32448"
+            },
+            {
+              "id": "enchant.stat_2954116742|34324"
+            },
+            {
+              "id": "enchant.stat_2954116742|40117"
+            },
+            {
+              "id": "enchant.stat_2954116742|36808"
+            },
+            {
+              "id": "enchant.stat_2954116742|1546"
+            },
+            {
+              "id": "enchant.stat_2954116742|2138"
+            },
+            {
+              "id": "enchant.stat_2954116742|7449"
+            },
+            {
+              "id": "enchant.stat_2954116742|22726"
+            },
+            {
+              "id": "enchant.stat_2954116742|10998"
+            },
+            {
+              "id": "enchant.stat_2954116742|60138"
+            },
+            {
+              "id": "enchant.stat_2954116742|2511"
+            },
+            {
+              "id": "enchant.stat_2954116742|18157"
+            },
+            {
+              "id": "enchant.stat_2954116742|8831"
+            },
+            {
+              "id": "enchant.stat_2954116742|28542"
+            },
+            {
+              "id": "enchant.stat_2954116742|2843"
+            },
+            {
+              "id": "enchant.stat_2954116742|53823"
+            },
+            {
+              "id": "enchant.stat_2954116742|13489"
+            },
+            {
+              "id": "enchant.stat_2954116742|10169"
+            },
+            {
+              "id": "enchant.stat_2954116742|54937"
+            },
+            {
+              "id": "enchant.stat_2954116742|31955"
+            },
+            {
+              "id": "enchant.stat_2954116742|46384"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Evasion": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|4716"
+            },
+            {
+              "id": "enchant.stat_2954116742|8896"
+            },
+            {
+              "id": "enchant.stat_2954116742|56493"
+            },
+            {
+              "id": "enchant.stat_2954116742|50673"
+            },
+            {
+              "id": "enchant.stat_2954116742|53853"
+            },
+            {
+              "id": "enchant.stat_2954116742|59720"
+            },
+            {
+              "id": "enchant.stat_2954116742|10772"
+            },
+            {
+              "id": "enchant.stat_2954116742|42177"
+            },
+            {
+              "id": "enchant.stat_2954116742|63541"
+            },
+            {
+              "id": "enchant.stat_2954116742|32799"
+            },
+            {
+              "id": "enchant.stat_2954116742|17955"
+            },
+            {
+              "id": "enchant.stat_2954116742|32664"
+            },
+            {
+              "id": "enchant.stat_2954116742|45751"
+            },
+            {
+              "id": "enchant.stat_2954116742|56776"
+            },
+            {
+              "id": "enchant.stat_2954116742|30523"
+            },
+            {
+              "id": "enchant.stat_2954116742|32354"
+            },
+            {
+              "id": "enchant.stat_2954116742|42103"
+            },
+            {
+              "id": "enchant.stat_2954116742|34541"
+            },
+            {
+              "id": "enchant.stat_2954116742|51707"
+            },
+            {
+              "id": "enchant.stat_2954116742|5227"
+            },
+            {
+              "id": "enchant.stat_2954116742|17854"
+            },
+            {
+              "id": "enchant.stat_2954116742|19546"
+            },
+            {
+              "id": "enchant.stat_2954116742|49356"
+            },
+            {
+              "id": "enchant.stat_2954116742|59657"
+            },
+            {
+              "id": "enchant.stat_2954116742|23940"
+            },
+            {
+              "id": "enchant.stat_2954116742|53607"
+            },
+            {
+              "id": "enchant.stat_2954116742|35855"
+            },
+            {
+              "id": "enchant.stat_2954116742|51606"
+            },
+            {
+              "id": "enchant.stat_2954116742|17150"
+            },
+            {
+              "id": "enchant.stat_2954116742|56488"
+            },
+            {
+              "id": "enchant.stat_2954116742|27704"
+            },
+            {
+              "id": "enchant.stat_2954116742|27687"
+            },
+            {
+              "id": "enchant.stat_2954116742|52803"
+            },
+            {
+              "id": "enchant.stat_2954116742|30456"
+            },
+            {
+              "id": "enchant.stat_2954116742|19156"
+            },
+            {
+              "id": "enchant.stat_2954116742|30562"
+            },
+            {
+              "id": "enchant.stat_2954116742|9736"
+            },
+            {
+              "id": "enchant.stat_2954116742|24736"
+            },
+            {
+              "id": "enchant.stat_2954116742|9863"
+            },
+            {
+              "id": "enchant.stat_2954116742|51446"
+            },
+            {
+              "id": "enchant.stat_2954116742|9652"
+            },
+            {
+              "id": "enchant.stat_2954116742|34316"
+            },
+            {
+              "id": "enchant.stat_2954116742|40325"
+            },
+            {
+              "id": "enchant.stat_2954116742|35743"
+            },
+            {
+              "id": "enchant.stat_2954116742|62237"
+            },
+            {
+              "id": "enchant.stat_2954116742|13457"
+            },
+            {
+              "id": "enchant.stat_2954116742|53941"
+            },
+            {
+              "id": "enchant.stat_2954116742|34324"
+            },
+            {
+              "id": "enchant.stat_2954116742|17254"
+            },
+            {
+              "id": "enchant.stat_2954116742|36808"
+            },
+            {
+              "id": "enchant.stat_2954116742|2138"
+            },
+            {
+              "id": "enchant.stat_2954116742|34908"
+            },
+            {
+              "id": "enchant.stat_2954116742|10998"
+            },
+            {
+              "id": "enchant.stat_2954116742|55193"
+            },
+            {
+              "id": "enchant.stat_2954116742|21349"
+            },
+            {
+              "id": "enchant.stat_2954116742|52971"
+            },
+            {
+              "id": "enchant.stat_2954116742|22811"
+            },
+            {
+              "id": "enchant.stat_2954116742|53185"
+            },
+            {
+              "id": "enchant.stat_2954116742|2843"
+            },
+            {
+              "id": "enchant.stat_2954116742|53823"
+            },
+            {
+              "id": "enchant.stat_2954116742|52180"
+            },
+            {
+              "id": "enchant.stat_2954116742|26363"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Life": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|16330"
+            },
+            {
+              "id": "enchant.stat_2954116742|4295"
+            },
+            {
+              "id": "enchant.stat_2954116742|6681"
+            },
+            {
+              "id": "enchant.stat_2954116742|2226"
+            },
+            {
+              "id": "enchant.stat_2954116742|12661"
+            },
+            {
+              "id": "enchant.stat_2954116742|28272"
+            },
+            {
+              "id": "enchant.stat_2954116742|5642"
+            },
+            {
+              "id": "enchant.stat_2954116742|35792"
+            },
+            {
+              "id": "enchant.stat_2954116742|49214"
+            },
+            {
+              "id": "enchant.stat_2954116742|39083"
+            },
+            {
+              "id": "enchant.stat_2954116742|48524"
+            },
+            {
+              "id": "enchant.stat_2954116742|10772"
+            },
+            {
+              "id": "enchant.stat_2954116742|23244"
+            },
+            {
+              "id": "enchant.stat_2954116742|17600"
+            },
+            {
+              "id": "enchant.stat_2954116742|32799"
+            },
+            {
+              "id": "enchant.stat_2954116742|32664"
+            },
+            {
+              "id": "enchant.stat_2954116742|35031"
+            },
+            {
+              "id": "enchant.stat_2954116742|42760"
+            },
+            {
+              "id": "enchant.stat_2954116742|29306"
+            },
+            {
+              "id": "enchant.stat_2954116742|30523"
+            },
+            {
+              "id": "enchant.stat_2954116742|32354"
+            },
+            {
+              "id": "enchant.stat_2954116742|56616"
+            },
+            {
+              "id": "enchant.stat_2954116742|58939"
+            },
+            {
+              "id": "enchant.stat_2954116742|5207"
+            },
+            {
+              "id": "enchant.stat_2954116742|46692"
+            },
+            {
+              "id": "enchant.stat_2954116742|3894"
+            },
+            {
+              "id": "enchant.stat_2954116742|23685"
+            },
+            {
+              "id": "enchant.stat_2954116742|15443"
+            },
+            {
+              "id": "enchant.stat_2954116742|44299"
+            },
+            {
+              "id": "enchant.stat_2954116742|52191"
+            },
+            {
+              "id": "enchant.stat_2954116742|36333"
+            },
+            {
+              "id": "enchant.stat_2954116742|21206"
+            },
+            {
+              "id": "enchant.stat_2954116742|59214"
+            },
+            {
+              "id": "enchant.stat_2954116742|2999"
+            },
+            {
+              "id": "enchant.stat_2954116742|51867"
+            },
+            {
+              "id": "enchant.stat_2954116742|61601"
+            },
+            {
+              "id": "enchant.stat_2954116742|29527"
+            },
+            {
+              "id": "enchant.stat_2954116742|21164"
+            },
+            {
+              "id": "enchant.stat_2954116742|4985"
+            },
+            {
+              "id": "enchant.stat_2954116742|59438"
+            },
+            {
+              "id": "enchant.stat_2954116742|5780"
+            },
+            {
+              "id": "enchant.stat_2954116742|29875"
+            },
+            {
+              "id": "enchant.stat_2954116742|35855"
+            },
+            {
+              "id": "enchant.stat_2954116742|37543"
+            },
+            {
+              "id": "enchant.stat_2954116742|32976"
+            },
+            {
+              "id": "enchant.stat_2954116742|23939"
+            },
+            {
+              "id": "enchant.stat_2954116742|47316"
+            },
+            {
+              "id": "enchant.stat_2954116742|41905"
+            },
+            {
+              "id": "enchant.stat_2954116742|46499"
+            },
+            {
+              "id": "enchant.stat_2954116742|15374"
+            },
+            {
+              "id": "enchant.stat_2954116742|52803"
+            },
+            {
+              "id": "enchant.stat_2954116742|44293"
+            },
+            {
+              "id": "enchant.stat_2954116742|35966"
+            },
+            {
+              "id": "enchant.stat_2954116742|9896"
+            },
+            {
+              "id": "enchant.stat_2954116742|15617"
+            },
+            {
+              "id": "enchant.stat_2954116742|30456"
+            },
+            {
+              "id": "enchant.stat_2954116742|23935"
+            },
+            {
+              "id": "enchant.stat_2954116742|23078"
+            },
+            {
+              "id": "enchant.stat_2954116742|57471"
+            },
+            {
+              "id": "enchant.stat_2954116742|55847"
+            },
+            {
+              "id": "enchant.stat_2954116742|50912"
+            },
+            {
+              "id": "enchant.stat_2954116742|24062"
+            },
+            {
+              "id": "enchant.stat_2954116742|35028"
+            },
+            {
+              "id": "enchant.stat_2954116742|57110"
+            },
+            {
+              "id": "enchant.stat_2954116742|28408"
+            },
+            {
+              "id": "enchant.stat_2954116742|56453"
+            },
+            {
+              "id": "enchant.stat_2954116742|5580"
+            },
+            {
+              "id": "enchant.stat_2954116742|2397"
+            },
+            {
+              "id": "enchant.stat_2954116742|63365"
+            },
+            {
+              "id": "enchant.stat_2954116742|63431"
+            },
+            {
+              "id": "enchant.stat_2954116742|55375"
+            },
+            {
+              "id": "enchant.stat_2954116742|13542"
+            },
+            {
+              "id": "enchant.stat_2954116742|51891"
+            },
+            {
+              "id": "enchant.stat_2954116742|44952"
+            },
+            {
+              "id": "enchant.stat_2954116742|34340"
+            },
+            {
+              "id": "enchant.stat_2954116742|1403"
+            },
+            {
+              "id": "enchant.stat_2954116742|9652"
+            },
+            {
+              "id": "enchant.stat_2954116742|9226"
+            },
+            {
+              "id": "enchant.stat_2954116742|10499"
+            },
+            {
+              "id": "enchant.stat_2954116742|11376"
+            },
+            {
+              "id": "enchant.stat_2954116742|59541"
+            },
+            {
+              "id": "enchant.stat_2954116742|37266"
+            },
+            {
+              "id": "enchant.stat_2954116742|60992"
+            },
+            {
+              "id": "enchant.stat_2954116742|38111"
+            },
+            {
+              "id": "enchant.stat_2954116742|9908"
+            },
+            {
+              "id": "enchant.stat_2954116742|13482"
+            },
+            {
+              "id": "enchant.stat_2954116742|48240"
+            },
+            {
+              "id": "enchant.stat_2954116742|8827"
+            },
+            {
+              "id": "enchant.stat_2954116742|45244"
+            },
+            {
+              "id": "enchant.stat_2954116742|20388"
+            },
+            {
+              "id": "enchant.stat_2954116742|35809"
+            },
+            {
+              "id": "enchant.stat_2954116742|665"
+            },
+            {
+              "id": "enchant.stat_2954116742|14294"
+            },
+            {
+              "id": "enchant.stat_2954116742|58215"
+            },
+            {
+              "id": "enchant.stat_2954116742|55958"
+            },
+            {
+              "id": "enchant.stat_2954116742|18397"
+            },
+            {
+              "id": "enchant.stat_2954116742|44917"
+            },
+            {
+              "id": "enchant.stat_2954116742|49740"
+            },
+            {
+              "id": "enchant.stat_2954116742|50362"
+            },
+            {
+              "id": "enchant.stat_2954116742|6304"
+            },
+            {
+              "id": "enchant.stat_2954116742|37408"
+            },
+            {
+              "id": "enchant.stat_2954116742|47441"
+            },
+            {
+              "id": "enchant.stat_2954116742|29274"
+            },
+            {
+              "id": "enchant.stat_2954116742|44322"
+            },
+            {
+              "id": "enchant.stat_2954116742|30392"
+            },
+            {
+              "id": "enchant.stat_2954116742|53367"
+            },
+            {
+              "id": "enchant.stat_2954116742|40213"
+            },
+            {
+              "id": "enchant.stat_2954116742|48774"
+            },
+            {
+              "id": "enchant.stat_2954116742|18419"
+            },
+            {
+              "id": "enchant.stat_2954116742|54031"
+            },
+            {
+              "id": "enchant.stat_2954116742|35849"
+            },
+            {
+              "id": "enchant.stat_2954116742|60034"
+            },
+            {
+              "id": "enchant.stat_2954116742|53131"
+            },
+            {
+              "id": "enchant.stat_2954116742|1352"
+            },
+            {
+              "id": "enchant.stat_2954116742|1169"
+            },
+            {
+              "id": "enchant.stat_2954116742|52880"
+            },
+            {
+              "id": "enchant.stat_2954116742|17762"
+            },
+            {
+              "id": "enchant.stat_2954116742|6475"
+            },
+            {
+              "id": "enchant.stat_2954116742|22967"
+            },
+            {
+              "id": "enchant.stat_2954116742|63739"
+            },
+            {
+              "id": "enchant.stat_2954116742|36507"
+            },
+            {
+              "id": "enchant.stat_2954116742|31955"
+            },
+            {
+              "id": "enchant.stat_2954116742|51509"
+            },
+            {
+              "id": "enchant.stat_2954116742|26363"
+            },
+            {
+              "id": "enchant.stat_2954116742|2021"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Mana": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|4295"
+            },
+            {
+              "id": "enchant.stat_2954116742|48974"
+            },
+            {
+              "id": "enchant.stat_2954116742|23764"
+            },
+            {
+              "id": "enchant.stat_2954116742|27049"
+            },
+            {
+              "id": "enchant.stat_2954116742|46224"
+            },
+            {
+              "id": "enchant.stat_2954116742|14324"
+            },
+            {
+              "id": "enchant.stat_2954116742|19044"
+            },
+            {
+              "id": "enchant.stat_2954116742|46972"
+            },
+            {
+              "id": "enchant.stat_2954116742|46124"
+            },
+            {
+              "id": "enchant.stat_2954116742|27434"
+            },
+            {
+              "id": "enchant.stat_2954116742|27388"
+            },
+            {
+              "id": "enchant.stat_2954116742|50562"
+            },
+            {
+              "id": "enchant.stat_2954116742|143"
+            },
+            {
+              "id": "enchant.stat_2954116742|39083"
+            },
+            {
+              "id": "enchant.stat_2954116742|48524"
+            },
+            {
+              "id": "enchant.stat_2954116742|23244"
+            },
+            {
+              "id": "enchant.stat_2954116742|50498"
+            },
+            {
+              "id": "enchant.stat_2954116742|50392"
+            },
+            {
+              "id": "enchant.stat_2954116742|54425"
+            },
+            {
+              "id": "enchant.stat_2954116742|29306"
+            },
+            {
+              "id": "enchant.stat_2954116742|15740"
+            },
+            {
+              "id": "enchant.stat_2954116742|34300"
+            },
+            {
+              "id": "enchant.stat_2954116742|4914"
+            },
+            {
+              "id": "enchant.stat_2954116742|45612"
+            },
+            {
+              "id": "enchant.stat_2954116742|4544"
+            },
+            {
+              "id": "enchant.stat_2954116742|46692"
+            },
+            {
+              "id": "enchant.stat_2954116742|16790"
+            },
+            {
+              "id": "enchant.stat_2954116742|94"
+            },
+            {
+              "id": "enchant.stat_2954116742|3894"
+            },
+            {
+              "id": "enchant.stat_2954116742|62210"
+            },
+            {
+              "id": "enchant.stat_2954116742|16256"
+            },
+            {
+              "id": "enchant.stat_2954116742|5780"
+            },
+            {
+              "id": "enchant.stat_2954116742|29875"
+            },
+            {
+              "id": "enchant.stat_2954116742|32301"
+            },
+            {
+              "id": "enchant.stat_2954116742|14383"
+            },
+            {
+              "id": "enchant.stat_2954116742|37543"
+            },
+            {
+              "id": "enchant.stat_2954116742|32976"
+            },
+            {
+              "id": "enchant.stat_2954116742|23939"
+            },
+            {
+              "id": "enchant.stat_2954116742|19195"
+            },
+            {
+              "id": "enchant.stat_2954116742|51105"
+            },
+            {
+              "id": "enchant.stat_2954116742|51871"
+            },
+            {
+              "id": "enchant.stat_2954116742|36085"
+            },
+            {
+              "id": "enchant.stat_2954116742|116"
+            },
+            {
+              "id": "enchant.stat_2954116742|35369"
+            },
+            {
+              "id": "enchant.stat_2954116742|51934"
+            },
+            {
+              "id": "enchant.stat_2954116742|8607"
+            },
+            {
+              "id": "enchant.stat_2954116742|55375"
+            },
+            {
+              "id": "enchant.stat_2954116742|51891"
+            },
+            {
+              "id": "enchant.stat_2954116742|44756"
+            },
+            {
+              "id": "enchant.stat_2954116742|1403"
+            },
+            {
+              "id": "enchant.stat_2954116742|3215"
+            },
+            {
+              "id": "enchant.stat_2954116742|16466"
+            },
+            {
+              "id": "enchant.stat_2954116742|9226"
+            },
+            {
+              "id": "enchant.stat_2954116742|24120"
+            },
+            {
+              "id": "enchant.stat_2954116742|45632"
+            },
+            {
+              "id": "enchant.stat_2954116742|47635"
+            },
+            {
+              "id": "enchant.stat_2954116742|10295"
+            },
+            {
+              "id": "enchant.stat_2954116742|15435"
+            },
+            {
+              "id": "enchant.stat_2954116742|28195"
+            },
+            {
+              "id": "enchant.stat_2954116742|9908"
+            },
+            {
+              "id": "enchant.stat_2954116742|62185"
+            },
+            {
+              "id": "enchant.stat_2954116742|3567"
+            },
+            {
+              "id": "enchant.stat_2954116742|26447"
+            },
+            {
+              "id": "enchant.stat_2954116742|58215"
+            },
+            {
+              "id": "enchant.stat_2954116742|15829"
+            },
+            {
+              "id": "enchant.stat_2954116742|1594"
+            },
+            {
+              "id": "enchant.stat_2954116742|50362"
+            },
+            {
+              "id": "enchant.stat_2954116742|53367"
+            },
+            {
+              "id": "enchant.stat_2954116742|56156"
+            },
+            {
+              "id": "enchant.stat_2954116742|52971"
+            },
+            {
+              "id": "enchant.stat_2954116742|56893"
+            },
+            {
+              "id": "enchant.stat_2954116742|53131"
+            },
+            {
+              "id": "enchant.stat_2954116742|1169"
+            },
+            {
+              "id": "enchant.stat_2954116742|27303"
+            },
+            {
+              "id": "enchant.stat_2954116742|47418"
+            },
+            {
+              "id": "enchant.stat_2954116742|51509"
+            },
+            {
+              "id": "enchant.stat_2954116742|58198"
+            },
+            {
+              "id": "enchant.stat_2954116742|2021"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Spell Damage": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|2575"
+            },
+            {
+              "id": "enchant.stat_2954116742|19044"
+            },
+            {
+              "id": "enchant.stat_2954116742|46972"
+            },
+            {
+              "id": "enchant.stat_2954116742|16940"
+            },
+            {
+              "id": "enchant.stat_2954116742|52618"
+            },
+            {
+              "id": "enchant.stat_2954116742|44005"
+            },
+            {
+              "id": "enchant.stat_2954116742|35356"
+            },
+            {
+              "id": "enchant.stat_2954116742|32507"
+            },
+            {
+              "id": "enchant.stat_2954116742|11838"
+            },
+            {
+              "id": "enchant.stat_2954116742|33093"
+            },
+            {
+              "id": "enchant.stat_2954116742|8782"
+            },
+            {
+              "id": "enchant.stat_2954116742|8397"
+            },
+            {
+              "id": "enchant.stat_2954116742|56237"
+            },
+            {
+              "id": "enchant.stat_2954116742|61404"
+            },
+            {
+              "id": "enchant.stat_2954116742|20032"
+            },
+            {
+              "id": "enchant.stat_2954116742|2999"
+            },
+            {
+              "id": "enchant.stat_2954116742|33852"
+            },
+            {
+              "id": "enchant.stat_2954116742|37543"
+            },
+            {
+              "id": "enchant.stat_2954116742|27875"
+            },
+            {
+              "id": "enchant.stat_2954116742|26331"
+            },
+            {
+              "id": "enchant.stat_2954116742|44293"
+            },
+            {
+              "id": "enchant.stat_2954116742|51934"
+            },
+            {
+              "id": "enchant.stat_2954116742|58096"
+            },
+            {
+              "id": "enchant.stat_2954116742|13738"
+            },
+            {
+              "id": "enchant.stat_2954116742|16466"
+            },
+            {
+              "id": "enchant.stat_2954116742|52764"
+            },
+            {
+              "id": "enchant.stat_2954116742|10295"
+            },
+            {
+              "id": "enchant.stat_2954116742|19125"
+            },
+            {
+              "id": "enchant.stat_2954116742|28195"
+            },
+            {
+              "id": "enchant.stat_2954116742|38614"
+            },
+            {
+              "id": "enchant.stat_2954116742|14265"
+            },
+            {
+              "id": "enchant.stat_2954116742|55180"
+            },
+            {
+              "id": "enchant.stat_2954116742|8660"
+            },
+            {
+              "id": "enchant.stat_2954116742|60269"
+            },
+            {
+              "id": "enchant.stat_2954116742|8483"
+            },
+            {
+              "id": "enchant.stat_2954116742|14294"
+            },
+            {
+              "id": "enchant.stat_2954116742|17254"
+            },
+            {
+              "id": "enchant.stat_2954116742|49984"
+            },
+            {
+              "id": "enchant.stat_2954116742|14934"
+            },
+            {
+              "id": "enchant.stat_2954116742|38535"
+            },
+            {
+              "id": "enchant.stat_2954116742|10398"
+            },
+            {
+              "id": "enchant.stat_2954116742|35564"
+            },
+            {
+              "id": "enchant.stat_2954116742|2335"
+            },
+            {
+              "id": "enchant.stat_2954116742|61444"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Critical": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|38398"
+            },
+            {
+              "id": "enchant.stat_2954116742|27388"
+            },
+            {
+              "id": "enchant.stat_2954116742|50562"
+            },
+            {
+              "id": "enchant.stat_2954116742|17029"
+            },
+            {
+              "id": "enchant.stat_2954116742|26563"
+            },
+            {
+              "id": "enchant.stat_2954116742|63541"
+            },
+            {
+              "id": "enchant.stat_2954116742|56776"
+            },
+            {
+              "id": "enchant.stat_2954116742|32507"
+            },
+            {
+              "id": "enchant.stat_2954116742|49618"
+            },
+            {
+              "id": "enchant.stat_2954116742|29288"
+            },
+            {
+              "id": "enchant.stat_2954116742|8904"
+            },
+            {
+              "id": "enchant.stat_2954116742|17664"
+            },
+            {
+              "id": "enchant.stat_2954116742|28267"
+            },
+            {
+              "id": "enchant.stat_2954116742|24483"
+            },
+            {
+              "id": "enchant.stat_2954116742|58939"
+            },
+            {
+              "id": "enchant.stat_2954116742|20032"
+            },
+            {
+              "id": "enchant.stat_2954116742|41753"
+            },
+            {
+              "id": "enchant.stat_2954116742|61601"
+            },
+            {
+              "id": "enchant.stat_2954116742|28441"
+            },
+            {
+              "id": "enchant.stat_2954116742|10048"
+            },
+            {
+              "id": "enchant.stat_2954116742|31175"
+            },
+            {
+              "id": "enchant.stat_2954116742|40480"
+            },
+            {
+              "id": "enchant.stat_2954116742|48215"
+            },
+            {
+              "id": "enchant.stat_2954116742|10265"
+            },
+            {
+              "id": "enchant.stat_2954116742|2113"
+            },
+            {
+              "id": "enchant.stat_2954116742|17548"
+            },
+            {
+              "id": "enchant.stat_2954116742|4709"
+            },
+            {
+              "id": "enchant.stat_2954116742|57388"
+            },
+            {
+              "id": "enchant.stat_2954116742|65256"
+            },
+            {
+              "id": "enchant.stat_2954116742|49661"
+            },
+            {
+              "id": "enchant.stat_2954116742|4447"
+            },
+            {
+              "id": "enchant.stat_2954116742|8531"
+            },
+            {
+              "id": "enchant.stat_2954116742|6178"
+            },
+            {
+              "id": "enchant.stat_2954116742|21380"
+            },
+            {
+              "id": "enchant.stat_2954116742|6229"
+            },
+            {
+              "id": "enchant.stat_2954116742|25823"
+            },
+            {
+              "id": "enchant.stat_2954116742|41811"
+            },
+            {
+              "id": "enchant.stat_2954116742|5284"
+            },
+            {
+              "id": "enchant.stat_2954116742|13724"
+            },
+            {
+              "id": "enchant.stat_2954116742|11526"
+            },
+            {
+              "id": "enchant.stat_2954116742|5802"
+            },
+            {
+              "id": "enchant.stat_2954116742|64321"
+            },
+            {
+              "id": "enchant.stat_2954116742|10398"
+            },
+            {
+              "id": "enchant.stat_2954116742|2511"
+            },
+            {
+              "id": "enchant.stat_2954116742|22864"
+            },
+            {
+              "id": "enchant.stat_2954116742|27176"
+            },
+            {
+              "id": "enchant.stat_2954116742|45370"
+            },
+            {
+              "id": "enchant.stat_2954116742|43711"
+            },
+            {
+              "id": "enchant.stat_2954116742|56265"
+            },
+            {
+              "id": "enchant.stat_2954116742|7782"
+            },
+            {
+              "id": "enchant.stat_2954116742|57785"
+            },
+            {
+              "id": "enchant.stat_2954116742|51602"
+            },
+            {
+              "id": "enchant.stat_2954116742|27303"
+            },
+            {
+              "id": "enchant.stat_2954116742|58198"
+            },
+            {
+              "id": "enchant.stat_2954116742|37514"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Block & Shield": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|37846"
+            },
+            {
+              "id": "enchant.stat_2954116742|45751"
+            },
+            {
+              "id": "enchant.stat_2954116742|6133"
+            },
+            {
+              "id": "enchant.stat_2954116742|45612"
+            },
+            {
+              "id": "enchant.stat_2954116742|10681"
+            },
+            {
+              "id": "enchant.stat_2954116742|19546"
+            },
+            {
+              "id": "enchant.stat_2954116742|64851"
+            },
+            {
+              "id": "enchant.stat_2954116742|23940"
+            },
+            {
+              "id": "enchant.stat_2954116742|27687"
+            },
+            {
+              "id": "enchant.stat_2954116742|23078"
+            },
+            {
+              "id": "enchant.stat_2954116742|57471"
+            },
+            {
+              "id": "enchant.stat_2954116742|24736"
+            },
+            {
+              "id": "enchant.stat_2954116742|45599"
+            },
+            {
+              "id": "enchant.stat_2954116742|10500"
+            },
+            {
+              "id": "enchant.stat_2954116742|37244"
+            },
+            {
+              "id": "enchant.stat_2954116742|36808"
+            },
+            {
+              "id": "enchant.stat_2954116742|56806"
+            },
+            {
+              "id": "enchant.stat_2954116742|53823"
+            },
+            {
+              "id": "enchant.stat_2954116742|33978"
+            },
+            {
+              "id": "enchant.stat_2954116742|22967"
+            },
+            {
+              "id": "enchant.stat_2954116742|31955"
+            },
+            {
+              "id": "enchant.stat_2954116742|46384"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Resistance": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|43250"
+            },
+            {
+              "id": "enchant.stat_2954116742|58016"
+            },
+            {
+              "id": "enchant.stat_2954116742|49214"
+            },
+            {
+              "id": "enchant.stat_2954116742|24721"
+            },
+            {
+              "id": "enchant.stat_2954116742|24655"
+            },
+            {
+              "id": "enchant.stat_2954116742|18086"
+            },
+            {
+              "id": "enchant.stat_2954116742|61338"
+            },
+            {
+              "id": "enchant.stat_2954116742|9535"
+            },
+            {
+              "id": "enchant.stat_2954116742|53294"
+            },
+            {
+              "id": "enchant.stat_2954116742|52257"
+            },
+            {
+              "id": "enchant.stat_2954116742|19715"
+            },
+            {
+              "id": "enchant.stat_2954116742|7706"
+            },
+            {
+              "id": "enchant.stat_2954116742|61026"
+            },
+            {
+              "id": "enchant.stat_2954116742|32151"
+            },
+            {
+              "id": "enchant.stat_2954116742|4914"
+            },
+            {
+              "id": "enchant.stat_2954116742|16142"
+            },
+            {
+              "id": "enchant.stat_2954116742|4931"
+            },
+            {
+              "id": "enchant.stat_2954116742|2344"
+            },
+            {
+              "id": "enchant.stat_2954116742|52245"
+            },
+            {
+              "id": "enchant.stat_2954116742|55708"
+            },
+            {
+              "id": "enchant.stat_2954116742|56988"
+            },
+            {
+              "id": "enchant.stat_2954116742|9928"
+            },
+            {
+              "id": "enchant.stat_2954116742|30720"
+            },
+            {
+              "id": "enchant.stat_2954116742|55835"
+            },
+            {
+              "id": "enchant.stat_2954116742|10423"
+            },
+            {
+              "id": "enchant.stat_2954116742|40990"
+            },
+            {
+              "id": "enchant.stat_2954116742|54911"
+            },
+            {
+              "id": "enchant.stat_2954116742|49356"
+            },
+            {
+              "id": "enchant.stat_2954116742|59657"
+            },
+            {
+              "id": "enchant.stat_2954116742|12337"
+            },
+            {
+              "id": "enchant.stat_2954116742|3985"
+            },
+            {
+              "id": "enchant.stat_2954116742|17725"
+            },
+            {
+              "id": "enchant.stat_2954116742|41972"
+            },
+            {
+              "id": "enchant.stat_2954116742|19195"
+            },
+            {
+              "id": "enchant.stat_2954116742|13844"
+            },
+            {
+              "id": "enchant.stat_2954116742|4959"
+            },
+            {
+              "id": "enchant.stat_2954116742|41935"
+            },
+            {
+              "id": "enchant.stat_2954116742|5660"
+            },
+            {
+              "id": "enchant.stat_2954116742|4661"
+            },
+            {
+              "id": "enchant.stat_2954116742|41394"
+            },
+            {
+              "id": "enchant.stat_2954116742|19644"
+            },
+            {
+              "id": "enchant.stat_2954116742|62887"
+            },
+            {
+              "id": "enchant.stat_2954116742|51868"
+            },
+            {
+              "id": "enchant.stat_2954116742|50239"
+            },
+            {
+              "id": "enchant.stat_2954116742|47635"
+            },
+            {
+              "id": "enchant.stat_2954116742|17260"
+            },
+            {
+              "id": "enchant.stat_2954116742|9421"
+            },
+            {
+              "id": "enchant.stat_2954116742|50884"
+            },
+            {
+              "id": "enchant.stat_2954116742|61309"
+            },
+            {
+              "id": "enchant.stat_2954116742|35743"
+            },
+            {
+              "id": "enchant.stat_2954116742|62237"
+            },
+            {
+              "id": "enchant.stat_2954116742|60619"
+            },
+            {
+              "id": "enchant.stat_2954116742|17229"
+            },
+            {
+              "id": "enchant.stat_2954116742|34473"
+            },
+            {
+              "id": "enchant.stat_2954116742|14934"
+            },
+            {
+              "id": "enchant.stat_2954116742|3348"
+            },
+            {
+              "id": "enchant.stat_2954116742|61921"
+            },
+            {
+              "id": "enchant.stat_2954116742|336"
+            },
+            {
+              "id": "enchant.stat_2954116742|38535"
+            },
+            {
+              "id": "enchant.stat_2954116742|33922"
+            },
+            {
+              "id": "enchant.stat_2954116742|42065"
+            },
+            {
+              "id": "enchant.stat_2954116742|19391"
+            },
+            {
+              "id": "enchant.stat_2954116742|18419"
+            },
+            {
+              "id": "enchant.stat_2954116742|56156"
+            },
+            {
+              "id": "enchant.stat_2954116742|28542"
+            },
+            {
+              "id": "enchant.stat_2954116742|4579"
+            },
+            {
+              "id": "enchant.stat_2954116742|4547"
+            },
+            {
+              "id": "enchant.stat_2954116742|33585"
+            },
+            {
+              "id": "enchant.stat_2954116742|36507"
+            },
+            {
+              "id": "enchant.stat_2954116742|3492"
+            },
+            {
+              "id": "enchant.stat_2954116742|11366"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Spirit & Reservation": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|10315"
+            },
+            {
+              "id": "enchant.stat_2954116742|42245"
+            },
+            {
+              "id": "enchant.stat_2954116742|41753"
+            },
+            {
+              "id": "enchant.stat_2954116742|3921"
+            },
+            {
+              "id": "enchant.stat_2954116742|46365"
+            },
+            {
+              "id": "enchant.stat_2954116742|51105"
+            },
+            {
+              "id": "enchant.stat_2954116742|33240"
+            },
+            {
+              "id": "enchant.stat_2954116742|54814"
+            },
+            {
+              "id": "enchant.stat_2954116742|2745"
+            },
+            {
+              "id": "enchant.stat_2954116742|52971"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Melee": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|12822"
+            },
+            {
+              "id": "enchant.stat_2954116742|26339"
+            },
+            {
+              "id": "enchant.stat_2954116742|10873"
+            },
+            {
+              "id": "enchant.stat_2954116742|27761"
+            },
+            {
+              "id": "enchant.stat_2954116742|9227"
+            },
+            {
+              "id": "enchant.stat_2954116742|10048"
+            },
+            {
+              "id": "enchant.stat_2954116742|41512"
+            },
+            {
+              "id": "enchant.stat_2954116742|23935"
+            },
+            {
+              "id": "enchant.stat_2954116742|48014"
+            },
+            {
+              "id": "enchant.stat_2954116742|57379"
+            },
+            {
+              "id": "enchant.stat_2954116742|11886"
+            },
+            {
+              "id": "enchant.stat_2954116742|56366"
+            },
+            {
+              "id": "enchant.stat_2954116742|45013"
+            },
+            {
+              "id": "enchant.stat_2954116742|7604"
+            },
+            {
+              "id": "enchant.stat_2954116742|6229"
+            },
+            {
+              "id": "enchant.stat_2954116742|17372"
+            },
+            {
+              "id": "enchant.stat_2954116742|53527"
+            },
+            {
+              "id": "enchant.stat_2954116742|1087"
+            },
+            {
+              "id": "enchant.stat_2954116742|10201"
+            },
+            {
+              "id": "enchant.stat_2954116742|23557"
+            },
+            {
+              "id": "enchant.stat_2954116742|38888"
+            },
+            {
+              "id": "enchant.stat_2954116742|4238"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Projectile": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|12822"
+            },
+            {
+              "id": "enchant.stat_2954116742|43829"
+            },
+            {
+              "id": "enchant.stat_2954116742|31356"
+            },
+            {
+              "id": "enchant.stat_2954116742|37806"
+            },
+            {
+              "id": "enchant.stat_2954116742|50795"
+            },
+            {
+              "id": "enchant.stat_2954116742|9472"
+            },
+            {
+              "id": "enchant.stat_2954116742|38479"
+            },
+            {
+              "id": "enchant.stat_2954116742|29514"
+            },
+            {
+              "id": "enchant.stat_2954116742|27761"
+            },
+            {
+              "id": "enchant.stat_2954116742|8904"
+            },
+            {
+              "id": "enchant.stat_2954116742|60764"
+            },
+            {
+              "id": "enchant.stat_2954116742|9227"
+            },
+            {
+              "id": "enchant.stat_2954116742|48215"
+            },
+            {
+              "id": "enchant.stat_2954116742|11826"
+            },
+            {
+              "id": "enchant.stat_2954116742|28329"
+            },
+            {
+              "id": "enchant.stat_2954116742|26107"
+            },
+            {
+              "id": "enchant.stat_2954116742|47560"
+            },
+            {
+              "id": "enchant.stat_2954116742|4709"
+            },
+            {
+              "id": "enchant.stat_2954116742|56016"
+            },
+            {
+              "id": "enchant.stat_2954116742|56366"
+            },
+            {
+              "id": "enchant.stat_2954116742|7651"
+            },
+            {
+              "id": "enchant.stat_2954116742|4534"
+            },
+            {
+              "id": "enchant.stat_2954116742|19337"
+            },
+            {
+              "id": "enchant.stat_2954116742|19236"
+            },
+            {
+              "id": "enchant.stat_2954116742|38614"
+            },
+            {
+              "id": "enchant.stat_2954116742|33542"
+            },
+            {
+              "id": "enchant.stat_2954116742|53566"
+            },
+            {
+              "id": "enchant.stat_2954116742|62001"
+            },
+            {
+              "id": "enchant.stat_2954116742|46296"
+            },
+            {
+              "id": "enchant.stat_2954116742|55060"
+            },
+            {
+              "id": "enchant.stat_2954116742|55308"
+            },
+            {
+              "id": "enchant.stat_2954116742|42302"
+            },
+            {
+              "id": "enchant.stat_2954116742|5802"
+            },
+            {
+              "id": "enchant.stat_2954116742|45777"
+            },
+            {
+              "id": "enchant.stat_2954116742|56714"
+            },
+            {
+              "id": "enchant.stat_2954116742|23221"
+            },
+            {
+              "id": "enchant.stat_2954116742|35564"
+            },
+            {
+              "id": "enchant.stat_2954116742|2335"
+            },
+            {
+              "id": "enchant.stat_2954116742|20008"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Area of Effect": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|50253"
+            },
+            {
+              "id": "enchant.stat_2954116742|43854"
+            },
+            {
+              "id": "enchant.stat_2954116742|16940"
+            },
+            {
+              "id": "enchant.stat_2954116742|58817"
+            },
+            {
+              "id": "enchant.stat_2954116742|35560"
+            },
+            {
+              "id": "enchant.stat_2954116742|20397"
+            },
+            {
+              "id": "enchant.stat_2954116742|5642"
+            },
+            {
+              "id": "enchant.stat_2954116742|21816"
+            },
+            {
+              "id": "enchant.stat_2954116742|49770"
+            },
+            {
+              "id": "enchant.stat_2954116742|53237"
+            },
+            {
+              "id": "enchant.stat_2954116742|52684"
+            },
+            {
+              "id": "enchant.stat_2954116742|26070"
+            },
+            {
+              "id": "enchant.stat_2954116742|712"
+            },
+            {
+              "id": "enchant.stat_2954116742|39347"
+            },
+            {
+              "id": "enchant.stat_2954116742|6514"
+            },
+            {
+              "id": "enchant.stat_2954116742|32799"
+            },
+            {
+              "id": "enchant.stat_2954116742|9472"
+            },
+            {
+              "id": "enchant.stat_2954116742|5410"
+            },
+            {
+              "id": "enchant.stat_2954116742|21213"
+            },
+            {
+              "id": "enchant.stat_2954116742|9290"
+            },
+            {
+              "id": "enchant.stat_2954116742|47363"
+            },
+            {
+              "id": "enchant.stat_2954116742|35739"
+            },
+            {
+              "id": "enchant.stat_2954116742|4810"
+            },
+            {
+              "id": "enchant.stat_2954116742|64326"
+            },
+            {
+              "id": "enchant.stat_2954116742|17664"
+            },
+            {
+              "id": "enchant.stat_2954116742|24387"
+            },
+            {
+              "id": "enchant.stat_2954116742|48006"
+            },
+            {
+              "id": "enchant.stat_2954116742|44573"
+            },
+            {
+              "id": "enchant.stat_2954116742|1420"
+            },
+            {
+              "id": "enchant.stat_2954116742|57190"
+            },
+            {
+              "id": "enchant.stat_2954116742|7302"
+            },
+            {
+              "id": "enchant.stat_2954116742|7542"
+            },
+            {
+              "id": "enchant.stat_2954116742|2814"
+            },
+            {
+              "id": "enchant.stat_2954116742|65243"
+            },
+            {
+              "id": "enchant.stat_2954116742|21206"
+            },
+            {
+              "id": "enchant.stat_2954116742|53607"
+            },
+            {
+              "id": "enchant.stat_2954116742|39911"
+            },
+            {
+              "id": "enchant.stat_2954116742|20827"
+            },
+            {
+              "id": "enchant.stat_2954116742|11645"
+            },
+            {
+              "id": "enchant.stat_2954116742|63031"
+            },
+            {
+              "id": "enchant.stat_2954116742|14865"
+            },
+            {
+              "id": "enchant.stat_2954116742|14945"
+            },
+            {
+              "id": "enchant.stat_2954116742|29762"
+            },
+            {
+              "id": "enchant.stat_2954116742|9896"
+            },
+            {
+              "id": "enchant.stat_2954116742|27290"
+            },
+            {
+              "id": "enchant.stat_2954116742|32655"
+            },
+            {
+              "id": "enchant.stat_2954116742|16626"
+            },
+            {
+              "id": "enchant.stat_2954116742|64443"
+            },
+            {
+              "id": "enchant.stat_2954116742|23227"
+            },
+            {
+              "id": "enchant.stat_2954116742|1861"
+            },
+            {
+              "id": "enchant.stat_2954116742|40687"
+            },
+            {
+              "id": "enchant.stat_2954116742|55375"
+            },
+            {
+              "id": "enchant.stat_2954116742|31826"
+            },
+            {
+              "id": "enchant.stat_2954116742|27108"
+            },
+            {
+              "id": "enchant.stat_2954116742|34340"
+            },
+            {
+              "id": "enchant.stat_2954116742|37266"
+            },
+            {
+              "id": "enchant.stat_2954116742|20677"
+            },
+            {
+              "id": "enchant.stat_2954116742|35918"
+            },
+            {
+              "id": "enchant.stat_2954116742|21784"
+            },
+            {
+              "id": "enchant.stat_2954116742|24766"
+            },
+            {
+              "id": "enchant.stat_2954116742|8531"
+            },
+            {
+              "id": "enchant.stat_2954116742|37872"
+            },
+            {
+              "id": "enchant.stat_2954116742|45013"
+            },
+            {
+              "id": "enchant.stat_2954116742|32071"
+            },
+            {
+              "id": "enchant.stat_2954116742|50884"
+            },
+            {
+              "id": "enchant.stat_2954116742|26356"
+            },
+            {
+              "id": "enchant.stat_2954116742|54814"
+            },
+            {
+              "id": "enchant.stat_2954116742|55450"
+            },
+            {
+              "id": "enchant.stat_2954116742|62609"
+            },
+            {
+              "id": "enchant.stat_2954116742|10029"
+            },
+            {
+              "id": "enchant.stat_2954116742|25361"
+            },
+            {
+              "id": "enchant.stat_2954116742|33400"
+            },
+            {
+              "id": "enchant.stat_2954116742|8660"
+            },
+            {
+              "id": "enchant.stat_2954116742|8957"
+            },
+            {
+              "id": "enchant.stat_2954116742|60269"
+            },
+            {
+              "id": "enchant.stat_2954116742|8483"
+            },
+            {
+              "id": "enchant.stat_2954116742|1087"
+            },
+            {
+              "id": "enchant.stat_2954116742|1594"
+            },
+            {
+              "id": "enchant.stat_2954116742|19183"
+            },
+            {
+              "id": "enchant.stat_2954116742|48734"
+            },
+            {
+              "id": "enchant.stat_2954116742|53600"
+            },
+            {
+              "id": "enchant.stat_2954116742|40904"
+            },
+            {
+              "id": "enchant.stat_2954116742|53187"
+            },
+            {
+              "id": "enchant.stat_2954116742|14761"
+            },
+            {
+              "id": "enchant.stat_2954116742|44373"
+            },
+            {
+              "id": "enchant.stat_2954116742|50485"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Elemental": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|43250"
+            },
+            {
+              "id": "enchant.stat_2954116742|59938"
+            },
+            {
+              "id": "enchant.stat_2954116742|55817"
+            },
+            {
+              "id": "enchant.stat_2954116742|58016"
+            },
+            {
+              "id": "enchant.stat_2954116742|42045"
+            },
+            {
+              "id": "enchant.stat_2954116742|27434"
+            },
+            {
+              "id": "enchant.stat_2954116742|15825"
+            },
+            {
+              "id": "enchant.stat_2954116742|7777"
+            },
+            {
+              "id": "enchant.stat_2954116742|31433"
+            },
+            {
+              "id": "enchant.stat_2954116742|21213"
+            },
+            {
+              "id": "enchant.stat_2954116742|34617"
+            },
+            {
+              "id": "enchant.stat_2954116742|15740"
+            },
+            {
+              "id": "enchant.stat_2954116742|19715"
+            },
+            {
+              "id": "enchant.stat_2954116742|38895"
+            },
+            {
+              "id": "enchant.stat_2954116742|61026"
+            },
+            {
+              "id": "enchant.stat_2954116742|32151"
+            },
+            {
+              "id": "enchant.stat_2954116742|5332"
+            },
+            {
+              "id": "enchant.stat_2954116742|2344"
+            },
+            {
+              "id": "enchant.stat_2954116742|58894"
+            },
+            {
+              "id": "enchant.stat_2954116742|60692"
+            },
+            {
+              "id": "enchant.stat_2954116742|5257"
+            },
+            {
+              "id": "enchant.stat_2954116742|5703"
+            },
+            {
+              "id": "enchant.stat_2954116742|55708"
+            },
+            {
+              "id": "enchant.stat_2954116742|8782"
+            },
+            {
+              "id": "enchant.stat_2954116742|24087"
+            },
+            {
+              "id": "enchant.stat_2954116742|39050"
+            },
+            {
+              "id": "enchant.stat_2954116742|48581"
+            },
+            {
+              "id": "enchant.stat_2954116742|55835"
+            },
+            {
+              "id": "enchant.stat_2954116742|10423"
+            },
+            {
+              "id": "enchant.stat_2954116742|40990"
+            },
+            {
+              "id": "enchant.stat_2954116742|60464"
+            },
+            {
+              "id": "enchant.stat_2954116742|9968"
+            },
+            {
+              "id": "enchant.stat_2954116742|3985"
+            },
+            {
+              "id": "enchant.stat_2954116742|17725"
+            },
+            {
+              "id": "enchant.stat_2954116742|41972"
+            },
+            {
+              "id": "enchant.stat_2954116742|12611"
+            },
+            {
+              "id": "enchant.stat_2954116742|4959"
+            },
+            {
+              "id": "enchant.stat_2954116742|38965"
+            },
+            {
+              "id": "enchant.stat_2954116742|24764"
+            },
+            {
+              "id": "enchant.stat_2954116742|59387"
+            },
+            {
+              "id": "enchant.stat_2954116742|4661"
+            },
+            {
+              "id": "enchant.stat_2954116742|48649"
+            },
+            {
+              "id": "enchant.stat_2954116742|41394"
+            },
+            {
+              "id": "enchant.stat_2954116742|9863"
+            },
+            {
+              "id": "enchant.stat_2954116742|1861"
+            },
+            {
+              "id": "enchant.stat_2954116742|62887"
+            },
+            {
+              "id": "enchant.stat_2954116742|13542"
+            },
+            {
+              "id": "enchant.stat_2954116742|27779"
+            },
+            {
+              "id": "enchant.stat_2954116742|64770"
+            },
+            {
+              "id": "enchant.stat_2954116742|53265"
+            },
+            {
+              "id": "enchant.stat_2954116742|52199"
+            },
+            {
+              "id": "enchant.stat_2954116742|17260"
+            },
+            {
+              "id": "enchant.stat_2954116742|50884"
+            },
+            {
+              "id": "enchant.stat_2954116742|62034"
+            },
+            {
+              "id": "enchant.stat_2954116742|25823"
+            },
+            {
+              "id": "enchant.stat_2954116742|42070"
+            },
+            {
+              "id": "enchant.stat_2954116742|15644"
+            },
+            {
+              "id": "enchant.stat_2954116742|17229"
+            },
+            {
+              "id": "enchant.stat_2954116742|3348"
+            },
+            {
+              "id": "enchant.stat_2954116742|26104"
+            },
+            {
+              "id": "enchant.stat_2954116742|1603"
+            },
+            {
+              "id": "enchant.stat_2954116742|43139"
+            },
+            {
+              "id": "enchant.stat_2954116742|38535"
+            },
+            {
+              "id": "enchant.stat_2954116742|33922"
+            },
+            {
+              "id": "enchant.stat_2954116742|18419"
+            },
+            {
+              "id": "enchant.stat_2954116742|18157"
+            },
+            {
+              "id": "enchant.stat_2954116742|4547"
+            },
+            {
+              "id": "enchant.stat_2954116742|33585"
+            },
+            {
+              "id": "enchant.stat_2954116742|31955"
+            },
+            {
+              "id": "enchant.stat_2954116742|35417"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Fire & Ignite": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|12245"
+            },
+            {
+              "id": "enchant.stat_2954116742|31356"
+            },
+            {
+              "id": "enchant.stat_2954116742|143"
+            },
+            {
+              "id": "enchant.stat_2954116742|25753"
+            },
+            {
+              "id": "enchant.stat_2954116742|24655"
+            },
+            {
+              "id": "enchant.stat_2954116742|53294"
+            },
+            {
+              "id": "enchant.stat_2954116742|8554"
+            },
+            {
+              "id": "enchant.stat_2954116742|6544"
+            },
+            {
+              "id": "enchant.stat_2954116742|35324"
+            },
+            {
+              "id": "enchant.stat_2954116742|4627"
+            },
+            {
+              "id": "enchant.stat_2954116742|29514"
+            },
+            {
+              "id": "enchant.stat_2954116742|28044"
+            },
+            {
+              "id": "enchant.stat_2954116742|20511"
+            },
+            {
+              "id": "enchant.stat_2954116742|19715"
+            },
+            {
+              "id": "enchant.stat_2954116742|5332"
+            },
+            {
+              "id": "enchant.stat_2954116742|64326"
+            },
+            {
+              "id": "enchant.stat_2954116742|38570"
+            },
+            {
+              "id": "enchant.stat_2954116742|37967"
+            },
+            {
+              "id": "enchant.stat_2954116742|32858"
+            },
+            {
+              "id": "enchant.stat_2954116742|60692"
+            },
+            {
+              "id": "enchant.stat_2954116742|43423"
+            },
+            {
+              "id": "enchant.stat_2954116742|2814"
+            },
+            {
+              "id": "enchant.stat_2954116742|39050"
+            },
+            {
+              "id": "enchant.stat_2954116742|36333"
+            },
+            {
+              "id": "enchant.stat_2954116742|21206"
+            },
+            {
+              "id": "enchant.stat_2954116742|10423"
+            },
+            {
+              "id": "enchant.stat_2954116742|56112"
+            },
+            {
+              "id": "enchant.stat_2954116742|60464"
+            },
+            {
+              "id": "enchant.stat_2954116742|54911"
+            },
+            {
+              "id": "enchant.stat_2954116742|59657"
+            },
+            {
+              "id": "enchant.stat_2954116742|52669"
+            },
+            {
+              "id": "enchant.stat_2954116742|62963"
+            },
+            {
+              "id": "enchant.stat_2954116742|43584"
+            },
+            {
+              "id": "enchant.stat_2954116742|24630"
+            },
+            {
+              "id": "enchant.stat_2954116742|372"
+            },
+            {
+              "id": "enchant.stat_2954116742|41935"
+            },
+            {
+              "id": "enchant.stat_2954116742|23935"
+            },
+            {
+              "id": "enchant.stat_2954116742|28329"
+            },
+            {
+              "id": "enchant.stat_2954116742|32932"
+            },
+            {
+              "id": "enchant.stat_2954116742|53030"
+            },
+            {
+              "id": "enchant.stat_2954116742|62310"
+            },
+            {
+              "id": "enchant.stat_2954116742|61354"
+            },
+            {
+              "id": "enchant.stat_2954116742|65016"
+            },
+            {
+              "id": "enchant.stat_2954116742|3663"
+            },
+            {
+              "id": "enchant.stat_2954116742|43939"
+            },
+            {
+              "id": "enchant.stat_2954116742|11392"
+            },
+            {
+              "id": "enchant.stat_2954116742|51868"
+            },
+            {
+              "id": "enchant.stat_2954116742|36100"
+            },
+            {
+              "id": "enchant.stat_2954116742|47560"
+            },
+            {
+              "id": "enchant.stat_2954116742|24438"
+            },
+            {
+              "id": "enchant.stat_2954116742|44753"
+            },
+            {
+              "id": "enchant.stat_2954116742|42390"
+            },
+            {
+              "id": "enchant.stat_2954116742|38614"
+            },
+            {
+              "id": "enchant.stat_2954116742|14265"
+            },
+            {
+              "id": "enchant.stat_2954116742|33542"
+            },
+            {
+              "id": "enchant.stat_2954116742|61309"
+            },
+            {
+              "id": "enchant.stat_2954116742|37619"
+            },
+            {
+              "id": "enchant.stat_2954116742|53566"
+            },
+            {
+              "id": "enchant.stat_2954116742|39884"
+            },
+            {
+              "id": "enchant.stat_2954116742|23630"
+            },
+            {
+              "id": "enchant.stat_2954116742|63037"
+            },
+            {
+              "id": "enchant.stat_2954116742|31326"
+            },
+            {
+              "id": "enchant.stat_2954116742|54148"
+            },
+            {
+              "id": "enchant.stat_2954116742|29530"
+            },
+            {
+              "id": "enchant.stat_2954116742|55449"
+            },
+            {
+              "id": "enchant.stat_2954116742|19391"
+            },
+            {
+              "id": "enchant.stat_2954116742|18419"
+            },
+            {
+              "id": "enchant.stat_2954116742|56156"
+            },
+            {
+              "id": "enchant.stat_2954116742|28542"
+            },
+            {
+              "id": "enchant.stat_2954116742|28482"
+            },
+            {
+              "id": "enchant.stat_2954116742|4547"
+            },
+            {
+              "id": "enchant.stat_2954116742|11366"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Cold & Freeze": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|38329"
+            },
+            {
+              "id": "enchant.stat_2954116742|48925"
+            },
+            {
+              "id": "enchant.stat_2954116742|49214"
+            },
+            {
+              "id": "enchant.stat_2954116742|52568"
+            },
+            {
+              "id": "enchant.stat_2954116742|24721"
+            },
+            {
+              "id": "enchant.stat_2954116742|18086"
+            },
+            {
+              "id": "enchant.stat_2954116742|63400"
+            },
+            {
+              "id": "enchant.stat_2954116742|23427"
+            },
+            {
+              "id": "enchant.stat_2954116742|5686"
+            },
+            {
+              "id": "enchant.stat_2954116742|4627"
+            },
+            {
+              "id": "enchant.stat_2954116742|35618"
+            },
+            {
+              "id": "enchant.stat_2954116742|26518"
+            },
+            {
+              "id": "enchant.stat_2954116742|28044"
+            },
+            {
+              "id": "enchant.stat_2954116742|5332"
+            },
+            {
+              "id": "enchant.stat_2954116742|4914"
+            },
+            {
+              "id": "enchant.stat_2954116742|16142"
+            },
+            {
+              "id": "enchant.stat_2954116742|37967"
+            },
+            {
+              "id": "enchant.stat_2954116742|40073"
+            },
+            {
+              "id": "enchant.stat_2954116742|5257"
+            },
+            {
+              "id": "enchant.stat_2954116742|10612"
+            },
+            {
+              "id": "enchant.stat_2954116742|43423"
+            },
+            {
+              "id": "enchant.stat_2954116742|9928"
+            },
+            {
+              "id": "enchant.stat_2954116742|19955"
+            },
+            {
+              "id": "enchant.stat_2954116742|39050"
+            },
+            {
+              "id": "enchant.stat_2954116742|55835"
+            },
+            {
+              "id": "enchant.stat_2954116742|49356"
+            },
+            {
+              "id": "enchant.stat_2954116742|33852"
+            },
+            {
+              "id": "enchant.stat_2954116742|48699"
+            },
+            {
+              "id": "enchant.stat_2954116742|20289"
+            },
+            {
+              "id": "enchant.stat_2954116742|50715"
+            },
+            {
+              "id": "enchant.stat_2954116742|17725"
+            },
+            {
+              "id": "enchant.stat_2954116742|41972"
+            },
+            {
+              "id": "enchant.stat_2954116742|44974"
+            },
+            {
+              "id": "enchant.stat_2954116742|26331"
+            },
+            {
+              "id": "enchant.stat_2954116742|4959"
+            },
+            {
+              "id": "enchant.stat_2954116742|28329"
+            },
+            {
+              "id": "enchant.stat_2954116742|23907"
+            },
+            {
+              "id": "enchant.stat_2954116742|4031"
+            },
+            {
+              "id": "enchant.stat_2954116742|47270"
+            },
+            {
+              "id": "enchant.stat_2954116742|60878"
+            },
+            {
+              "id": "enchant.stat_2954116742|53835"
+            },
+            {
+              "id": "enchant.stat_2954116742|50239"
+            },
+            {
+              "id": "enchant.stat_2954116742|34316"
+            },
+            {
+              "id": "enchant.stat_2954116742|2863"
+            },
+            {
+              "id": "enchant.stat_2954116742|9421"
+            },
+            {
+              "id": "enchant.stat_2954116742|13693"
+            },
+            {
+              "id": "enchant.stat_2954116742|62237"
+            },
+            {
+              "id": "enchant.stat_2954116742|48658"
+            },
+            {
+              "id": "enchant.stat_2954116742|64415"
+            },
+            {
+              "id": "enchant.stat_2954116742|40803"
+            },
+            {
+              "id": "enchant.stat_2954116742|23362"
+            },
+            {
+              "id": "enchant.stat_2954116742|55114"
+            },
+            {
+              "id": "enchant.stat_2954116742|61921"
+            },
+            {
+              "id": "enchant.stat_2954116742|336"
+            },
+            {
+              "id": "enchant.stat_2954116742|22726"
+            },
+            {
+              "id": "enchant.stat_2954116742|43396"
+            },
+            {
+              "id": "enchant.stat_2954116742|18419"
+            },
+            {
+              "id": "enchant.stat_2954116742|19722"
+            },
+            {
+              "id": "enchant.stat_2954116742|4579"
+            },
+            {
+              "id": "enchant.stat_2954116742|64543"
+            },
+            {
+              "id": "enchant.stat_2954116742|12998"
+            },
+            {
+              "id": "enchant.stat_2954116742|7809"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Lightning & Shock": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|23764"
+            },
+            {
+              "id": "enchant.stat_2954116742|21816"
+            },
+            {
+              "id": "enchant.stat_2954116742|49770"
+            },
+            {
+              "id": "enchant.stat_2954116742|50498"
+            },
+            {
+              "id": "enchant.stat_2954116742|37806"
+            },
+            {
+              "id": "enchant.stat_2954116742|61338"
+            },
+            {
+              "id": "enchant.stat_2954116742|9535"
+            },
+            {
+              "id": "enchant.stat_2954116742|63400"
+            },
+            {
+              "id": "enchant.stat_2954116742|28044"
+            },
+            {
+              "id": "enchant.stat_2954116742|52257"
+            },
+            {
+              "id": "enchant.stat_2954116742|50687"
+            },
+            {
+              "id": "enchant.stat_2954116742|5332"
+            },
+            {
+              "id": "enchant.stat_2954116742|40073"
+            },
+            {
+              "id": "enchant.stat_2954116742|5703"
+            },
+            {
+              "id": "enchant.stat_2954116742|55708"
+            },
+            {
+              "id": "enchant.stat_2954116742|56988"
+            },
+            {
+              "id": "enchant.stat_2954116742|30546"
+            },
+            {
+              "id": "enchant.stat_2954116742|56767"
+            },
+            {
+              "id": "enchant.stat_2954116742|26291"
+            },
+            {
+              "id": "enchant.stat_2954116742|7275"
+            },
+            {
+              "id": "enchant.stat_2954116742|36364"
+            },
+            {
+              "id": "enchant.stat_2954116742|43090"
+            },
+            {
+              "id": "enchant.stat_2954116742|15991"
+            },
+            {
+              "id": "enchant.stat_2954116742|43423"
+            },
+            {
+              "id": "enchant.stat_2954116742|8273"
+            },
+            {
+              "id": "enchant.stat_2954116742|39050"
+            },
+            {
+              "id": "enchant.stat_2954116742|40990"
+            },
+            {
+              "id": "enchant.stat_2954116742|9968"
+            },
+            {
+              "id": "enchant.stat_2954116742|49356"
+            },
+            {
+              "id": "enchant.stat_2954116742|12337"
+            },
+            {
+              "id": "enchant.stat_2954116742|32301"
+            },
+            {
+              "id": "enchant.stat_2954116742|27875"
+            },
+            {
+              "id": "enchant.stat_2954116742|19195"
+            },
+            {
+              "id": "enchant.stat_2954116742|40480"
+            },
+            {
+              "id": "enchant.stat_2954116742|23907"
+            },
+            {
+              "id": "enchant.stat_2954116742|13738"
+            },
+            {
+              "id": "enchant.stat_2954116742|44566"
+            },
+            {
+              "id": "enchant.stat_2954116742|60878"
+            },
+            {
+              "id": "enchant.stat_2954116742|64770"
+            },
+            {
+              "id": "enchant.stat_2954116742|47635"
+            },
+            {
+              "id": "enchant.stat_2954116742|15083"
+            },
+            {
+              "id": "enchant.stat_2954116742|28975"
+            },
+            {
+              "id": "enchant.stat_2954116742|62185"
+            },
+            {
+              "id": "enchant.stat_2954116742|35743"
+            },
+            {
+              "id": "enchant.stat_2954116742|60619"
+            },
+            {
+              "id": "enchant.stat_2954116742|29800"
+            },
+            {
+              "id": "enchant.stat_2954116742|32448"
+            },
+            {
+              "id": "enchant.stat_2954116742|46024"
+            },
+            {
+              "id": "enchant.stat_2954116742|55114"
+            },
+            {
+              "id": "enchant.stat_2954116742|11578"
+            },
+            {
+              "id": "enchant.stat_2954116742|61921"
+            },
+            {
+              "id": "enchant.stat_2954116742|336"
+            },
+            {
+              "id": "enchant.stat_2954116742|22726"
+            },
+            {
+              "id": "enchant.stat_2954116742|47387"
+            },
+            {
+              "id": "enchant.stat_2954116742|13515"
+            },
+            {
+              "id": "enchant.stat_2954116742|42065"
+            },
+            {
+              "id": "enchant.stat_2954116742|18419"
+            },
+            {
+              "id": "enchant.stat_2954116742|63585"
+            },
+            {
+              "id": "enchant.stat_2954116742|64543"
+            },
+            {
+              "id": "enchant.stat_2954116742|19249"
+            },
+            {
+              "id": "enchant.stat_2954116742|24344"
+            },
+            {
+              "id": "enchant.stat_2954116742|7809"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Physical & Bleed": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|6655"
+            },
+            {
+              "id": "enchant.stat_2954116742|43088"
+            },
+            {
+              "id": "enchant.stat_2954116742|49088"
+            },
+            {
+              "id": "enchant.stat_2954116742|28272"
+            },
+            {
+              "id": "enchant.stat_2954116742|22817"
+            },
+            {
+              "id": "enchant.stat_2954116742|64240"
+            },
+            {
+              "id": "enchant.stat_2954116742|10873"
+            },
+            {
+              "id": "enchant.stat_2954116742|18308"
+            },
+            {
+              "id": "enchant.stat_2954116742|57538"
+            },
+            {
+              "id": "enchant.stat_2954116742|52684"
+            },
+            {
+              "id": "enchant.stat_2954116742|54990"
+            },
+            {
+              "id": "enchant.stat_2954116742|47853"
+            },
+            {
+              "id": "enchant.stat_2954116742|33229"
+            },
+            {
+              "id": "enchant.stat_2954116742|6544"
+            },
+            {
+              "id": "enchant.stat_2954116742|31433"
+            },
+            {
+              "id": "enchant.stat_2954116742|63400"
+            },
+            {
+              "id": "enchant.stat_2954116742|9290"
+            },
+            {
+              "id": "enchant.stat_2954116742|34617"
+            },
+            {
+              "id": "enchant.stat_2954116742|54640"
+            },
+            {
+              "id": "enchant.stat_2954116742|20511"
+            },
+            {
+              "id": "enchant.stat_2954116742|42981"
+            },
+            {
+              "id": "enchant.stat_2954116742|32507"
+            },
+            {
+              "id": "enchant.stat_2954116742|7128"
+            },
+            {
+              "id": "enchant.stat_2954116742|56767"
+            },
+            {
+              "id": "enchant.stat_2954116742|7275"
+            },
+            {
+              "id": "enchant.stat_2954116742|59781"
+            },
+            {
+              "id": "enchant.stat_2954116742|23685"
+            },
+            {
+              "id": "enchant.stat_2954116742|15443"
+            },
+            {
+              "id": "enchant.stat_2954116742|30720"
+            },
+            {
+              "id": "enchant.stat_2954116742|52977"
+            },
+            {
+              "id": "enchant.stat_2954116742|41601"
+            },
+            {
+              "id": "enchant.stat_2954116742|48103"
+            },
+            {
+              "id": "enchant.stat_2954116742|23227"
+            },
+            {
+              "id": "enchant.stat_2954116742|63365"
+            },
+            {
+              "id": "enchant.stat_2954116742|19644"
+            },
+            {
+              "id": "enchant.stat_2954116742|44952"
+            },
+            {
+              "id": "enchant.stat_2954116742|23738"
+            },
+            {
+              "id": "enchant.stat_2954116742|27513"
+            },
+            {
+              "id": "enchant.stat_2954116742|15287"
+            },
+            {
+              "id": "enchant.stat_2954116742|11392"
+            },
+            {
+              "id": "enchant.stat_2954116742|55982"
+            },
+            {
+              "id": "enchant.stat_2954116742|24438"
+            },
+            {
+              "id": "enchant.stat_2954116742|36630"
+            },
+            {
+              "id": "enchant.stat_2954116742|58183"
+            },
+            {
+              "id": "enchant.stat_2954116742|42390"
+            },
+            {
+              "id": "enchant.stat_2954116742|56016"
+            },
+            {
+              "id": "enchant.stat_2954116742|49661"
+            },
+            {
+              "id": "enchant.stat_2954116742|17330"
+            },
+            {
+              "id": "enchant.stat_2954116742|42714"
+            },
+            {
+              "id": "enchant.stat_2954116742|42354"
+            },
+            {
+              "id": "enchant.stat_2954116742|3188"
+            },
+            {
+              "id": "enchant.stat_2954116742|665"
+            },
+            {
+              "id": "enchant.stat_2954116742|61703"
+            },
+            {
+              "id": "enchant.stat_2954116742|64415"
+            },
+            {
+              "id": "enchant.stat_2954116742|37742"
+            },
+            {
+              "id": "enchant.stat_2954116742|33216"
+            },
+            {
+              "id": "enchant.stat_2954116742|39881"
+            },
+            {
+              "id": "enchant.stat_2954116742|61104"
+            },
+            {
+              "id": "enchant.stat_2954116742|34908"
+            },
+            {
+              "id": "enchant.stat_2954116742|63086"
+            },
+            {
+              "id": "enchant.stat_2954116742|19183"
+            },
+            {
+              "id": "enchant.stat_2954116742|60138"
+            },
+            {
+              "id": "enchant.stat_2954116742|56714"
+            },
+            {
+              "id": "enchant.stat_2954116742|22864"
+            },
+            {
+              "id": "enchant.stat_2954116742|48774"
+            },
+            {
+              "id": "enchant.stat_2954116742|8831"
+            },
+            {
+              "id": "enchant.stat_2954116742|60034"
+            },
+            {
+              "id": "enchant.stat_2954116742|2843"
+            },
+            {
+              "id": "enchant.stat_2954116742|18357"
+            },
+            {
+              "id": "enchant.stat_2954116742|7782"
+            },
+            {
+              "id": "enchant.stat_2954116742|10169"
+            },
+            {
+              "id": "enchant.stat_2954116742|40904"
+            },
+            {
+              "id": "enchant.stat_2954116742|31755"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Chaos & Poison": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|43088"
+            },
+            {
+              "id": "enchant.stat_2954116742|143"
+            },
+            {
+              "id": "enchant.stat_2954116742|4423"
+            },
+            {
+              "id": "enchant.stat_2954116742|47853"
+            },
+            {
+              "id": "enchant.stat_2954116742|34478"
+            },
+            {
+              "id": "enchant.stat_2954116742|15986"
+            },
+            {
+              "id": "enchant.stat_2954116742|43677"
+            },
+            {
+              "id": "enchant.stat_2954116742|7706"
+            },
+            {
+              "id": "enchant.stat_2954116742|63074"
+            },
+            {
+              "id": "enchant.stat_2954116742|20495"
+            },
+            {
+              "id": "enchant.stat_2954116742|4931"
+            },
+            {
+              "id": "enchant.stat_2954116742|52245"
+            },
+            {
+              "id": "enchant.stat_2954116742|32858"
+            },
+            {
+              "id": "enchant.stat_2954116742|30720"
+            },
+            {
+              "id": "enchant.stat_2954116742|38628"
+            },
+            {
+              "id": "enchant.stat_2954116742|52191"
+            },
+            {
+              "id": "enchant.stat_2954116742|41601"
+            },
+            {
+              "id": "enchant.stat_2954116742|59657"
+            },
+            {
+              "id": "enchant.stat_2954116742|13844"
+            },
+            {
+              "id": "enchant.stat_2954116742|5660"
+            },
+            {
+              "id": "enchant.stat_2954116742|36085"
+            },
+            {
+              "id": "enchant.stat_2954116742|33755"
+            },
+            {
+              "id": "enchant.stat_2954116742|61741"
+            },
+            {
+              "id": "enchant.stat_2954116742|63431"
+            },
+            {
+              "id": "enchant.stat_2954116742|19644"
+            },
+            {
+              "id": "enchant.stat_2954116742|56063"
+            },
+            {
+              "id": "enchant.stat_2954116742|42959"
+            },
+            {
+              "id": "enchant.stat_2954116742|23738"
+            },
+            {
+              "id": "enchant.stat_2954116742|55982"
+            },
+            {
+              "id": "enchant.stat_2954116742|55149"
+            },
+            {
+              "id": "enchant.stat_2954116742|8957"
+            },
+            {
+              "id": "enchant.stat_2954116742|34473"
+            },
+            {
+              "id": "enchant.stat_2954116742|2138"
+            },
+            {
+              "id": "enchant.stat_2954116742|14934"
+            },
+            {
+              "id": "enchant.stat_2954116742|63759"
+            },
+            {
+              "id": "enchant.stat_2954116742|2843"
+            },
+            {
+              "id": "enchant.stat_2954116742|261"
+            },
+            {
+              "id": "enchant.stat_2954116742|2134"
+            },
+            {
+              "id": "enchant.stat_2954116742|33585"
+            },
+            {
+              "id": "enchant.stat_2954116742|36507"
+            },
+            {
+              "id": "enchant.stat_2954116742|3492"
+            },
+            {
+              "id": "enchant.stat_2954116742|44373"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Ailment & DoT": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|43829"
+            },
+            {
+              "id": "enchant.stat_2954116742|59938"
+            },
+            {
+              "id": "enchant.stat_2954116742|7777"
+            },
+            {
+              "id": "enchant.stat_2954116742|47994"
+            },
+            {
+              "id": "enchant.stat_2954116742|29726"
+            },
+            {
+              "id": "enchant.stat_2954116742|9290"
+            },
+            {
+              "id": "enchant.stat_2954116742|44330"
+            },
+            {
+              "id": "enchant.stat_2954116742|5332"
+            },
+            {
+              "id": "enchant.stat_2954116742|5594"
+            },
+            {
+              "id": "enchant.stat_2954116742|14343"
+            },
+            {
+              "id": "enchant.stat_2954116742|3894"
+            },
+            {
+              "id": "enchant.stat_2954116742|39050"
+            },
+            {
+              "id": "enchant.stat_2954116742|48581"
+            },
+            {
+              "id": "enchant.stat_2954116742|55835"
+            },
+            {
+              "id": "enchant.stat_2954116742|10423"
+            },
+            {
+              "id": "enchant.stat_2954116742|40990"
+            },
+            {
+              "id": "enchant.stat_2954116742|60464"
+            },
+            {
+              "id": "enchant.stat_2954116742|55"
+            },
+            {
+              "id": "enchant.stat_2954116742|19546"
+            },
+            {
+              "id": "enchant.stat_2954116742|9968"
+            },
+            {
+              "id": "enchant.stat_2954116742|9020"
+            },
+            {
+              "id": "enchant.stat_2954116742|13844"
+            },
+            {
+              "id": "enchant.stat_2954116742|34531"
+            },
+            {
+              "id": "enchant.stat_2954116742|12611"
+            },
+            {
+              "id": "enchant.stat_2954116742|48617"
+            },
+            {
+              "id": "enchant.stat_2954116742|9736"
+            },
+            {
+              "id": "enchant.stat_2954116742|46182"
+            },
+            {
+              "id": "enchant.stat_2954116742|18496"
+            },
+            {
+              "id": "enchant.stat_2954116742|934"
+            },
+            {
+              "id": "enchant.stat_2954116742|53265"
+            },
+            {
+              "id": "enchant.stat_2954116742|54998"
+            },
+            {
+              "id": "enchant.stat_2954116742|56388"
+            },
+            {
+              "id": "enchant.stat_2954116742|15644"
+            },
+            {
+              "id": "enchant.stat_2954116742|5335"
+            },
+            {
+              "id": "enchant.stat_2954116742|17229"
+            },
+            {
+              "id": "enchant.stat_2954116742|55308"
+            },
+            {
+              "id": "enchant.stat_2954116742|54148"
+            },
+            {
+              "id": "enchant.stat_2954116742|7449"
+            },
+            {
+              "id": "enchant.stat_2954116742|6304"
+            },
+            {
+              "id": "enchant.stat_2954116742|43139"
+            },
+            {
+              "id": "enchant.stat_2954116742|60138"
+            },
+            {
+              "id": "enchant.stat_2954116742|22864"
+            },
+            {
+              "id": "enchant.stat_2954116742|2745"
+            },
+            {
+              "id": "enchant.stat_2954116742|45370"
+            },
+            {
+              "id": "enchant.stat_2954116742|27303"
+            },
+            {
+              "id": "enchant.stat_2954116742|51213"
+            },
+            {
+              "id": "enchant.stat_2954116742|35417"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Speed & Movement": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|43082"
+            },
+            {
+              "id": "enchant.stat_2954116742|17340"
+            },
+            {
+              "id": "enchant.stat_2954116742|4716"
+            },
+            {
+              "id": "enchant.stat_2954116742|56493"
+            },
+            {
+              "id": "enchant.stat_2954116742|20558"
+            },
+            {
+              "id": "enchant.stat_2954116742|2575"
+            },
+            {
+              "id": "enchant.stat_2954116742|46972"
+            },
+            {
+              "id": "enchant.stat_2954116742|51820"
+            },
+            {
+              "id": "enchant.stat_2954116742|3608"
+            },
+            {
+              "id": "enchant.stat_2954116742|64240"
+            },
+            {
+              "id": "enchant.stat_2954116742|2394"
+            },
+            {
+              "id": "enchant.stat_2954116742|39083"
+            },
+            {
+              "id": "enchant.stat_2954116742|42177"
+            },
+            {
+              "id": "enchant.stat_2954116742|1448"
+            },
+            {
+              "id": "enchant.stat_2954116742|5191"
+            },
+            {
+              "id": "enchant.stat_2954116742|9535"
+            },
+            {
+              "id": "enchant.stat_2954116742|44005"
+            },
+            {
+              "id": "enchant.stat_2954116742|28963"
+            },
+            {
+              "id": "enchant.stat_2954116742|29306"
+            },
+            {
+              "id": "enchant.stat_2954116742|45751"
+            },
+            {
+              "id": "enchant.stat_2954116742|24753"
+            },
+            {
+              "id": "enchant.stat_2954116742|42660"
+            },
+            {
+              "id": "enchant.stat_2954116742|45488"
+            },
+            {
+              "id": "enchant.stat_2954116742|18505"
+            },
+            {
+              "id": "enchant.stat_2954116742|40166"
+            },
+            {
+              "id": "enchant.stat_2954116742|24387"
+            },
+            {
+              "id": "enchant.stat_2954116742|33093"
+            },
+            {
+              "id": "enchant.stat_2954116742|61404"
+            },
+            {
+              "id": "enchant.stat_2954116742|20032"
+            },
+            {
+              "id": "enchant.stat_2954116742|17854"
+            },
+            {
+              "id": "enchant.stat_2954116742|16256"
+            },
+            {
+              "id": "enchant.stat_2954116742|31172"
+            },
+            {
+              "id": "enchant.stat_2954116742|2999"
+            },
+            {
+              "id": "enchant.stat_2954116742|33852"
+            },
+            {
+              "id": "enchant.stat_2954116742|44424"
+            },
+            {
+              "id": "enchant.stat_2954116742|51606"
+            },
+            {
+              "id": "enchant.stat_2954116742|37543"
+            },
+            {
+              "id": "enchant.stat_2954116742|32976"
+            },
+            {
+              "id": "enchant.stat_2954116742|27875"
+            },
+            {
+              "id": "enchant.stat_2954116742|27704"
+            },
+            {
+              "id": "enchant.stat_2954116742|26331"
+            },
+            {
+              "id": "enchant.stat_2954116742|44293"
+            },
+            {
+              "id": "enchant.stat_2954116742|11826"
+            },
+            {
+              "id": "enchant.stat_2954116742|50912"
+            },
+            {
+              "id": "enchant.stat_2954116742|41394"
+            },
+            {
+              "id": "enchant.stat_2954116742|37302"
+            },
+            {
+              "id": "enchant.stat_2954116742|26107"
+            },
+            {
+              "id": "enchant.stat_2954116742|18496"
+            },
+            {
+              "id": "enchant.stat_2954116742|55131"
+            },
+            {
+              "id": "enchant.stat_2954116742|13738"
+            },
+            {
+              "id": "enchant.stat_2954116742|59303"
+            },
+            {
+              "id": "enchant.stat_2954116742|64050"
+            },
+            {
+              "id": "enchant.stat_2954116742|44756"
+            },
+            {
+              "id": "enchant.stat_2954116742|27108"
+            },
+            {
+              "id": "enchant.stat_2954116742|16466"
+            },
+            {
+              "id": "enchant.stat_2954116742|50239"
+            },
+            {
+              "id": "enchant.stat_2954116742|10295"
+            },
+            {
+              "id": "enchant.stat_2954116742|60083"
+            },
+            {
+              "id": "enchant.stat_2954116742|19125"
+            },
+            {
+              "id": "enchant.stat_2954116742|6178"
+            },
+            {
+              "id": "enchant.stat_2954116742|19337"
+            },
+            {
+              "id": "enchant.stat_2954116742|14265"
+            },
+            {
+              "id": "enchant.stat_2954116742|55450"
+            },
+            {
+              "id": "enchant.stat_2954116742|62609"
+            },
+            {
+              "id": "enchant.stat_2954116742|7604"
+            },
+            {
+              "id": "enchant.stat_2954116742|52308"
+            },
+            {
+              "id": "enchant.stat_2954116742|10602"
+            },
+            {
+              "id": "enchant.stat_2954116742|35809"
+            },
+            {
+              "id": "enchant.stat_2954116742|55180"
+            },
+            {
+              "id": "enchant.stat_2954116742|25361"
+            },
+            {
+              "id": "enchant.stat_2954116742|59263"
+            },
+            {
+              "id": "enchant.stat_2954116742|61112"
+            },
+            {
+              "id": "enchant.stat_2954116742|53566"
+            },
+            {
+              "id": "enchant.stat_2954116742|25619"
+            },
+            {
+              "id": "enchant.stat_2954116742|53941"
+            },
+            {
+              "id": "enchant.stat_2954116742|13724"
+            },
+            {
+              "id": "enchant.stat_2954116742|52392"
+            },
+            {
+              "id": "enchant.stat_2954116742|34473"
+            },
+            {
+              "id": "enchant.stat_2954116742|17254"
+            },
+            {
+              "id": "enchant.stat_2954116742|1546"
+            },
+            {
+              "id": "enchant.stat_2954116742|14934"
+            },
+            {
+              "id": "enchant.stat_2954116742|3348"
+            },
+            {
+              "id": "enchant.stat_2954116742|23736"
+            },
+            {
+              "id": "enchant.stat_2954116742|7163"
+            },
+            {
+              "id": "enchant.stat_2954116742|38535"
+            },
+            {
+              "id": "enchant.stat_2954116742|63086"
+            },
+            {
+              "id": "enchant.stat_2954116742|10398"
+            },
+            {
+              "id": "enchant.stat_2954116742|56806"
+            },
+            {
+              "id": "enchant.stat_2954116742|32353"
+            },
+            {
+              "id": "enchant.stat_2954116742|65265"
+            },
+            {
+              "id": "enchant.stat_2954116742|17825"
+            },
+            {
+              "id": "enchant.stat_2954116742|25971"
+            },
+            {
+              "id": "enchant.stat_2954116742|34543"
+            },
+            {
+              "id": "enchant.stat_2954116742|21349"
+            },
+            {
+              "id": "enchant.stat_2954116742|25711"
+            },
+            {
+              "id": "enchant.stat_2954116742|10169"
+            },
+            {
+              "id": "enchant.stat_2954116742|32543"
+            },
+            {
+              "id": "enchant.stat_2954116742|10774"
+            },
+            {
+              "id": "enchant.stat_2954116742|49467"
+            },
+            {
+              "id": "enchant.stat_2954116742|4238"
+            },
+            {
+              "id": "enchant.stat_2954116742|65193"
+            },
+            {
+              "id": "enchant.stat_2954116742|46060"
+            },
+            {
+              "id": "enchant.stat_2954116742|37514"
+            },
+            {
+              "id": "enchant.stat_2954116742|50485"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Recovery (Regen / Leech / Recoup)": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|16330"
+            },
+            {
+              "id": "enchant.stat_2954116742|7338"
+            },
+            {
+              "id": "enchant.stat_2954116742|35876"
+            },
+            {
+              "id": "enchant.stat_2954116742|4295"
+            },
+            {
+              "id": "enchant.stat_2954116742|48974"
+            },
+            {
+              "id": "enchant.stat_2954116742|23764"
+            },
+            {
+              "id": "enchant.stat_2954116742|6681"
+            },
+            {
+              "id": "enchant.stat_2954116742|14324"
+            },
+            {
+              "id": "enchant.stat_2954116742|46124"
+            },
+            {
+              "id": "enchant.stat_2954116742|27388"
+            },
+            {
+              "id": "enchant.stat_2954116742|20397"
+            },
+            {
+              "id": "enchant.stat_2954116742|33059"
+            },
+            {
+              "id": "enchant.stat_2954116742|15825"
+            },
+            {
+              "id": "enchant.stat_2954116742|49214"
+            },
+            {
+              "id": "enchant.stat_2954116742|48524"
+            },
+            {
+              "id": "enchant.stat_2954116742|10772"
+            },
+            {
+              "id": "enchant.stat_2954116742|23244"
+            },
+            {
+              "id": "enchant.stat_2954116742|17600"
+            },
+            {
+              "id": "enchant.stat_2954116742|54425"
+            },
+            {
+              "id": "enchant.stat_2954116742|35031"
+            },
+            {
+              "id": "enchant.stat_2954116742|42760"
+            },
+            {
+              "id": "enchant.stat_2954116742|34300"
+            },
+            {
+              "id": "enchant.stat_2954116742|38053"
+            },
+            {
+              "id": "enchant.stat_2954116742|56616"
+            },
+            {
+              "id": "enchant.stat_2954116742|26214"
+            },
+            {
+              "id": "enchant.stat_2954116742|46692"
+            },
+            {
+              "id": "enchant.stat_2954116742|16790"
+            },
+            {
+              "id": "enchant.stat_2954116742|94"
+            },
+            {
+              "id": "enchant.stat_2954116742|23685"
+            },
+            {
+              "id": "enchant.stat_2954116742|15443"
+            },
+            {
+              "id": "enchant.stat_2954116742|16256"
+            },
+            {
+              "id": "enchant.stat_2954116742|59214"
+            },
+            {
+              "id": "enchant.stat_2954116742|4985"
+            },
+            {
+              "id": "enchant.stat_2954116742|59438"
+            },
+            {
+              "id": "enchant.stat_2954116742|32128"
+            },
+            {
+              "id": "enchant.stat_2954116742|55568"
+            },
+            {
+              "id": "enchant.stat_2954116742|35855"
+            },
+            {
+              "id": "enchant.stat_2954116742|32301"
+            },
+            {
+              "id": "enchant.stat_2954116742|14383"
+            },
+            {
+              "id": "enchant.stat_2954116742|37543"
+            },
+            {
+              "id": "enchant.stat_2954116742|23939"
+            },
+            {
+              "id": "enchant.stat_2954116742|47316"
+            },
+            {
+              "id": "enchant.stat_2954116742|41905"
+            },
+            {
+              "id": "enchant.stat_2954116742|14945"
+            },
+            {
+              "id": "enchant.stat_2954116742|46499"
+            },
+            {
+              "id": "enchant.stat_2954116742|15374"
+            },
+            {
+              "id": "enchant.stat_2954116742|16820"
+            },
+            {
+              "id": "enchant.stat_2954116742|35966"
+            },
+            {
+              "id": "enchant.stat_2954116742|9896"
+            },
+            {
+              "id": "enchant.stat_2954116742|15617"
+            },
+            {
+              "id": "enchant.stat_2954116742|57471"
+            },
+            {
+              "id": "enchant.stat_2954116742|24062"
+            },
+            {
+              "id": "enchant.stat_2954116742|51871"
+            },
+            {
+              "id": "enchant.stat_2954116742|35028"
+            },
+            {
+              "id": "enchant.stat_2954116742|36085"
+            },
+            {
+              "id": "enchant.stat_2954116742|57110"
+            },
+            {
+              "id": "enchant.stat_2954116742|116"
+            },
+            {
+              "id": "enchant.stat_2954116742|35369"
+            },
+            {
+              "id": "enchant.stat_2954116742|28408"
+            },
+            {
+              "id": "enchant.stat_2954116742|5580"
+            },
+            {
+              "id": "enchant.stat_2954116742|63365"
+            },
+            {
+              "id": "enchant.stat_2954116742|63431"
+            },
+            {
+              "id": "enchant.stat_2954116742|4091"
+            },
+            {
+              "id": "enchant.stat_2954116742|55375"
+            },
+            {
+              "id": "enchant.stat_2954116742|13542"
+            },
+            {
+              "id": "enchant.stat_2954116742|44952"
+            },
+            {
+              "id": "enchant.stat_2954116742|34340"
+            },
+            {
+              "id": "enchant.stat_2954116742|1403"
+            },
+            {
+              "id": "enchant.stat_2954116742|9652"
+            },
+            {
+              "id": "enchant.stat_2954116742|16466"
+            },
+            {
+              "id": "enchant.stat_2954116742|24120"
+            },
+            {
+              "id": "enchant.stat_2954116742|45632"
+            },
+            {
+              "id": "enchant.stat_2954116742|8810"
+            },
+            {
+              "id": "enchant.stat_2954116742|10499"
+            },
+            {
+              "id": "enchant.stat_2954116742|11376"
+            },
+            {
+              "id": "enchant.stat_2954116742|59541"
+            },
+            {
+              "id": "enchant.stat_2954116742|37266"
+            },
+            {
+              "id": "enchant.stat_2954116742|60992"
+            },
+            {
+              "id": "enchant.stat_2954116742|38111"
+            },
+            {
+              "id": "enchant.stat_2954116742|28195"
+            },
+            {
+              "id": "enchant.stat_2954116742|13482"
+            },
+            {
+              "id": "enchant.stat_2954116742|48240"
+            },
+            {
+              "id": "enchant.stat_2954116742|43791"
+            },
+            {
+              "id": "enchant.stat_2954116742|8827"
+            },
+            {
+              "id": "enchant.stat_2954116742|26447"
+            },
+            {
+              "id": "enchant.stat_2954116742|20388"
+            },
+            {
+              "id": "enchant.stat_2954116742|35809"
+            },
+            {
+              "id": "enchant.stat_2954116742|31773"
+            },
+            {
+              "id": "enchant.stat_2954116742|58215"
+            },
+            {
+              "id": "enchant.stat_2954116742|18397"
+            },
+            {
+              "id": "enchant.stat_2954116742|37244"
+            },
+            {
+              "id": "enchant.stat_2954116742|15829"
+            },
+            {
+              "id": "enchant.stat_2954116742|50362"
+            },
+            {
+              "id": "enchant.stat_2954116742|6304"
+            },
+            {
+              "id": "enchant.stat_2954116742|47441"
+            },
+            {
+              "id": "enchant.stat_2954116742|1603"
+            },
+            {
+              "id": "enchant.stat_2954116742|29274"
+            },
+            {
+              "id": "enchant.stat_2954116742|44322"
+            },
+            {
+              "id": "enchant.stat_2954116742|30392"
+            },
+            {
+              "id": "enchant.stat_2954116742|53367"
+            },
+            {
+              "id": "enchant.stat_2954116742|40213"
+            },
+            {
+              "id": "enchant.stat_2954116742|48774"
+            },
+            {
+              "id": "enchant.stat_2954116742|18419"
+            },
+            {
+              "id": "enchant.stat_2954116742|12412"
+            },
+            {
+              "id": "enchant.stat_2954116742|35849"
+            },
+            {
+              "id": "enchant.stat_2954116742|56893"
+            },
+            {
+              "id": "enchant.stat_2954116742|60034"
+            },
+            {
+              "id": "enchant.stat_2954116742|1169"
+            },
+            {
+              "id": "enchant.stat_2954116742|17303"
+            },
+            {
+              "id": "enchant.stat_2954116742|52880"
+            },
+            {
+              "id": "enchant.stat_2954116742|17762"
+            },
+            {
+              "id": "enchant.stat_2954116742|6475"
+            },
+            {
+              "id": "enchant.stat_2954116742|63739"
+            },
+            {
+              "id": "enchant.stat_2954116742|36507"
+            },
+            {
+              "id": "enchant.stat_2954116742|31955"
+            },
+            {
+              "id": "enchant.stat_2954116742|46060"
+            },
+            {
+              "id": "enchant.stat_2954116742|53187"
+            },
+            {
+              "id": "enchant.stat_2954116742|51509"
+            },
+            {
+              "id": "enchant.stat_2954116742|26363"
+            },
+            {
+              "id": "enchant.stat_2954116742|58198"
+            },
+            {
+              "id": "enchant.stat_2954116742|2021"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Stun & Crowd Control": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|7338"
+            },
+            {
+              "id": "enchant.stat_2954116742|59938"
+            },
+            {
+              "id": "enchant.stat_2954116742|51820"
+            },
+            {
+              "id": "enchant.stat_2954116742|12661"
+            },
+            {
+              "id": "enchant.stat_2954116742|33059"
+            },
+            {
+              "id": "enchant.stat_2954116742|8916"
+            },
+            {
+              "id": "enchant.stat_2954116742|37846"
+            },
+            {
+              "id": "enchant.stat_2954116742|41620"
+            },
+            {
+              "id": "enchant.stat_2954116742|20916"
+            },
+            {
+              "id": "enchant.stat_2954116742|52684"
+            },
+            {
+              "id": "enchant.stat_2954116742|14777"
+            },
+            {
+              "id": "enchant.stat_2954116742|39347"
+            },
+            {
+              "id": "enchant.stat_2954116742|53935"
+            },
+            {
+              "id": "enchant.stat_2954116742|47994"
+            },
+            {
+              "id": "enchant.stat_2954116742|42347"
+            },
+            {
+              "id": "enchant.stat_2954116742|42760"
+            },
+            {
+              "id": "enchant.stat_2954116742|39990"
+            },
+            {
+              "id": "enchant.stat_2954116742|36931"
+            },
+            {
+              "id": "enchant.stat_2954116742|54640"
+            },
+            {
+              "id": "enchant.stat_2954116742|63451"
+            },
+            {
+              "id": "enchant.stat_2954116742|18505"
+            },
+            {
+              "id": "enchant.stat_2954116742|44573"
+            },
+            {
+              "id": "enchant.stat_2954116742|38459"
+            },
+            {
+              "id": "enchant.stat_2954116742|32721"
+            },
+            {
+              "id": "enchant.stat_2954116742|47514"
+            },
+            {
+              "id": "enchant.stat_2954116742|64525"
+            },
+            {
+              "id": "enchant.stat_2954116742|3894"
+            },
+            {
+              "id": "enchant.stat_2954116742|56767"
+            },
+            {
+              "id": "enchant.stat_2954116742|7542"
+            },
+            {
+              "id": "enchant.stat_2954116742|19546"
+            },
+            {
+              "id": "enchant.stat_2954116742|22532"
+            },
+            {
+              "id": "enchant.stat_2954116742|29899"
+            },
+            {
+              "id": "enchant.stat_2954116742|29527"
+            },
+            {
+              "id": "enchant.stat_2954116742|4985"
+            },
+            {
+              "id": "enchant.stat_2954116742|32128"
+            },
+            {
+              "id": "enchant.stat_2954116742|33730"
+            },
+            {
+              "id": "enchant.stat_2954116742|48103"
+            },
+            {
+              "id": "enchant.stat_2954116742|28441"
+            },
+            {
+              "id": "enchant.stat_2954116742|51606"
+            },
+            {
+              "id": "enchant.stat_2954116742|34531"
+            },
+            {
+              "id": "enchant.stat_2954116742|11826"
+            },
+            {
+              "id": "enchant.stat_2954116742|56997"
+            },
+            {
+              "id": "enchant.stat_2954116742|41512"
+            },
+            {
+              "id": "enchant.stat_2954116742|48418"
+            },
+            {
+              "id": "enchant.stat_2954116742|41935"
+            },
+            {
+              "id": "enchant.stat_2954116742|30456"
+            },
+            {
+              "id": "enchant.stat_2954116742|54805"
+            },
+            {
+              "id": "enchant.stat_2954116742|60273"
+            },
+            {
+              "id": "enchant.stat_2954116742|48014"
+            },
+            {
+              "id": "enchant.stat_2954116742|4673"
+            },
+            {
+              "id": "enchant.stat_2954116742|57471"
+            },
+            {
+              "id": "enchant.stat_2954116742|48617"
+            },
+            {
+              "id": "enchant.stat_2954116742|7341"
+            },
+            {
+              "id": "enchant.stat_2954116742|16626"
+            },
+            {
+              "id": "enchant.stat_2954116742|64443"
+            },
+            {
+              "id": "enchant.stat_2954116742|31724"
+            },
+            {
+              "id": "enchant.stat_2954116742|37302"
+            },
+            {
+              "id": "enchant.stat_2954116742|2397"
+            },
+            {
+              "id": "enchant.stat_2954116742|64659"
+            },
+            {
+              "id": "enchant.stat_2954116742|55131"
+            },
+            {
+              "id": "enchant.stat_2954116742|31745"
+            },
+            {
+              "id": "enchant.stat_2954116742|11886"
+            },
+            {
+              "id": "enchant.stat_2954116742|44765"
+            },
+            {
+              "id": "enchant.stat_2954116742|934"
+            },
+            {
+              "id": "enchant.stat_2954116742|35581"
+            },
+            {
+              "id": "enchant.stat_2954116742|34316"
+            },
+            {
+              "id": "enchant.stat_2954116742|42390"
+            },
+            {
+              "id": "enchant.stat_2954116742|25513"
+            },
+            {
+              "id": "enchant.stat_2954116742|57388"
+            },
+            {
+              "id": "enchant.stat_2954116742|62230"
+            },
+            {
+              "id": "enchant.stat_2954116742|60404"
+            },
+            {
+              "id": "enchant.stat_2954116742|15435"
+            },
+            {
+              "id": "enchant.stat_2954116742|34308"
+            },
+            {
+              "id": "enchant.stat_2954116742|60083"
+            },
+            {
+              "id": "enchant.stat_2954116742|4447"
+            },
+            {
+              "id": "enchant.stat_2954116742|58426"
+            },
+            {
+              "id": "enchant.stat_2954116742|27950"
+            },
+            {
+              "id": "enchant.stat_2954116742|45013"
+            },
+            {
+              "id": "enchant.stat_2954116742|19442"
+            },
+            {
+              "id": "enchant.stat_2954116742|49550"
+            },
+            {
+              "id": "enchant.stat_2954116742|48240"
+            },
+            {
+              "id": "enchant.stat_2954116742|61309"
+            },
+            {
+              "id": "enchant.stat_2954116742|56860"
+            },
+            {
+              "id": "enchant.stat_2954116742|40325"
+            },
+            {
+              "id": "enchant.stat_2954116742|25619"
+            },
+            {
+              "id": "enchant.stat_2954116742|18397"
+            },
+            {
+              "id": "enchant.stat_2954116742|5009"
+            },
+            {
+              "id": "enchant.stat_2954116742|44917"
+            },
+            {
+              "id": "enchant.stat_2954116742|13457"
+            },
+            {
+              "id": "enchant.stat_2954116742|41811"
+            },
+            {
+              "id": "enchant.stat_2954116742|53527"
+            },
+            {
+              "id": "enchant.stat_2954116742|64415"
+            },
+            {
+              "id": "enchant.stat_2954116742|1087"
+            },
+            {
+              "id": "enchant.stat_2954116742|47088"
+            },
+            {
+              "id": "enchant.stat_2954116742|52392"
+            },
+            {
+              "id": "enchant.stat_2954116742|2645"
+            },
+            {
+              "id": "enchant.stat_2954116742|9328"
+            },
+            {
+              "id": "enchant.stat_2954116742|7449"
+            },
+            {
+              "id": "enchant.stat_2954116742|39881"
+            },
+            {
+              "id": "enchant.stat_2954116742|26479"
+            },
+            {
+              "id": "enchant.stat_2954116742|64321"
+            },
+            {
+              "id": "enchant.stat_2954116742|10998"
+            },
+            {
+              "id": "enchant.stat_2954116742|38342"
+            },
+            {
+              "id": "enchant.stat_2954116742|54031"
+            },
+            {
+              "id": "enchant.stat_2954116742|24240"
+            },
+            {
+              "id": "enchant.stat_2954116742|65160"
+            },
+            {
+              "id": "enchant.stat_2954116742|7782"
+            },
+            {
+              "id": "enchant.stat_2954116742|261"
+            },
+            {
+              "id": "enchant.stat_2954116742|52348"
+            },
+            {
+              "id": "enchant.stat_2954116742|1352"
+            },
+            {
+              "id": "enchant.stat_2954116742|13489"
+            },
+            {
+              "id": "enchant.stat_2954116742|8881"
+            },
+            {
+              "id": "enchant.stat_2954116742|32543"
+            },
+            {
+              "id": "enchant.stat_2954116742|51394"
+            },
+            {
+              "id": "enchant.stat_2954116742|20008"
+            },
+            {
+              "id": "enchant.stat_2954116742|51602"
+            },
+            {
+              "id": "enchant.stat_2954116742|33978"
+            },
+            {
+              "id": "enchant.stat_2954116742|10774"
+            },
+            {
+              "id": "enchant.stat_2954116742|64650"
+            },
+            {
+              "id": "enchant.stat_2954116742|61444"
+            },
+            {
+              "id": "enchant.stat_2954116742|50485"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Attributes": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|46224"
+            },
+            {
+              "id": "enchant.stat_2954116742|50562"
+            },
+            {
+              "id": "enchant.stat_2954116742|25482"
+            },
+            {
+              "id": "enchant.stat_2954116742|17029"
+            },
+            {
+              "id": "enchant.stat_2954116742|52568"
+            },
+            {
+              "id": "enchant.stat_2954116742|24655"
+            },
+            {
+              "id": "enchant.stat_2954116742|18086"
+            },
+            {
+              "id": "enchant.stat_2954116742|61338"
+            },
+            {
+              "id": "enchant.stat_2954116742|50392"
+            },
+            {
+              "id": "enchant.stat_2954116742|42760"
+            },
+            {
+              "id": "enchant.stat_2954116742|47363"
+            },
+            {
+              "id": "enchant.stat_2954116742|35356"
+            },
+            {
+              "id": "enchant.stat_2954116742|13708"
+            },
+            {
+              "id": "enchant.stat_2954116742|4544"
+            },
+            {
+              "id": "enchant.stat_2954116742|51707"
+            },
+            {
+              "id": "enchant.stat_2954116742|42077"
+            },
+            {
+              "id": "enchant.stat_2954116742|31172"
+            },
+            {
+              "id": "enchant.stat_2954116742|38969"
+            },
+            {
+              "id": "enchant.stat_2954116742|59589"
+            },
+            {
+              "id": "enchant.stat_2954116742|41512"
+            },
+            {
+              "id": "enchant.stat_2954116742|48418"
+            },
+            {
+              "id": "enchant.stat_2954116742|4673"
+            },
+            {
+              "id": "enchant.stat_2954116742|53030"
+            },
+            {
+              "id": "enchant.stat_2954116742|24062"
+            },
+            {
+              "id": "enchant.stat_2954116742|39567"
+            },
+            {
+              "id": "enchant.stat_2954116742|116"
+            },
+            {
+              "id": "enchant.stat_2954116742|16618"
+            },
+            {
+              "id": "enchant.stat_2954116742|51891"
+            },
+            {
+              "id": "enchant.stat_2954116742|2113"
+            },
+            {
+              "id": "enchant.stat_2954116742|16466"
+            },
+            {
+              "id": "enchant.stat_2954116742|9226"
+            },
+            {
+              "id": "enchant.stat_2954116742|934"
+            },
+            {
+              "id": "enchant.stat_2954116742|40292"
+            },
+            {
+              "id": "enchant.stat_2954116742|20686"
+            },
+            {
+              "id": "enchant.stat_2954116742|9421"
+            },
+            {
+              "id": "enchant.stat_2954116742|57047"
+            },
+            {
+              "id": "enchant.stat_2954116742|58397"
+            },
+            {
+              "id": "enchant.stat_2954116742|10602"
+            },
+            {
+              "id": "enchant.stat_2954116742|42070"
+            },
+            {
+              "id": "enchant.stat_2954116742|34473"
+            },
+            {
+              "id": "enchant.stat_2954116742|49984"
+            },
+            {
+              "id": "enchant.stat_2954116742|20251"
+            },
+            {
+              "id": "enchant.stat_2954116742|37408"
+            },
+            {
+              "id": "enchant.stat_2954116742|45177"
+            },
+            {
+              "id": "enchant.stat_2954116742|8791"
+            },
+            {
+              "id": "enchant.stat_2954116742|60138"
+            },
+            {
+              "id": "enchant.stat_2954116742|42065"
+            },
+            {
+              "id": "enchant.stat_2954116742|19391"
+            },
+            {
+              "id": "enchant.stat_2954116742|8831"
+            },
+            {
+              "id": "enchant.stat_2954116742|25971"
+            },
+            {
+              "id": "enchant.stat_2954116742|7847"
+            },
+            {
+              "id": "enchant.stat_2954116742|34543"
+            },
+            {
+              "id": "enchant.stat_2954116742|54031"
+            },
+            {
+              "id": "enchant.stat_2954116742|48734"
+            },
+            {
+              "id": "enchant.stat_2954116742|2745"
+            },
+            {
+              "id": "enchant.stat_2954116742|45370"
+            },
+            {
+              "id": "enchant.stat_2954116742|22811"
+            },
+            {
+              "id": "enchant.stat_2954116742|53185"
+            },
+            {
+              "id": "enchant.stat_2954116742|65160"
+            },
+            {
+              "id": "enchant.stat_2954116742|4238"
+            },
+            {
+              "id": "enchant.stat_2954116742|65193"
+            },
+            {
+              "id": "enchant.stat_2954116742|27303"
+            },
+            {
+              "id": "enchant.stat_2954116742|7809"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Charge": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|24753"
+            },
+            {
+              "id": "enchant.stat_2954116742|63451"
+            },
+            {
+              "id": "enchant.stat_2954116742|5663"
+            },
+            {
+              "id": "enchant.stat_2954116742|21537"
+            },
+            {
+              "id": "enchant.stat_2954116742|43584"
+            },
+            {
+              "id": "enchant.stat_2954116742|40270"
+            },
+            {
+              "id": "enchant.stat_2954116742|20416"
+            },
+            {
+              "id": "enchant.stat_2954116742|46499"
+            },
+            {
+              "id": "enchant.stat_2954116742|40480"
+            },
+            {
+              "id": "enchant.stat_2954116742|59387"
+            },
+            {
+              "id": "enchant.stat_2954116742|53835"
+            },
+            {
+              "id": "enchant.stat_2954116742|1104"
+            },
+            {
+              "id": "enchant.stat_2954116742|9444"
+            },
+            {
+              "id": "enchant.stat_2954116742|65204"
+            },
+            {
+              "id": "enchant.stat_2954116742|14559"
+            },
+            {
+              "id": "enchant.stat_2954116742|63255"
+            },
+            {
+              "id": "enchant.stat_2954116742|10201"
+            },
+            {
+              "id": "enchant.stat_2954116742|29530"
+            },
+            {
+              "id": "enchant.stat_2954116742|7847"
+            },
+            {
+              "id": "enchant.stat_2954116742|34543"
+            },
+            {
+              "id": "enchant.stat_2954116742|27176"
+            },
+            {
+              "id": "enchant.stat_2954116742|59433"
+            },
+            {
+              "id": "enchant.stat_2954116742|38532"
+            },
+            {
+              "id": "enchant.stat_2954116742|24344"
+            },
+            {
+              "id": "enchant.stat_2954116742|58198"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Curse & Mark": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|57538"
+            },
+            {
+              "id": "enchant.stat_2954116742|5594"
+            },
+            {
+              "id": "enchant.stat_2954116742|58894"
+            },
+            {
+              "id": "enchant.stat_2954116742|1502"
+            },
+            {
+              "id": "enchant.stat_2954116742|2967"
+            },
+            {
+              "id": "enchant.stat_2954116742|59214"
+            },
+            {
+              "id": "enchant.stat_2954116742|21748"
+            },
+            {
+              "id": "enchant.stat_2954116742|30562"
+            },
+            {
+              "id": "enchant.stat_2954116742|16499"
+            },
+            {
+              "id": "enchant.stat_2954116742|44756"
+            },
+            {
+              "id": "enchant.stat_2954116742|36976"
+            },
+            {
+              "id": "enchant.stat_2954116742|63830"
+            },
+            {
+              "id": "enchant.stat_2954116742|40345"
+            },
+            {
+              "id": "enchant.stat_2954116742|10499"
+            },
+            {
+              "id": "enchant.stat_2954116742|2745"
+            },
+            {
+              "id": "enchant.stat_2954116742|51602"
+            },
+            {
+              "id": "enchant.stat_2954116742|3492"
+            },
+            {
+              "id": "enchant.stat_2954116742|31925"
+            },
+            {
+              "id": "enchant.stat_2954116742|47418"
+            },
+            {
+              "id": "enchant.stat_2954116742|50485"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Totem": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|2575"
+            },
+            {
+              "id": "enchant.stat_2954116742|26339"
+            },
+            {
+              "id": "enchant.stat_2954116742|6681"
+            },
+            {
+              "id": "enchant.stat_2954116742|27049"
+            },
+            {
+              "id": "enchant.stat_2954116742|51820"
+            },
+            {
+              "id": "enchant.stat_2954116742|58817"
+            },
+            {
+              "id": "enchant.stat_2954116742|53607"
+            },
+            {
+              "id": "enchant.stat_2954116742|23935"
+            },
+            {
+              "id": "enchant.stat_2954116742|5660"
+            },
+            {
+              "id": "enchant.stat_2954116742|51105"
+            },
+            {
+              "id": "enchant.stat_2954116742|5580"
+            },
+            {
+              "id": "enchant.stat_2954116742|24438"
+            },
+            {
+              "id": "enchant.stat_2954116742|62609"
+            },
+            {
+              "id": "enchant.stat_2954116742|25823"
+            },
+            {
+              "id": "enchant.stat_2954116742|43396"
+            },
+            {
+              "id": "enchant.stat_2954116742|18419"
+            },
+            {
+              "id": "enchant.stat_2954116742|23557"
+            },
+            {
+              "id": "enchant.stat_2954116742|57785"
+            },
+            {
+              "id": "enchant.stat_2954116742|52348"
+            },
+            {
+              "id": "enchant.stat_2954116742|19249"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Warcry": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|35876"
+            },
+            {
+              "id": "enchant.stat_2954116742|26070"
+            },
+            {
+              "id": "enchant.stat_2954116742|6514"
+            },
+            {
+              "id": "enchant.stat_2954116742|38053"
+            },
+            {
+              "id": "enchant.stat_2954116742|9187"
+            },
+            {
+              "id": "enchant.stat_2954116742|56112"
+            },
+            {
+              "id": "enchant.stat_2954116742|26278"
+            },
+            {
+              "id": "enchant.stat_2954116742|14865"
+            },
+            {
+              "id": "enchant.stat_2954116742|29762"
+            },
+            {
+              "id": "enchant.stat_2954116742|46683"
+            },
+            {
+              "id": "enchant.stat_2954116742|3663"
+            },
+            {
+              "id": "enchant.stat_2954116742|60955"
+            },
+            {
+              "id": "enchant.stat_2954116742|28613"
+            },
+            {
+              "id": "enchant.stat_2954116742|1169"
+            },
+            {
+              "id": "enchant.stat_2954116742|31373"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Rage": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|37276"
+            },
+            {
+              "id": "enchant.stat_2954116742|10873"
+            },
+            {
+              "id": "enchant.stat_2954116742|53237"
+            },
+            {
+              "id": "enchant.stat_2954116742|35792"
+            },
+            {
+              "id": "enchant.stat_2954116742|42660"
+            },
+            {
+              "id": "enchant.stat_2954116742|9323"
+            },
+            {
+              "id": "enchant.stat_2954116742|27704"
+            },
+            {
+              "id": "enchant.stat_2954116742|32932"
+            },
+            {
+              "id": "enchant.stat_2954116742|7341"
+            },
+            {
+              "id": "enchant.stat_2954116742|28408"
+            },
+            {
+              "id": "enchant.stat_2954116742|52764"
+            },
+            {
+              "id": "enchant.stat_2954116742|28892"
+            },
+            {
+              "id": "enchant.stat_2954116742|49550"
+            },
+            {
+              "id": "enchant.stat_2954116742|10201"
+            },
+            {
+              "id": "enchant.stat_2954116742|29372"
+            },
+            {
+              "id": "enchant.stat_2954116742|60034"
+            },
+            {
+              "id": "enchant.stat_2954116742|52348"
+            },
+            {
+              "id": "enchant.stat_2954116742|8881"
+            },
+            {
+              "id": "enchant.stat_2954116742|54937"
+            },
+            {
+              "id": "enchant.stat_2954116742|53187"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Flask & Charm": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|16330"
+            },
+            {
+              "id": "enchant.stat_2954116742|48974"
+            },
+            {
+              "id": "enchant.stat_2954116742|46224"
+            },
+            {
+              "id": "enchant.stat_2954116742|46972"
+            },
+            {
+              "id": "enchant.stat_2954116742|28272"
+            },
+            {
+              "id": "enchant.stat_2954116742|143"
+            },
+            {
+              "id": "enchant.stat_2954116742|35792"
+            },
+            {
+              "id": "enchant.stat_2954116742|54425"
+            },
+            {
+              "id": "enchant.stat_2954116742|15740"
+            },
+            {
+              "id": "enchant.stat_2954116742|38895"
+            },
+            {
+              "id": "enchant.stat_2954116742|4914"
+            },
+            {
+              "id": "enchant.stat_2954116742|56616"
+            },
+            {
+              "id": "enchant.stat_2954116742|4544"
+            },
+            {
+              "id": "enchant.stat_2954116742|46692"
+            },
+            {
+              "id": "enchant.stat_2954116742|23685"
+            },
+            {
+              "id": "enchant.stat_2954116742|44914"
+            },
+            {
+              "id": "enchant.stat_2954116742|5780"
+            },
+            {
+              "id": "enchant.stat_2954116742|29875"
+            },
+            {
+              "id": "enchant.stat_2954116742|19195"
+            },
+            {
+              "id": "enchant.stat_2954116742|52803"
+            },
+            {
+              "id": "enchant.stat_2954116742|15617"
+            },
+            {
+              "id": "enchant.stat_2954116742|33099"
+            },
+            {
+              "id": "enchant.stat_2954116742|50912"
+            },
+            {
+              "id": "enchant.stat_2954116742|2397"
+            },
+            {
+              "id": "enchant.stat_2954116742|8607"
+            },
+            {
+              "id": "enchant.stat_2954116742|59303"
+            },
+            {
+              "id": "enchant.stat_2954116742|39568"
+            },
+            {
+              "id": "enchant.stat_2954116742|60992"
+            },
+            {
+              "id": "enchant.stat_2954116742|28195"
+            },
+            {
+              "id": "enchant.stat_2954116742|31364"
+            },
+            {
+              "id": "enchant.stat_2954116742|45244"
+            },
+            {
+              "id": "enchant.stat_2954116742|35809"
+            },
+            {
+              "id": "enchant.stat_2954116742|45713"
+            },
+            {
+              "id": "enchant.stat_2954116742|1594"
+            },
+            {
+              "id": "enchant.stat_2954116742|50362"
+            },
+            {
+              "id": "enchant.stat_2954116742|37408"
+            },
+            {
+              "id": "enchant.stat_2954116742|7163"
+            },
+            {
+              "id": "enchant.stat_2954116742|29274"
+            },
+            {
+              "id": "enchant.stat_2954116742|30392"
+            },
+            {
+              "id": "enchant.stat_2954116742|56156"
+            },
+            {
+              "id": "enchant.stat_2954116742|56893"
+            },
+            {
+              "id": "enchant.stat_2954116742|53131"
+            },
+            {
+              "id": "enchant.stat_2954116742|12750"
+            },
+            {
+              "id": "enchant.stat_2954116742|6475"
+            },
+            {
+              "id": "enchant.stat_2954116742|47418"
+            },
+            {
+              "id": "enchant.stat_2954116742|51509"
+            },
+            {
+              "id": "enchant.stat_2954116742|26363"
+            },
+            {
+              "id": "enchant.stat_2954116742|2021"
+            },
+            {
+              "id": "enchant.stat_2954116742|62803"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Weapons": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|2394"
+            },
+            {
+              "id": "enchant.stat_2954116742|4423"
+            },
+            {
+              "id": "enchant.stat_2954116742|29514"
+            },
+            {
+              "id": "enchant.stat_2954116742|44330"
+            },
+            {
+              "id": "enchant.stat_2954116742|45488"
+            },
+            {
+              "id": "enchant.stat_2954116742|38570"
+            },
+            {
+              "id": "enchant.stat_2954116742|11838"
+            },
+            {
+              "id": "enchant.stat_2954116742|53683"
+            },
+            {
+              "id": "enchant.stat_2954116742|60764"
+            },
+            {
+              "id": "enchant.stat_2954116742|9227"
+            },
+            {
+              "id": "enchant.stat_2954116742|33887"
+            },
+            {
+              "id": "enchant.stat_2954116742|10048"
+            },
+            {
+              "id": "enchant.stat_2954116742|58714"
+            },
+            {
+              "id": "enchant.stat_2954116742|27290"
+            },
+            {
+              "id": "enchant.stat_2954116742|46696"
+            },
+            {
+              "id": "enchant.stat_2954116742|10265"
+            },
+            {
+              "id": "enchant.stat_2954116742|2113"
+            },
+            {
+              "id": "enchant.stat_2954116742|30341"
+            },
+            {
+              "id": "enchant.stat_2954116742|34316"
+            },
+            {
+              "id": "enchant.stat_2954116742|9444"
+            },
+            {
+              "id": "enchant.stat_2954116742|25513"
+            },
+            {
+              "id": "enchant.stat_2954116742|56366"
+            },
+            {
+              "id": "enchant.stat_2954116742|6178"
+            },
+            {
+              "id": "enchant.stat_2954116742|13895"
+            },
+            {
+              "id": "enchant.stat_2954116742|45013"
+            },
+            {
+              "id": "enchant.stat_2954116742|33542"
+            },
+            {
+              "id": "enchant.stat_2954116742|64119"
+            },
+            {
+              "id": "enchant.stat_2954116742|6229"
+            },
+            {
+              "id": "enchant.stat_2954116742|10602"
+            },
+            {
+              "id": "enchant.stat_2954116742|65468"
+            },
+            {
+              "id": "enchant.stat_2954116742|7062"
+            },
+            {
+              "id": "enchant.stat_2954116742|59263"
+            },
+            {
+              "id": "enchant.stat_2954116742|61112"
+            },
+            {
+              "id": "enchant.stat_2954116742|62001"
+            },
+            {
+              "id": "enchant.stat_2954116742|1087"
+            },
+            {
+              "id": "enchant.stat_2954116742|52392"
+            },
+            {
+              "id": "enchant.stat_2954116742|2645"
+            },
+            {
+              "id": "enchant.stat_2954116742|14602"
+            },
+            {
+              "id": "enchant.stat_2954116742|46565"
+            },
+            {
+              "id": "enchant.stat_2954116742|13980"
+            },
+            {
+              "id": "enchant.stat_2954116742|17303"
+            },
+            {
+              "id": "enchant.stat_2954116742|4238"
+            },
+            {
+              "id": "enchant.stat_2954116742|17882"
+            },
+            {
+              "id": "enchant.stat_2954116742|31925"
+            },
+            {
+              "id": "enchant.stat_2954116742|37514"
+            },
+            {
+              "id": "enchant.stat_2954116742|30132"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Shapeshift & Talisman": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|28272"
+            },
+            {
+              "id": "enchant.stat_2954116742|8916"
+            },
+            {
+              "id": "enchant.stat_2954116742|41620"
+            },
+            {
+              "id": "enchant.stat_2954116742|49214"
+            },
+            {
+              "id": "enchant.stat_2954116742|52618"
+            },
+            {
+              "id": "enchant.stat_2954116742|15114"
+            },
+            {
+              "id": "enchant.stat_2954116742|34617"
+            },
+            {
+              "id": "enchant.stat_2954116742|45329"
+            },
+            {
+              "id": "enchant.stat_2954116742|30408"
+            },
+            {
+              "id": "enchant.stat_2954116742|30546"
+            },
+            {
+              "id": "enchant.stat_2954116742|42032"
+            },
+            {
+              "id": "enchant.stat_2954116742|20289"
+            },
+            {
+              "id": "enchant.stat_2954116742|17725"
+            },
+            {
+              "id": "enchant.stat_2954116742|41935"
+            },
+            {
+              "id": "enchant.stat_2954116742|60273"
+            },
+            {
+              "id": "enchant.stat_2954116742|48649"
+            },
+            {
+              "id": "enchant.stat_2954116742|28408"
+            },
+            {
+              "id": "enchant.stat_2954116742|1403"
+            },
+            {
+              "id": "enchant.stat_2954116742|36100"
+            },
+            {
+              "id": "enchant.stat_2954116742|65256"
+            },
+            {
+              "id": "enchant.stat_2954116742|17260"
+            },
+            {
+              "id": "enchant.stat_2954116742|28892"
+            },
+            {
+              "id": "enchant.stat_2954116742|55450"
+            },
+            {
+              "id": "enchant.stat_2954116742|9009"
+            },
+            {
+              "id": "enchant.stat_2954116742|60619"
+            },
+            {
+              "id": "enchant.stat_2954116742|57617"
+            },
+            {
+              "id": "enchant.stat_2954116742|61703"
+            },
+            {
+              "id": "enchant.stat_2954116742|55114"
+            },
+            {
+              "id": "enchant.stat_2954116742|9328"
+            },
+            {
+              "id": "enchant.stat_2954116742|3348"
+            },
+            {
+              "id": "enchant.stat_2954116742|26104"
+            },
+            {
+              "id": "enchant.stat_2954116742|1594"
+            },
+            {
+              "id": "enchant.stat_2954116742|29881"
+            },
+            {
+              "id": "enchant.stat_2954116742|32353"
+            },
+            {
+              "id": "enchant.stat_2954116742|57921"
+            },
+            {
+              "id": "enchant.stat_2954116742|35417"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Thorns": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|7395"
+            },
+            {
+              "id": "enchant.stat_2954116742|3188"
+            },
+            {
+              "id": "enchant.stat_2954116742|40117"
+            },
+            {
+              "id": "enchant.stat_2954116742|43711"
+            },
+            {
+              "id": "enchant.stat_2954116742|17762"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Cooldown & Duration & Trigger": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|47569"
+            },
+            {
+              "id": "enchant.stat_2954116742|35876"
+            },
+            {
+              "id": "enchant.stat_2954116742|20397"
+            },
+            {
+              "id": "enchant.stat_2954116742|28272"
+            },
+            {
+              "id": "enchant.stat_2954116742|38329"
+            },
+            {
+              "id": "enchant.stat_2954116742|18308"
+            },
+            {
+              "id": "enchant.stat_2954116742|48925"
+            },
+            {
+              "id": "enchant.stat_2954116742|34478"
+            },
+            {
+              "id": "enchant.stat_2954116742|7777"
+            },
+            {
+              "id": "enchant.stat_2954116742|15986"
+            },
+            {
+              "id": "enchant.stat_2954116742|8554"
+            },
+            {
+              "id": "enchant.stat_2954116742|47994"
+            },
+            {
+              "id": "enchant.stat_2954116742|29726"
+            },
+            {
+              "id": "enchant.stat_2954116742|23427"
+            },
+            {
+              "id": "enchant.stat_2954116742|39990"
+            },
+            {
+              "id": "enchant.stat_2954116742|35618"
+            },
+            {
+              "id": "enchant.stat_2954116742|26518"
+            },
+            {
+              "id": "enchant.stat_2954116742|35739"
+            },
+            {
+              "id": "enchant.stat_2954116742|38053"
+            },
+            {
+              "id": "enchant.stat_2954116742|5594"
+            },
+            {
+              "id": "enchant.stat_2954116742|45329"
+            },
+            {
+              "id": "enchant.stat_2954116742|37688"
+            },
+            {
+              "id": "enchant.stat_2954116742|44573"
+            },
+            {
+              "id": "enchant.stat_2954116742|47514"
+            },
+            {
+              "id": "enchant.stat_2954116742|3688"
+            },
+            {
+              "id": "enchant.stat_2954116742|42245"
+            },
+            {
+              "id": "enchant.stat_2954116742|26291"
+            },
+            {
+              "id": "enchant.stat_2954116742|43090"
+            },
+            {
+              "id": "enchant.stat_2954116742|59070"
+            },
+            {
+              "id": "enchant.stat_2954116742|40399"
+            },
+            {
+              "id": "enchant.stat_2954116742|43633"
+            },
+            {
+              "id": "enchant.stat_2954116742|53287"
+            },
+            {
+              "id": "enchant.stat_2954116742|42032"
+            },
+            {
+              "id": "enchant.stat_2954116742|38628"
+            },
+            {
+              "id": "enchant.stat_2954116742|41753"
+            },
+            {
+              "id": "enchant.stat_2954116742|47420"
+            },
+            {
+              "id": "enchant.stat_2954116742|39050"
+            },
+            {
+              "id": "enchant.stat_2954116742|10423"
+            },
+            {
+              "id": "enchant.stat_2954116742|40990"
+            },
+            {
+              "id": "enchant.stat_2954116742|60464"
+            },
+            {
+              "id": "enchant.stat_2954116742|59214"
+            },
+            {
+              "id": "enchant.stat_2954116742|9968"
+            },
+            {
+              "id": "enchant.stat_2954116742|41601"
+            },
+            {
+              "id": "enchant.stat_2954116742|64851"
+            },
+            {
+              "id": "enchant.stat_2954116742|55568"
+            },
+            {
+              "id": "enchant.stat_2954116742|20827"
+            },
+            {
+              "id": "enchant.stat_2954116742|26278"
+            },
+            {
+              "id": "enchant.stat_2954116742|58714"
+            },
+            {
+              "id": "enchant.stat_2954116742|14945"
+            },
+            {
+              "id": "enchant.stat_2954116742|46499"
+            },
+            {
+              "id": "enchant.stat_2954116742|40480"
+            },
+            {
+              "id": "enchant.stat_2954116742|26331"
+            },
+            {
+              "id": "enchant.stat_2954116742|28329"
+            },
+            {
+              "id": "enchant.stat_2954116742|48617"
+            },
+            {
+              "id": "enchant.stat_2954116742|51105"
+            },
+            {
+              "id": "enchant.stat_2954116742|21748"
+            },
+            {
+              "id": "enchant.stat_2954116742|47270"
+            },
+            {
+              "id": "enchant.stat_2954116742|36085"
+            },
+            {
+              "id": "enchant.stat_2954116742|33755"
+            },
+            {
+              "id": "enchant.stat_2954116742|46182"
+            },
+            {
+              "id": "enchant.stat_2954116742|51934"
+            },
+            {
+              "id": "enchant.stat_2954116742|22626"
+            },
+            {
+              "id": "enchant.stat_2954116742|58096"
+            },
+            {
+              "id": "enchant.stat_2954116742|61741"
+            },
+            {
+              "id": "enchant.stat_2954116742|18496"
+            },
+            {
+              "id": "enchant.stat_2954116742|56063"
+            },
+            {
+              "id": "enchant.stat_2954116742|16499"
+            },
+            {
+              "id": "enchant.stat_2954116742|40345"
+            },
+            {
+              "id": "enchant.stat_2954116742|1403"
+            },
+            {
+              "id": "enchant.stat_2954116742|8810"
+            },
+            {
+              "id": "enchant.stat_2954116742|35581"
+            },
+            {
+              "id": "enchant.stat_2954116742|24438"
+            },
+            {
+              "id": "enchant.stat_2954116742|36630"
+            },
+            {
+              "id": "enchant.stat_2954116742|42036"
+            },
+            {
+              "id": "enchant.stat_2954116742|17330"
+            },
+            {
+              "id": "enchant.stat_2954116742|2863"
+            },
+            {
+              "id": "enchant.stat_2954116742|4447"
+            },
+            {
+              "id": "enchant.stat_2954116742|15083"
+            },
+            {
+              "id": "enchant.stat_2954116742|32951"
+            },
+            {
+              "id": "enchant.stat_2954116742|31364"
+            },
+            {
+              "id": "enchant.stat_2954116742|19442"
+            },
+            {
+              "id": "enchant.stat_2954116742|27417"
+            },
+            {
+              "id": "enchant.stat_2954116742|54998"
+            },
+            {
+              "id": "enchant.stat_2954116742|62185"
+            },
+            {
+              "id": "enchant.stat_2954116742|35809"
+            },
+            {
+              "id": "enchant.stat_2954116742|9009"
+            },
+            {
+              "id": "enchant.stat_2954116742|45713"
+            },
+            {
+              "id": "enchant.stat_2954116742|5009"
+            },
+            {
+              "id": "enchant.stat_2954116742|48658"
+            },
+            {
+              "id": "enchant.stat_2954116742|15644"
+            },
+            {
+              "id": "enchant.stat_2954116742|5335"
+            },
+            {
+              "id": "enchant.stat_2954116742|31326"
+            },
+            {
+              "id": "enchant.stat_2954116742|54148"
+            },
+            {
+              "id": "enchant.stat_2954116742|43396"
+            },
+            {
+              "id": "enchant.stat_2954116742|12412"
+            },
+            {
+              "id": "enchant.stat_2954116742|7847"
+            },
+            {
+              "id": "enchant.stat_2954116742|45370"
+            },
+            {
+              "id": "enchant.stat_2954116742|42813"
+            },
+            {
+              "id": "enchant.stat_2954116742|28482"
+            },
+            {
+              "id": "enchant.stat_2954116742|261"
+            },
+            {
+              "id": "enchant.stat_2954116742|57785"
+            },
+            {
+              "id": "enchant.stat_2954116742|64543"
+            },
+            {
+              "id": "enchant.stat_2954116742|1169"
+            },
+            {
+              "id": "enchant.stat_2954116742|17303"
+            },
+            {
+              "id": "enchant.stat_2954116742|19249"
+            },
+            {
+              "id": "enchant.stat_2954116742|12998"
+            },
+            {
+              "id": "enchant.stat_2954116742|51213"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Other": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "enchant.stat_2954116742|62431"
+            },
+            {
+              "id": "enchant.stat_2954116742|26926"
+            },
+            {
+              "id": "enchant.stat_2954116742|17696"
+            },
+            {
+              "id": "enchant.stat_2954116742|62455"
+            },
+            {
+              "id": "enchant.stat_2954116742|32979"
+            },
+            {
+              "id": "enchant.stat_2954116742|54603"
+            },
+            {
+              "id": "enchant.stat_2954116742|43370"
+            },
+            {
+              "id": "enchant.stat_2954116742|23537"
+            },
+            {
+              "id": "enchant.stat_2954116742|1466"
+            },
+            {
+              "id": "enchant.stat_2954116742|63659"
+            },
+            {
+              "id": "enchant.stat_2954116742|32094"
+            },
+            {
+              "id": "enchant.stat_2954116742|15030"
+            },
+            {
+              "id": "enchant.stat_2954116742|7668"
+            },
+            {
+              "id": "enchant.stat_2954116742|36341"
+            },
+            {
+              "id": "enchant.stat_2954116742|19206"
+            },
+            {
+              "id": "enchant.stat_2954116742|40926"
+            },
+            {
+              "id": "enchant.stat_2954116742|1155"
+            },
+            {
+              "id": "enchant.stat_2954116742|40985"
+            },
+            {
+              "id": "enchant.stat_2954116742|13524"
+            },
+            {
+              "id": "enchant.stat_2954116742|47490"
+            },
+            {
+              "id": "enchant.stat_2954116742|16981"
+            },
+            {
+              "id": "enchant.stat_2954116742|56959"
+            },
+            {
+              "id": "enchant.stat_2954116742|4331"
+            },
+            {
+              "id": "enchant.stat_2954116742|14258"
+            },
+            {
+              "id": "enchant.stat_2954116742|24491"
+            },
+            {
+              "id": "enchant.stat_2954116742|338"
+            },
+            {
+              "id": "enchant.stat_2954116742|12964"
+            },
+            {
+              "id": "enchant.stat_2954116742|25620"
+            },
+            {
+              "id": "enchant.stat_2954116742|35046"
+            },
+            {
+              "id": "enchant.stat_2954116742|14799"
+            },
+            {
+              "id": "enchant.stat_2954116742|45874"
+            },
+            {
+              "id": "enchant.stat_2954116742|1506"
+            },
+            {
+              "id": "enchant.stat_2954116742|20414"
+            },
+            {
+              "id": "enchant.stat_2954116742|35220"
+            },
+            {
+              "id": "enchant.stat_2954116742|61197"
+            },
+            {
+              "id": "enchant.stat_2954116742|52229"
+            },
+            {
+              "id": "enchant.stat_2954116742|30395"
+            },
+            {
+              "id": "enchant.stat_2954116742|3698"
+            },
+            {
+              "id": "enchant.stat_2954116742|56666"
+            },
+            {
+              "id": "enchant.stat_2954116742|11774"
+            },
+            {
+              "id": "enchant.stat_2954116742|27626"
+            },
+            {
+              "id": "enchant.stat_2954116742|750"
+            },
+            {
+              "id": "enchant.stat_2954116742|41033"
+            },
+            {
+              "id": "enchant.stat_2954116742|36776"
+            },
+            {
+              "id": "enchant.stat_2954116742|25211"
+            },
+            {
+              "id": "enchant.stat_2954116742|21877"
+            },
+            {
+              "id": "enchant.stat_2954116742|11184"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

@@ -205,7 +205,10 @@ name → payload shape but is **not** seeded: it is the Trade Maker tab's librar
 of partial searches, fetched (and validated with `parseBundledPayloads`) each
 time that tab opens. It is read-only source material rather than stored user
 data, so it never goes through `usePoeData` — a failed fetch just shows an
-error, and the next visit tries again.
+error, and the next visit tries again. `public/poe/poe2-enchant-notables.json`
+works the same way for the **Enchant Notable** tab: a read-only name → payload
+library of categorized `enchant.stat_2954116742|*` notable groups fetched on
+tab open and exported back out under the same filename.
 
 **Exchange costs are seeded** from `public/poe/poe2-exchange-cost.json`, the
 same one-time way, under `teds-poe-exchange-seeded`. The file is a
@@ -255,6 +258,37 @@ download can replace `public/poe/poe2-group-stats.json` as it stands.
 `Export .json` writes every saved config — your configs first, then the bundled
 ones, the order they are listed in — and downloads it as `poe2-payloads.json`,
 the file it seeds from.
+
+## Enchant Notable
+
+`mergeEnchantNotables(entries, { min, max })` in `lib/poe.js` differs from
+`mergeTradePayloads`: instead of appending each selected entry as its own
+`query.stats` group, it flattens every active filter across the selected
+categories into **one `count` stat group** and deduplicates by `filter.id` (a
+notable passive can belong to multiple categories). `min` defaults to `1` and
+`max` is optional, edited via `NumberField` in the combined output card at the
+bottom of the panel.
+
+Stat display texts (`Allocates …`) are resolved lazily via `getStatTexts` only
+when a category row is expanded, so opening the tab does not request all 960
+notable ids up front. The combined search can be run as a snippet or saved into
+`tradeConfigs` via `addTradeConfig`; the tab stores no collection of its own in
+`usePoeData`.
+
+## Skill Gem
+
+`buildSkillGemPayload({ level, quality, sockets, plusOne })` in `lib/poe.js`
+builds a POE2 Skill Gem trade payload (`type_filters.filters.category = { option: "gem.activegem" }`)
+from three selector groups:
+
+- **Quality** (`SKILL_GEM_QUALITIES`: `20`, `23`) → `type_filters.filters.quality = { min }`.
+- **Sockets** (`SKILL_GEM_SOCKETS`: `1–5`) → `misc_filters.filters.gem_sockets = { min }`.
+- **Skill Gem Level** (`SKILL_GEM_LEVELS`: `1–20`) → `misc_filters.filters.gem_level = { min: level, max: level }` (exact level).
+- **+1 Level (Corrupted)** (`plusOne`) → sets `misc_filters.filters.corrupted = { option: "true" }`, shifts `gem_level` to `level + 1` (min = max), and for base levels `1–19` caps `req_filters.filters.lvl = { max: SKILL_GEM_REQ_LEVELS[level] }` because a corrupted `+1` gem keeps its base level's character level requirement while its gem level rises by 1 (Lv 20+1 searches `gem_level: 21` directly).
+
+Like Enchant Notable, the tab stores no collection of its own in `usePoeData`;
+generated filters can be run as a snippet or saved into `tradeConfigs` via
+`addTradeConfig`.
 
 ## Exchange
 

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Ted's POE — Trade Runner",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Runs the trade search Ted's POE posts from its Snippet dialog, and keeps the last search you ran on pathofexile.com so you can copy it into the app.",
   "permissions": ["storage"],
   "host_permissions": ["https://www.pathofexile.com/*"],

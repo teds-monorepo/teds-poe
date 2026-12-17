@@ -20,7 +20,7 @@ import {
   statGroupLabel,
   summarizeTradeConfig,
 } from '@/lib/poe';
-import { fetchStatTexts } from '@/app/actions';
+import { getStatTexts } from '@/lib/poeClientApi';
 
 const ghostBtn =
   'flex-shrink-0 bg-transparent border border-border text-muted hover:text-text px-2.5 py-1.5 rounded-lg text-[12.5px] disabled:opacity-40';
@@ -196,7 +196,7 @@ function NewGroupModal({ open, existingNames, statTexts, onSave, onClose }) {
 
     const timer = setTimeout(() => {
       for (const id of wanted) requested.current.add(id);
-      fetchStatTexts(wanted).then((res) => {
+      getStatTexts(wanted).then((res) => {
         if (res.ok) setTexts((prev) => ({ ...prev, ...res.texts }));
         // Release them so a later paste retries rather than stranding raw ids.
         else for (const id of wanted) requested.current.delete(id);
@@ -404,7 +404,7 @@ export default function MakerPanel({
     if (wanted.length === 0) return;
 
     for (const id of wanted) requested.current.add(id);
-    fetchStatTexts(wanted).then((res) => {
+    getStatTexts(wanted).then((res) => {
       if (res.ok) setStatTexts((prev) => ({ ...prev, ...res.texts }));
       else for (const id of wanted) requested.current.delete(id);
     });

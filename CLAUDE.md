@@ -5,9 +5,11 @@ Guidance for Claude (or any AI assistant) working in this repository.
 ## What this project is
 
 Ted's POE — Path of Exile 2 trade helpers: saved trade searches, the Maker
-(merge stat groups into a search), the Exchange (cost list, Duo/Triple chains),
-league selection and data export/import. Next.js 14 (App Router), React,
-Tailwind CSS. Data lives in the browser's `localStorage`.
+(merge stat groups into a search), Enchant Notable (combine notable enchant
+categories into one `count` group), Skill Gem (build skill gem quality/socket/
+level and corrupted `+1` level filters), the Exchange (cost list, Duo/Triple
+chains), league selection and data export/import. Next.js 14 (App Router),
+React, Tailwind CSS. Data lives in the browser's `localStorage`.
 
 This app was split out of `teds-tools`. It keeps the Next server because the
 trade API sends no CORS headers: `app/actions.js` resolves the poe2 league list
@@ -39,17 +41,20 @@ components/
   EmptyState.js    empty-list text
   TradePanel.jsx   saved configs, stat-filter editor, console snippet
   MakerPanel.jsx   bundled + saved stat groups → one merged search
+  EnchantNotablePanel.jsx categorized notable enchants → one deduplicated count group
+  SkillGemPanel.jsx skill gem quality / sockets / exact level (+1 corrupted) builder
   ExchangePanel.jsx Exchange Cost / Duo / Triple / Example Rate
   LeaguePanel.jsx  league picker
   SystemPanel.jsx  export/import + runner-extension zip download
   TradeConfigRow.jsx, NumberField.jsx, Snippet.jsx
 lib/
   usePoeData.js    ALL data reads/writes go through this hook
-  poe.js           pure helpers: payloads, snippets, Maker merge, Exchange
-                   maths, import/export
+  poe.js           pure helpers: payloads, snippets, Maker/Enchant Notable merge,
+                   Skill Gem filter builder, Exchange maths, import/export
   zip.js           store-only ZIP writer + downloadBlob — no zip dependency
 public/poe/
-  poe2-payloads.json, poe2-group-stats.json, poe2-exchange-cost.json
+  poe2-payloads.json, poe2-group-stats.json, poe2-enchant-notables.json,
+  poe2-exchange-cost.json
   extension/       MV3 extension: runs a Snippet against the trade API, and
                    captures a search run on the trade site (trade-hook.js +
                    trade-bridge.js) for its popup to copy out (popup.*)

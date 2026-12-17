@@ -1,96 +1,4 @@
 {
-  "AFK": {
-    "query": {
-      "stats": [
-        {
-          "disabled": true,
-          "filters": [
-            {
-              "disabled": false,
-              "id": "explicit.stat_1444556985",
-              "value": {
-                "min": 20
-              }
-            },
-            {
-              "disabled": false,
-              "id": "explicit.stat_2923486259",
-              "value": {
-                "min": 20
-              }
-            },
-            {
-              "disabled": false,
-              "id": "implicit.stat_3981240776",
-              "value": {
-                "min": 25
-              }
-            }
-          ],
-          "type": "and"
-        },
-        {
-          "disabled": true,
-          "filters": [
-            {
-              "id": "explicit.stat_3418580811|24"
-            }
-          ],
-          "type": "and"
-        },
-        {
-          "disabled": true,
-          "filters": [
-            {
-              "id": "explicit.stat_3359496001"
-            }
-          ],
-          "type": "and"
-        },
-        {
-          "disabled": true,
-          "filters": [
-            {
-              "disabled": false,
-              "id": "explicit.stat_2363593824",
-              "value": {
-                "min": 12
-              }
-            },
-            {
-              "disabled": false,
-              "id": "explicit.stat_1444556985",
-              "value": {
-                "min": 3
-              }
-            }
-          ],
-          "type": "and"
-        },
-        {
-          "filters": [
-            {
-              "disabled": false,
-              "id": "explicit.stat_2448633171"
-            },
-            {
-              "id": "explicit.stat_458438597"
-            },
-            {
-              "id": "explicit.stat_983749596"
-            }
-          ],
-          "type": "and"
-        }
-      ],
-      "status": {
-        "option": "securable"
-      }
-    },
-    "sort": {
-      "price": "asc"
-    }
-  },
   "Diamond": {
     "query": {
       "name": "Megalomaniac",
@@ -215,185 +123,6 @@
       "price": "asc"
     }
   },
-  "InfernalCry": {
-    "query": {
-      "filters": {
-        "misc_filters": {
-          "disabled": false,
-          "filters": {
-            "corrupted": {
-              "option": "false"
-            }
-          }
-        }
-      },
-      "stats": [
-        {
-          "disabled": true,
-          "filters": [
-            {
-              "id": "explicit.stat_599749213",
-              "value": {
-                "min": 3
-              }
-            },
-            {
-              "id": "explicit.stat_4095671657"
-            }
-          ],
-          "type": "and"
-        },
-        {
-          "disabled": true,
-          "filters": [
-            {
-              "disabled": false,
-              "id": "explicit.stat_599749213"
-            },
-            {
-              "id": "implicit.stat_3828375170"
-            }
-          ],
-          "type": "and"
-        },
-        {
-          "disabled": true,
-          "filters": [
-            {
-              "id": "explicit.stat_4283407333"
-            },
-            {
-              "id": "explicit.stat_3695891184"
-            },
-            {
-              "id": "explicit.stat_1368271171"
-            },
-            {
-              "id": "enchant.stat_3981240776"
-            }
-          ],
-          "type": "and"
-        },
-        {
-          "disabled": true,
-          "filters": [
-            {
-              "disabled": false,
-              "id": "explicit.stat_448592698|137",
-              "value": {
-                "min": 2
-              }
-            }
-          ],
-          "type": "and"
-        },
-        {
-          "disabled": true,
-          "filters": [
-            {
-              "id": "explicit.stat_1087787187"
-            },
-            {
-              "disabled": false,
-              "id": "explicit.stat_2081918629",
-              "value": {
-                "min": 91
-              }
-            }
-          ],
-          "type": "and"
-        },
-        {
-          "disabled": true,
-          "filters": [
-            {
-              "id": "implicit.stat_2251279027"
-            },
-            {
-              "disabled": false,
-              "id": "explicit.stat_3981240776",
-              "value": {
-                "min": 53
-              }
-            }
-          ],
-          "type": "and"
-        },
-        {
-          "filters": [
-            {
-              "disabled": false,
-              "id": "explicit.stat_599749213",
-              "value": {
-                "min": 4
-              }
-            }
-          ],
-          "type": "and"
-        }
-      ],
-      "status": {
-        "option": "securable"
-      }
-    },
-    "sort": {
-      "price": "asc"
-    }
-  },
-  "Sacrificial Regalia": {
-    "query": {
-      "filters": {
-        "misc_filters": {
-          "filters": {
-            "corrupted": {
-              "option": "false"
-            }
-          }
-        }
-      },
-      "stats": [
-        {
-          "disabled": false,
-          "filters": [
-            {
-              "disabled": false,
-              "id": "explicit.stat_3523867985",
-              "value": {
-                "min": 101
-              }
-            }
-          ],
-          "type": "and"
-        },
-        {
-          "filters": [
-            {
-              "disabled": false,
-              "id": "explicit.stat_3362812763",
-              "value": {
-                "min": 43
-              }
-            },
-            {
-              "disabled": false,
-              "id": "explicit.stat_3299347043",
-              "value": {
-                "min": 200
-              }
-            }
-          ],
-          "type": "and"
-        }
-      ],
-      "status": {
-        "option": "securable"
-      },
-      "type": "Sacrificial Regalia"
-    },
-    "sort": {
-      "price": "asc"
-    }
-  },
   "Socket": {
     "query": {
       "stats": [
@@ -494,73 +223,1704 @@
       "price": "asc"
     }
   },
-  "Tablets": {
+  "Sceptre": {
     "query": {
+      "status": {
+        "option": "securable"
+      },
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "weapon.sceptre"
+            }
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3984865854",
+              "value": {
+                "min": 61
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2162097452",
+              "value": {
+                "min": 4
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1798257884",
+              "value": {
+                "min": 105
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 150
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1574590649",
+              "value": {
+                "min": 17
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_849987426",
+              "value": {
+                "min": 32
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2347036682",
+              "value": {
+                "min": 26.5
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2854751904",
+              "value": {
+                "min": 30.5
+              },
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          },
+          "disabled": true
+        },
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3984865854",
+              "value": {
+                "min": 56
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2162097452",
+              "value": {
+                "min": 3
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1798257884",
+              "value": {
+                "min": 90
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 125
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1574590649",
+              "value": {
+                "min": 14
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_849987426",
+              "value": {
+                "min": 25.5
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2347036682",
+              "value": {
+                "min": 20.5
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2854751904",
+              "value": {
+                "min": 24.5
+              },
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        },
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 31
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_328541901",
+              "value": {
+                "min": 31
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3850614073",
+              "value": {
+                "min": 17
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -35
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4010677958",
+              "value": {
+                "min": 29.1
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_789117908",
+              "value": {
+                "min": 60
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1998951374",
+              "value": {
+                "min": 14
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_289128254",
+              "value": {
+                "min": 17
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1250712710",
+              "value": {
+                "min": 35
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3057012405",
+              "value": {
+                "min": 35
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1263695895",
+              "value": {
+                "min": 15
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_101878827",
+              "value": {
+                "min": 66
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_770672621",
+              "value": {
+                "min": 46
+              },
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          },
+          "disabled": true
+        },
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 28
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_328541901",
+              "value": {
+                "min": 28
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3850614073",
+              "value": {
+                "min": 15
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -30
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4010677958",
+              "value": {
+                "min": 23.1
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_789117908",
+              "value": {
+                "min": 50
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1998951374",
+              "value": {
+                "min": 11
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_289128254",
+              "value": {
+                "min": 13
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1250712710",
+              "value": {
+                "min": 30
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3057012405",
+              "value": {
+                "min": 30
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1263695895",
+              "value": {
+                "min": 10
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_101878827",
+              "value": {
+                "min": 56
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_770672621",
+              "value": {
+                "min": 41
+              },
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Tablet All": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "map.tablet"
+            }
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "implicit.stat_4041853756",
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_2219129443",
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_3879011313",
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_3376302538",
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_3166002380",
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_1714888636",
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_2369421690",
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_3035440454",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          },
+          "disabled": true
+        },
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_2065500219",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2306002879",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2017682521",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3873704640",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3793155082",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4142653832",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1276056105",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_57434274",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_231864447",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_395808938",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_358129101",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3550168289",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2839545956",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          },
+          "disabled": true
+        },
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_2777224821",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_689816330",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1468737867",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4279535856",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3240183538",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1825943485",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3815617979",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1352729973",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_267210597",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_588512487",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3371085671",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          },
+          "disabled": true
+        },
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_2778285247",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_472809816",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2889272422",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2433436306",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3762913035",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2895378479",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1210760818",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        },
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3836551197",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3226351972",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3350944114",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1769611692",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3465791711",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_551040294",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2323782229",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3962960008",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_900933517",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        },
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_1457896329",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3860150265",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4255069232",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3119172063",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        },
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_159726667",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2282052746",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1345835998",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_28208665",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_120737942",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_937291386",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1031644647",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3979184174",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4219853180",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        },
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3039133122",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1083387327",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1640965354",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3520418269",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3963944561",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1109460697",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2905096233",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1183698646",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_181823691",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2852112245",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3653794255",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_779964546",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3871299443",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        },
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_944630113",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_243380454",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_664606484",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2722831300",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3490187949",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4256531808",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2890355696",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2789248444",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1710200734",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        },
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_890040946",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3294218801",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1359775981",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_632698321",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1940774881",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3937291366",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2514439422",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Time-Lost Ruby": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "type": "Time-Lost Ruby",
       "stats": [
         {
           "disabled": true,
+          "type": "count",
           "filters": [
             {
-              "id": "implicit.stat_3879011313",
-              "value": {
-                "min": 10
-              }
+              "id": "explicit.stat_3891355829|1",
+              "disabled": true
             },
             {
-              "id": "explicit.stat_551040294"
+              "id": "explicit.stat_3891355829|2",
+              "disabled": true
             },
             {
-              "id": "explicit.stat_900933517"
+              "id": "explicit.stat_3391917254",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3858398337",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4089835882",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1426522529",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3821543413",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4092130601",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1834658952",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3222402650",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3395186672",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_139889694",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1432756708",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_253641217",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1852184471",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1846980580",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1337740333",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2534359663",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_378796798",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1417267954",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3429148113",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_391602279",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1417549986",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1320662475",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2108821127",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_442393998",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1160637284",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4142814612",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4032352472",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_266564538",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1590846356",
+              "disabled": true
             }
           ],
-          "type": "and"
+          "value": {
+            "min": 1
+          }
         },
         {
           "disabled": true,
+          "type": "count",
           "filters": [
             {
-              "disabled": false,
-              "id": "implicit.stat_2219129443",
-              "value": {
-                "min": 10
-              }
+              "id": "explicit.stat_1060572482",
+              "disabled": true
             },
             {
-              "disabled": false,
-              "id": "explicit.stat_3762913035",
-              "value": {
-                "min": 2
-              }
+              "id": "explicit.stat_4234573345",
+              "disabled": true
             },
             {
-              "id": "explicit.stat_2065500219"
+              "id": "explicit.stat_504915064",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1505023559",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2359002191",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_394473632",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3113764475",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2976476845",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3386297724",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3666476747",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1185341308",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2392824305",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_30438393",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2969557004",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2131720304",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4173554949",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_484792219",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1145481685",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2056107438",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1602294220",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2907381231",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2690740379",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2087242495",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4260011184",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4145229342",
+              "disabled": true
             }
           ],
-          "type": "and"
-        },
-        {
-          "filters": [
-            {
-              "disabled": false,
-              "id": "explicit.stat_3762913035",
-              "value": {
-                "min": 5
-              }
-            },
-            {
-              "disabled": false,
-              "id": "explicit.stat_1210760818",
-              "value": {
-                "min": 0
-              }
-            }
-          ],
-          "type": "and"
+          "value": {
+            "min": 1
+          }
         }
-      ],
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Time-Lost Emerald": {
+    "query": {
       "status": {
         "option": "securable"
-      }
+      },
+      "type": "Time-Lost Emerald",
+      "stats": [
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3891355829|1",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3891355829|2",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_533892981",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1321104829",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1426522529",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2912416697",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_147764878",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1285594161",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_945774314",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3752589831",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4092130601",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_517664839",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3222402650",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1994296038",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3065378291",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2768899959",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_868556494",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_179541474",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_462424929",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_455816363",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1777421941",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_821948283",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4180952808",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1166140625",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2809428780",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_288364275",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2421151933",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1007380041",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1494950893",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2638756573",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_255840549",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1202697865",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4122481434",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_787297801",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1590846356",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        },
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_1060572482",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4234573345",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_412709880",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3409275777",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2822644689",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2334956771",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3088348485",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2320654813",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2149603090",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2359002191",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3856744003",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2272980012",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2256120736",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1323216174",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3173882956",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2066964205",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1773308808",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4258720395",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_980177976",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_942519401",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3774951878",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3171212276",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3700202631",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2202308025",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4162678661",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_844449513",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1800303440",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1944020877",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_221701169",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_127081978",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1039268420",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3513818125",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2580617872",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_654207792",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1514844108",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1495814176",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_93265040",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3121643068",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2952321065",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4042144317",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3326644072",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2087242495",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4260011184",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "Time-Lost Sapphire": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "type": "Time-Lost Sapphire",
+      "stats": [
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3891355829|1",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3891355829|2",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1321104829",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3391917254",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1309799717",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2442527254",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1896066427",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1892122971",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4092130601",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3859848445",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2770044702",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1441232665",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3222402650",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3665922113",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3394832998",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3419203492",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_253641217",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2954360902",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2107703111",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1166140625",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1137305356",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_836472423",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_473917671",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3936121440",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4032352472",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_787297801",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_266564538",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1590846356",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        },
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_1060572482",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4234573345",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_412709880",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1022759479",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_61644361",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2359002191",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1087108135",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2709646369",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2272980012",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2256120736",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2849546516",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3173882956",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1087531620",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_830345042",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_394473632",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3113764475",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2726713579",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3669820740",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_525523040",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3256879910",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3106718406",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1756380435",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3628935286",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_593241812",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3225608889",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2374711847",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_127081978",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1039268420",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3513818125",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3231324164",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_316295639",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_93265040",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2952321065",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4042144317",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3326644072",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
     },
     "sort": {
       "price": "asc"

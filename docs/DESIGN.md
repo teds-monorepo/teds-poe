@@ -54,8 +54,8 @@ list _is_ the navigation.
 
 - **Sub-sidebar** (`components/SubSidebar.js`): `w-60`, `bg-panel2`, right
   border, title plus a stack of `SubItem` rows (icon, label, optional sub-line,
-  active state). One `SubItem` per section: Trade, Maker, Exchange, League,
-  System.
+  active state). One `SubItem` per section: Trade, Maker, Enchant Notable,
+  Skill Gem, Exchange, League, System.
 - **Content** (`ContentPane`): `flex-1 min-w-0 overflow-y-auto` with generous
   padding (`px-6 py-7 pb-16`). No max-width cap — the layout should fill the
   window at any desktop size. A page that manages its own scrolling turns the
@@ -74,6 +74,14 @@ list _is_ the navigation.
   stacking flat rows.
 - **Maker**: the bundled library above your saved groups, each row
   selectable; the selection merges into one search.
+- **Enchant Notable**: categorized notable-enchant groups (`poe2-enchant-notables.json`),
+  each row selectable and expandable; the combined 1-node `count` preview renders
+  at the bottom of the list like Maker, with `Count` min/max bounds.
+- **Skill Gem**: three `bg-bg` `rounded-xl` selector cards — Quality (`20%`,
+  `23%`), Sockets (`1–5`), and Skill Gem Level (`Level 1`–`Level 20`, 5-column
+  grid) with a `+1 Level (Corrupted)` toggle — followed by the same `bg-panel2`
+  JSON preview, Search snippet, and Save to Trade footer as Maker and Enchant
+  Notable.
 - **Exchange**: the one section with a second level of navigation. A tab row
   (Duo Exchange / Triple Exchange / Exchange Cost / Example Rate) sits on a
   `border-b` at the top of the pane, each tab a `rounded-lg` pill using the
