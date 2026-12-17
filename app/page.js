@@ -8,6 +8,7 @@ import TradePanel from '@/components/TradePanel';
 import MakerPanel from '@/components/MakerPanel';
 import EnchantNotablePanel from '@/components/EnchantNotablePanel';
 import SkillGemPanel from '@/components/SkillGemPanel';
+import SocketPanel from '@/components/SocketPanel';
 import ExchangePanel from '@/components/ExchangePanel';
 import LeaguePanel from '@/components/LeaguePanel';
 import SystemPanel from '@/components/SystemPanel';
@@ -28,6 +29,12 @@ const SECTIONS = [
     desc: 'Build skill gem level, quality and socket filters',
     icon: '◈',
   },
+  {
+    id: 'socket',
+    label: 'Socket',
+    desc: 'Filter gear by socketed Runes, Soul Cores, Idols',
+    icon: '◎',
+  },
   { id: 'exchange', label: 'Exchange', desc: 'Cost list, duo and triple cycles', icon: '⇅' },
   { id: 'league', label: 'League', desc: 'Trade league', icon: '◍' },
   { id: 'system', label: 'System', desc: 'Export / import data', icon: '⛁' },
@@ -43,6 +50,7 @@ export default function PoePage() {
     exchangeCosts,
     duoGroups,
     tripleGroups,
+    socketFavorites,
     bundledPayloads,
     poeLeague,
     addTradeConfig,
@@ -59,6 +67,7 @@ export default function PoePage() {
     addTripleGroup,
     updateTripleGroup,
     removeTripleGroup,
+    toggleSocketFavorite,
     setPoeLeague,
     replacePoeData,
   } = usePoeData();
@@ -150,7 +159,8 @@ export default function PoePage() {
                 : active.id === 'trade' ||
                     active.id === 'maker' ||
                     active.id === 'enchant-notable' ||
-                    active.id === 'skill-gem'
+                    active.id === 'skill-gem' ||
+                    active.id === 'socket'
                   ? `${active.desc} — run against ${poeLeague}`
                   : active.desc}
             </div>
@@ -186,6 +196,14 @@ export default function PoePage() {
 
           {activeId === 'skill-gem' && (
             <SkillGemPanel league={poeLeague} onAddConfig={addTradeConfig} />
+          )}
+
+          {activeId === 'socket' && (
+            <SocketPanel
+              league={poeLeague}
+              favorites={socketFavorites}
+              onToggleFavorite={toggleSocketFavorite}
+            />
           )}
 
           {activeId === 'exchange' && (

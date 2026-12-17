@@ -1,0 +1,7077 @@
+{
+  "Runes": [
+    {
+      "name": "Lesser Desert Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 4 to 6 Fire Damage",
+          "filters": [
+            {
+              "id": "rune.stat_709508406",
+              "min": 5
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Gain 12% of Damage as Extra Fire Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3015669065",
+              "min": 12
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+10% to Fire Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_3372524247",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Desert Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 7 to 11 Fire Damage",
+          "filters": [
+            {
+              "id": "rune.stat_709508406",
+              "min": 9
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Gain 14% of Damage as Extra Fire Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3015669065",
+              "min": 14
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+14% to Fire Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_3372524247",
+              "min": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Desert Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 13 to 16 Fire Damage",
+          "filters": [
+            {
+              "id": "rune.stat_709508406",
+              "min": 14
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Gain 16% of Damage as Extra Fire Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3015669065",
+              "min": 16
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+18% to Fire Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_3372524247",
+              "min": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Desert Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 17 to 20 Fire Damage",
+          "filters": [
+            {
+              "id": "rune.stat_709508406",
+              "min": 18
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Gain 18% of Damage as Extra Fire Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3015669065",
+              "min": 18
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+22% to Fire Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_3372524247",
+              "min": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Glacial Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 3 to 5 Cold Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1037193709",
+              "min": 4
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Gain 12% of Damage as Extra Cold Damage",
+          "filters": [
+            {
+              "id": "rune.stat_2505884597",
+              "min": 12
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+10% to Cold Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_4220027924",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Glacial Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 6 to 10 Cold Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1037193709",
+              "min": 8
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Gain 14% of Damage as Extra Cold Damage",
+          "filters": [
+            {
+              "id": "rune.stat_2505884597",
+              "min": 14
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+14% to Cold Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_4220027924",
+              "min": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Glacial Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 9 to 15 Cold Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1037193709",
+              "min": 12
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Gain 16% of Damage as Extra Cold Damage",
+          "filters": [
+            {
+              "id": "rune.stat_2505884597",
+              "min": 16
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+18% to Cold Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_4220027924",
+              "min": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Glacial Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 16 to 20 Cold Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1037193709",
+              "min": 18
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Gain 18% of Damage as Extra Cold Damage",
+          "filters": [
+            {
+              "id": "rune.stat_2505884597",
+              "min": 18
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+22% to Cold Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_4220027924",
+              "min": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Storm Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 1 to 10 Lightning Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3336890334",
+              "min": 5
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Gain 12% of Damage as Extra Lightning Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3278136794",
+              "min": 12
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+10% to Lightning Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_1671376347",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Storm Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 1 to 20 Lightning Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3336890334",
+              "min": 10
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Gain 14% of Damage as Extra Lightning Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3278136794",
+              "min": 14
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+14% to Lightning Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_1671376347",
+              "min": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Storm Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 1 to 30 Lightning Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3336890334",
+              "min": 15
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Gain 16% of Damage as Extra Lightning Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3278136794",
+              "min": 16
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+18% to Lightning Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_1671376347",
+              "min": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Storm Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 1 to 40 Lightning Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3336890334",
+              "min": 20
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Gain 18% of Damage as Extra Lightning Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3278136794",
+              "min": 18
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+22% to Lightning Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_1671376347",
+              "min": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Iron Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "14% increased Physical Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1509134228",
+              "min": 14
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "25% increased Spell Damage",
+          "filters": [
+            {
+              "id": "rune.stat_2974417149",
+              "min": 25
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "14% increased Armour, Evasion and Energy Shield",
+          "filters": [
+            {
+              "id": "rune.stat_3523867985",
+              "min": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Iron Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "16% increased Physical Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1509134228",
+              "min": 16
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "40% increased Spell Damage",
+          "filters": [
+            {
+              "id": "rune.stat_2974417149",
+              "min": 40
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "16% increased Armour, Evasion and Energy Shield",
+          "filters": [
+            {
+              "id": "rune.stat_3523867985",
+              "min": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Iron Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "18% increased Physical Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1509134228",
+              "min": 18
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "50% increased Spell Damage",
+          "filters": [
+            {
+              "id": "rune.stat_2974417149",
+              "min": 50
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "18% increased Armour, Evasion and Energy Shield",
+          "filters": [
+            {
+              "id": "rune.stat_3523867985",
+              "min": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Iron Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "20% increased Physical Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1509134228",
+              "min": 20
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "60% increased Spell Damage",
+          "filters": [
+            {
+              "id": "rune.stat_2974417149",
+              "min": 60
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "20% increased Armour, Evasion and Energy Shield",
+          "filters": [
+            {
+              "id": "rune.stat_3523867985",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Body Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Leeches 5% of Physical Damage as Life",
+          "filters": [
+            {
+              "id": "rune.stat_55876295",
+              "min": 5
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "+30 to maximum Energy Shield",
+          "filters": [
+            {
+              "id": "rune.stat_3489782002",
+              "min": 30
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+30 to maximum Life",
+          "filters": [
+            {
+              "id": "rune.stat_3299347043",
+              "min": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Body Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Leeches 6% of Physical Damage as Life",
+          "filters": [
+            {
+              "id": "rune.stat_55876295",
+              "min": 6
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "+45 to maximum Energy Shield",
+          "filters": [
+            {
+              "id": "rune.stat_3489782002",
+              "min": 45
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+60 to maximum Life",
+          "filters": [
+            {
+              "id": "rune.stat_3299347043",
+              "min": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Body Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Leeches 7% of Physical Damage as Life",
+          "filters": [
+            {
+              "id": "rune.stat_55876295",
+              "min": 7
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "+60 to maximum Energy Shield",
+          "filters": [
+            {
+              "id": "rune.stat_3489782002",
+              "min": 60
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+75 to maximum Life",
+          "filters": [
+            {
+              "id": "rune.stat_3299347043",
+              "min": 75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Body Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Leeches 8% of Physical Damage as Life",
+          "filters": [
+            {
+              "id": "rune.stat_55876295",
+              "min": 8
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "+75 to maximum Energy Shield",
+          "filters": [
+            {
+              "id": "rune.stat_3489782002",
+              "min": 75
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+90 to maximum Life",
+          "filters": [
+            {
+              "id": "rune.stat_3299347043",
+              "min": 90
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Mind Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Leeches 5% of Physical Damage as Mana",
+          "filters": [
+            {
+              "id": "rune.stat_669069897",
+              "min": 5
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "+45 to maximum Mana",
+          "filters": [
+            {
+              "id": "rune.stat_1050105434",
+              "min": 45
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+20 to maximum Mana",
+          "filters": [
+            {
+              "id": "rune.stat_1050105434",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mind Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Leeches 6% of Physical Damage as Mana",
+          "filters": [
+            {
+              "id": "rune.stat_669069897",
+              "min": 6
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "+60 to maximum Mana",
+          "filters": [
+            {
+              "id": "rune.stat_1050105434",
+              "min": 60
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+30 to maximum Mana",
+          "filters": [
+            {
+              "id": "rune.stat_1050105434",
+              "min": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Mind Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Leeches 7% of Physical Damage as Mana",
+          "filters": [
+            {
+              "id": "rune.stat_669069897",
+              "min": 7
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "+75 to maximum Mana",
+          "filters": [
+            {
+              "id": "rune.stat_1050105434",
+              "min": 75
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+40 to maximum Mana",
+          "filters": [
+            {
+              "id": "rune.stat_1050105434",
+              "min": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Mind Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Leeches 8% of Physical Damage as Mana",
+          "filters": [
+            {
+              "id": "rune.stat_669069897",
+              "min": 8
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "+90 to maximum Mana",
+          "filters": [
+            {
+              "id": "rune.stat_1050105434",
+              "min": 90
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+50 to maximum Mana",
+          "filters": [
+            {
+              "id": "rune.stat_1050105434",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Rebirth Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Gain 15 Life per enemy killed",
+          "filters": [
+            {
+              "id": "rune.stat_3695891184",
+              "min": 15
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "6% increased Energy Shield Recharge Rate",
+          "filters": [
+            {
+              "id": "rune.stat_2339757871",
+              "min": 6
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "Regenerate 0.35% of maximum Life per second",
+          "filters": [
+            {
+              "id": "rune.stat_836936635",
+              "min": 0.35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rebirth Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Gain 25 Life per enemy killed",
+          "filters": [
+            {
+              "id": "rune.stat_3695891184",
+              "min": 25
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "8% increased Energy Shield Recharge Rate",
+          "filters": [
+            {
+              "id": "rune.stat_2339757871",
+              "min": 8
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "Regenerate 0.4% of maximum Life per second",
+          "filters": [
+            {
+              "id": "rune.stat_836936635",
+              "min": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Rebirth Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Gain 35 Life per enemy killed",
+          "filters": [
+            {
+              "id": "rune.stat_3695891184",
+              "min": 35
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "10% increased Energy Shield Recharge Rate",
+          "filters": [
+            {
+              "id": "rune.stat_2339757871",
+              "min": 10
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "Regenerate 0.45% of maximum Life per second",
+          "filters": [
+            {
+              "id": "rune.stat_836936635",
+              "min": 0.45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Rebirth Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Gain 45 Life per enemy killed",
+          "filters": [
+            {
+              "id": "rune.stat_3695891184",
+              "min": 45
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "12% increased Energy Shield Recharge Rate",
+          "filters": [
+            {
+              "id": "rune.stat_2339757871",
+              "min": 12
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "Regenerate 0.5% of maximum Life per second",
+          "filters": [
+            {
+              "id": "rune.stat_836936635",
+              "min": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Inspiration Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Gain 10 Mana per enemy killed",
+          "filters": [
+            {
+              "id": "rune.stat_1368271171",
+              "min": 10
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "20% increased Mana Regeneration Rate",
+          "filters": [
+            {
+              "id": "rune.stat_789117908",
+              "min": 20
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "12% increased Mana Regeneration Rate",
+          "filters": [
+            {
+              "id": "rune.stat_789117908",
+              "min": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inspiration Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Gain 20 Mana per enemy killed",
+          "filters": [
+            {
+              "id": "rune.stat_1368271171",
+              "min": 20
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "25% increased Mana Regeneration Rate",
+          "filters": [
+            {
+              "id": "rune.stat_789117908",
+              "min": 25
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "15% increased Mana Regeneration Rate",
+          "filters": [
+            {
+              "id": "rune.stat_789117908",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Inspiration Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Gain 30 Mana per enemy killed",
+          "filters": [
+            {
+              "id": "rune.stat_1368271171",
+              "min": 30
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "30% increased Mana Regeneration Rate",
+          "filters": [
+            {
+              "id": "rune.stat_789117908",
+              "min": 30
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "18% increased Mana Regeneration Rate",
+          "filters": [
+            {
+              "id": "rune.stat_789117908",
+              "min": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Inspiration Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Gain 40 Mana per enemy killed",
+          "filters": [
+            {
+              "id": "rune.stat_1368271171",
+              "min": 40
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "35% increased Mana Regeneration Rate",
+          "filters": [
+            {
+              "id": "rune.stat_789117908",
+              "min": 35
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "21% increased Mana Regeneration Rate",
+          "filters": [
+            {
+              "id": "rune.stat_789117908",
+              "min": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Stone Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Causes 20% increased Stun Buildup",
+          "filters": [
+            {
+              "id": "rune.stat_791928121",
+              "min": 20
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Add 10% of maximum Energy Shield to your Stun Threshold",
+          "filters": [
+            {
+              "id": "rune.stat_3102607795",
+              "min": 10
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+50 to Stun and Ailment Threshold",
+          "filters": [
+            {
+              "id": "rune.stat_183811881",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stone Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Causes 30% increased Stun Buildup",
+          "filters": [
+            {
+              "id": "rune.stat_791928121",
+              "min": 30
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Add 12% of maximum Energy Shield to your Stun Threshold",
+          "filters": [
+            {
+              "id": "rune.stat_3102607795",
+              "min": 12
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+80 to Stun and Ailment Threshold",
+          "filters": [
+            {
+              "id": "rune.stat_183811881",
+              "min": 80
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Stone Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Causes 40% increased Stun Buildup",
+          "filters": [
+            {
+              "id": "rune.stat_791928121",
+              "min": 40
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Add 14% of maximum Energy Shield to your Stun Threshold",
+          "filters": [
+            {
+              "id": "rune.stat_3102607795",
+              "min": 14
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+110 to Stun and Ailment Threshold",
+          "filters": [
+            {
+              "id": "rune.stat_183811881",
+              "min": 110
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Stone Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Causes 50% increased Stun Buildup",
+          "filters": [
+            {
+              "id": "rune.stat_791928121",
+              "min": 50
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Add 16% of maximum Energy Shield to your Stun Threshold",
+          "filters": [
+            {
+              "id": "rune.stat_3102607795",
+              "min": 16
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+140 to Stun and Ailment Threshold",
+          "filters": [
+            {
+              "id": "rune.stat_183811881",
+              "min": 140
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Vision Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "+60 to Accuracy Rating",
+          "filters": [
+            {
+              "id": "rune.stat_803737631",
+              "min": 60
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "16% increased Critical Hit Chance for Spells",
+          "filters": [
+            {
+              "id": "rune.stat_737908626",
+              "min": 16
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "8% increased Life and Mana Recovery from Flasks",
+          "filters": [
+            {
+              "id": "rune.stat_2310741722",
+              "min": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vision Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "+90 to Accuracy Rating",
+          "filters": [
+            {
+              "id": "rune.stat_803737631",
+              "min": 90
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "20% increased Critical Hit Chance for Spells",
+          "filters": [
+            {
+              "id": "rune.stat_737908626",
+              "min": 20
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "12% increased Life and Mana Recovery from Flasks",
+          "filters": [
+            {
+              "id": "rune.stat_2310741722",
+              "min": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Vision Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "+120 to Accuracy Rating",
+          "filters": [
+            {
+              "id": "rune.stat_803737631",
+              "min": 120
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "24% increased Critical Hit Chance for Spells",
+          "filters": [
+            {
+              "id": "rune.stat_737908626",
+              "min": 24
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "16% increased Life and Mana Recovery from Flasks",
+          "filters": [
+            {
+              "id": "rune.stat_2310741722",
+              "min": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Vision Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "+150 to Accuracy Rating",
+          "filters": [
+            {
+              "id": "rune.stat_803737631",
+              "min": 150
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "28% increased Critical Hit Chance for Spells",
+          "filters": [
+            {
+              "id": "rune.stat_737908626",
+              "min": 28
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "20% increased Life and Mana Recovery from Flasks",
+          "filters": [
+            {
+              "id": "rune.stat_2310741722",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Rune of Leadership",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Minions Gain 10% of their Physical Damage as Extra Lightning Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1433756169",
+              "min": 10
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "Minions take 10% of Physical Damage as Lightning Damage",
+          "filters": [
+            {
+              "id": "rune.stat_889552744",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Rune of Tithing",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Meta Skills gain 10% increased Energy",
+          "filters": [
+            {
+              "id": "rune.stat_4236566306",
+              "min": 10
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "1 to 100 Lightning Thorns damage",
+          "filters": [
+            {
+              "id": "rune.stat_757050353",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Rune of Alacrity",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "8% increased Skill Speed",
+          "filters": [
+            {
+              "id": "rune.stat_970213192",
+              "min": 8
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "Debuffs on you expire 8% faster",
+          "filters": [
+            {
+              "id": "rune.stat_1238227257",
+              "min": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Rune of Nobility",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Attacks with this Weapon have 10% chance to inflict Exposure",
+          "filters": [
+            {
+              "id": "rune.stat_3678845069",
+              "min": 10
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "10% reduced effect of Shock on you",
+          "filters": [
+            {
+              "id": "rune.stat_3801067695",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Robust Rune",
+      "slots": [
+        {
+          "slot": "All Equipment",
+          "category": null,
+          "text": "+6 to Strength",
+          "filters": [
+            {
+              "id": "rune.stat_4080418644",
+              "min": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Robust Rune",
+      "slots": [
+        {
+          "slot": "All Equipment",
+          "category": null,
+          "text": "+9 to Strength",
+          "filters": [
+            {
+              "id": "rune.stat_4080418644",
+              "min": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Robust Rune",
+      "slots": [
+        {
+          "slot": "All Equipment",
+          "category": null,
+          "text": "+12 to Strength",
+          "filters": [
+            {
+              "id": "rune.stat_4080418644",
+              "min": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Robust Rune",
+      "slots": [
+        {
+          "slot": "All Equipment",
+          "category": null,
+          "text": "+15 to Strength",
+          "filters": [
+            {
+              "id": "rune.stat_4080418644",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Adept Rune",
+      "slots": [
+        {
+          "slot": "All Equipment",
+          "category": null,
+          "text": "+6 to Dexterity",
+          "filters": [
+            {
+              "id": "rune.stat_3261801346",
+              "min": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Adept Rune",
+      "slots": [
+        {
+          "slot": "All Equipment",
+          "category": null,
+          "text": "+9 to Dexterity",
+          "filters": [
+            {
+              "id": "rune.stat_3261801346",
+              "min": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Adept Rune",
+      "slots": [
+        {
+          "slot": "All Equipment",
+          "category": null,
+          "text": "+12 to Dexterity",
+          "filters": [
+            {
+              "id": "rune.stat_3261801346",
+              "min": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Adept Rune",
+      "slots": [
+        {
+          "slot": "All Equipment",
+          "category": null,
+          "text": "+15 to Dexterity",
+          "filters": [
+            {
+              "id": "rune.stat_3261801346",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Resolve Rune",
+      "slots": [
+        {
+          "slot": "All Equipment",
+          "category": null,
+          "text": "+6 to Intelligence",
+          "filters": [
+            {
+              "id": "rune.stat_328541901",
+              "min": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resolve Rune",
+      "slots": [
+        {
+          "slot": "All Equipment",
+          "category": null,
+          "text": "+9 to Intelligence",
+          "filters": [
+            {
+              "id": "rune.stat_328541901",
+              "min": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Resolve Rune",
+      "slots": [
+        {
+          "slot": "All Equipment",
+          "category": null,
+          "text": "+12 to Intelligence",
+          "filters": [
+            {
+              "id": "rune.stat_328541901",
+              "min": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Resolve Rune",
+      "slots": [
+        {
+          "slot": "All Equipment",
+          "category": null,
+          "text": "+15 to Intelligence",
+          "filters": [
+            {
+              "id": "rune.stat_328541901",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Tempered Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 3 to 4 Physical Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1940865751",
+              "min": 3
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "6 to 9 Physical Thorns damage",
+          "filters": [
+            {
+              "id": "rune.stat_2881298780",
+              "min": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tempered Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 6 to 9 Physical Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1940865751",
+              "min": 7
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "14 to 21 Physical Thorns damage",
+          "filters": [
+            {
+              "id": "rune.stat_2881298780",
+              "min": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Tempered Rune",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 9 to 12 Physical Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1940865751",
+              "min": 10
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "31 to 52 Physical Thorns damage",
+          "filters": [
+            {
+              "id": "rune.stat_2881298780",
+              "min": 41
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hedgewitch Assandra's Rune of Wisdom",
+      "slots": [
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "+1 to Level of all Spell Skills",
+          "filters": [
+            {
+              "id": "rune.stat_124131830",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Saqawal's Rune of the Sky",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Gain 5% of Damage as Extra Damage of all Elements",
+          "filters": [
+            {
+              "id": "rune.stat_731403740",
+              "min": 5
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Gain 7% of Damage as Extra Damage of all Elements",
+          "filters": [
+            {
+              "id": "rune.stat_731403740",
+              "min": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fenumus' Rune of Agony",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Gain 13% of Damage as Extra Chaos Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3398787959",
+              "min": 13
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Gain 13% of Damage as Extra Chaos Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3398787959",
+              "min": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Farrul's Rune of Grace",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "8% increased Deflection Rating while moving",
+          "filters": [
+            {
+              "id": "rune.stat_1382805233",
+              "min": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Farrul's Rune of the Chase",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "5% increased Movement Speed",
+          "filters": [
+            {
+              "id": "rune.stat_2250533757",
+              "min": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Craiceann's Rune of Warding",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "50% reduced effect of Curses on you",
+          "filters": [
+            {
+              "id": "rune.stat_3407849389",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Saqawal's Rune of Memory",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "2% increased Experience gain",
+          "filters": [
+            {
+              "id": "rune.stat_3666934677",
+              "min": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Saqawal's Rune of Erosion",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "25% increased Exposure Effect",
+          "filters": [
+            {
+              "id": "rune.stat_2074866941",
+              "min": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Farrul's Rune of the Hunt",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "50% increased Attack Damage against Rare or Unique Enemies",
+          "filters": [
+            {
+              "id": "rune.stat_2077615515",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Craiceann's Rune of Recovery",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "30% increased Energy Shield Recharge Rate",
+          "filters": [
+            {
+              "id": "rune.stat_2339757871",
+              "min": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Courtesan Mannan's Rune of Cruelty",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "20% increased Magnitude of Damaging Ailments you inflict",
+          "filters": [
+            {
+              "id": "rune.stat_1381474422",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Thane Grannell's Rune of Mastery",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "30% increased Magnitude of Non-Damaging Ailments you inflict",
+          "filters": [
+            {
+              "id": "rune.stat_782230869",
+              "min": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fenumus' Rune of Spinning",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "8% increased Cast Speed",
+          "filters": [
+            {
+              "id": "rune.stat_2891184298",
+              "min": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Countess Seske's Rune of Archery",
+      "slots": [
+        {
+          "slot": "Bows",
+          "category": "weapon.bow",
+          "text": "Bow Attacks fire 1 additional Arrows",
+          "filters": [
+            {
+              "id": "rune.stat_3885405204",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Thane Girt's Rune of Wildness",
+      "slots": [
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "25% chance for Spell Skills to fire 2 additional Projectiles",
+          "filters": [
+            {
+              "id": "rune.stat_2910761524",
+              "min": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fenumus' Rune of Draining",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "20% increased Withered Magnitude",
+          "filters": [
+            {
+              "id": "rune.stat_3973629633",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Thane Myrk's Rune of Summer",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 23 to 34 Fire Damage to Attacks against Ignited Enemies",
+          "filters": [
+            {
+              "id": "rune.stat_627339348",
+              "min": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lady Hestra's Rune of Winter",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 19 to 28 Cold Damage against Chilled Enemies",
+          "filters": [
+            {
+              "id": "rune.stat_3734640451",
+              "min": 23
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Thane Leld's Rune of Spring",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 1 to 60 Lightning Damage against Shocked Enemies",
+          "filters": [
+            {
+              "id": "rune.stat_90012347",
+              "min": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Greatwolf's Rune of Claws",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "Adds 5 to 12 Physical Damage to Attacks",
+          "filters": [
+            {
+              "id": "rune.stat_3032590688",
+              "min": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Greatwolf's Rune of Willpower",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "15% of Damage is taken from Mana before Life",
+          "filters": [
+            {
+              "id": "rune.stat_458438597",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Emergent Vigour",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "+1 to maximum Life per 8 Armour on Equipped Helmet",
+          "filters": [
+            {
+              "id": "rune.stat_2785209416",
+              "min": 1
+            }
+          ]
+        },
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "Gain Maximum Energy Shield equal to 50% of total Strength Requirements of Equipped Armour Items",
+          "filters": [
+            {
+              "id": "rune.stat_2444976134",
+              "min": 50
+            }
+          ]
+        },
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "Hits against you have no Critical Damage Bonus while on Consecrated Ground",
+          "filters": [
+            {
+              "id": "rune.stat_1800433827"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Emergent Possibility",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "15% of Chaos Damage from Hits taken as Damage of a random Element",
+          "filters": [
+            {
+              "id": "rune.stat_4217453078",
+              "min": 15
+            }
+          ]
+        },
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "Gain 1% of Damage as Extra Damage of a random Element per Rune Socketed in Equipped Items",
+          "filters": [
+            {
+              "id": "rune.stat_3557924960",
+              "min": 1
+            }
+          ]
+        },
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "50% increased Runic Ward Regeneration Rate while Sprinting",
+          "filters": [
+            {
+              "id": "rune.stat_2441825294",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Emergent Protection",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Gain 1 Endurance Charge on reaching Low Life, only once every 2 seconds",
+          "filters": [
+            {
+              "id": "rune.stat_901336307"
+            }
+          ]
+        },
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "Banners also grant 2% of Life Regenerated per second to affected targets",
+          "filters": [
+            {
+              "id": "rune.stat_119336587",
+              "min": 2
+            }
+          ]
+        },
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "When you stop Sprinting, gain Guard equal to 4% of maximum Life per second spent Sprinting, up to a maximum of 20%, for 4 seconds",
+          "filters": [
+            {
+              "id": "rune.stat_293832783",
+              "min": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Emergent Instinct",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Targets that are Blinded, Maimed, and Bleeding cannot Evade your Hits",
+          "filters": [
+            {
+              "id": "rune.stat_2889034188"
+            }
+          ]
+        },
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "Regenerate 5% of maximum Life per Second if you have used a Command Skill Recently",
+          "filters": [
+            {
+              "id": "rune.stat_445996047",
+              "min": 5
+            }
+          ]
+        },
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "Thorns Damage is Lucky against targets with Fully Broken Armour",
+          "filters": [
+            {
+              "id": "rune.stat_1871622140"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Ward Rune",
+      "slots": [
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+15 to maximum Runic Ward",
+          "filters": [
+            {
+              "id": "rune.stat_774059442",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ward Rune",
+      "slots": [
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+20 to maximum Runic Ward",
+          "filters": [
+            {
+              "id": "rune.stat_774059442",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Ward Rune",
+      "slots": [
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+25 to maximum Runic Ward",
+          "filters": [
+            {
+              "id": "rune.stat_774059442",
+              "min": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Ward Rune",
+      "slots": [
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+30 to maximum Runic Ward",
+          "filters": [
+            {
+              "id": "rune.stat_774059442",
+              "min": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesser Charging Rune",
+      "slots": [
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "8% increased Runic Ward Regeneration Rate",
+          "filters": [
+            {
+              "id": "rune.stat_2392260628",
+              "min": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Charging Rune",
+      "slots": [
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "12% increased Runic Ward Regeneration Rate",
+          "filters": [
+            {
+              "id": "rune.stat_2392260628",
+              "min": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greater Charging Rune",
+      "slots": [
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "16% increased Runic Ward Regeneration Rate",
+          "filters": [
+            {
+              "id": "rune.stat_2392260628",
+              "min": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perfect Charging Rune",
+      "slots": [
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "20% increased Runic Ward Regeneration Rate",
+          "filters": [
+            {
+              "id": "rune.stat_2392260628",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Reinforcement",
+      "slots": [
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "20% increased Runic Ward",
+          "filters": [
+            {
+              "id": "rune.stat_830161081",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Protection",
+      "slots": [
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "Every 4 seconds, gain Guard equal to 20% of maximum Runic Ward for 2 seconds",
+          "filters": [
+            {
+              "id": "rune.stat_1963589548",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Disintegration",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Attacks Break Armour equal to 15% of maximum Runic Ward",
+          "filters": [
+            {
+              "id": "rune.stat_2608793552",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Desperation",
+      "slots": [
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Spell damage Penetrates 25% of enemy Elemental Resistances while on Low Runic Ward",
+          "filters": [
+            {
+              "id": "rune.stat_267552601",
+              "min": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Symbiosis",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "1% increased Energy Shield Recharge Rate per 30 maximum Runic Ward",
+          "filters": [
+            {
+              "id": "rune.stat_162036024",
+              "min": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Courage",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "25% increased Armour and Evasion Rating while on Low Runic Ward",
+          "filters": [
+            {
+              "id": "rune.stat_1392112423",
+              "min": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Stability",
+      "slots": [
+        {
+          "slot": "Shields",
+          "category": "armour.shield",
+          "text": "+4 to Stun Threshold per 10 maximum Runic Ward",
+          "filters": [
+            {
+              "id": "rune.stat_2838678452",
+              "min": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Glancing",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "+3 to Deflection Rating per 10 maximum Runic Ward",
+          "filters": [
+            {
+              "id": "rune.stat_282990844",
+              "min": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Heart",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "Gain 5% of maximum Life as Extra maximum Runic Ward",
+          "filters": [
+            {
+              "id": "rune.stat_386720106",
+              "min": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Nourishment",
+      "slots": [
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "15% Life Recovery from Flasks also applies to Runic Ward",
+          "filters": [
+            {
+              "id": "rune.stat_2650263616",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Annihilation",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Attacks spend 5% of your maximum Runic Ward if possible to gain that much added Physical damage",
+          "filters": [
+            {
+              "id": "rune.stat_3035971497",
+              "min": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Armature",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Gain maximum Runic Ward equal to 15% of this Weapon's maximum damage",
+          "filters": [
+            {
+              "id": "rune.stat_1995345015",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Obsession",
+      "slots": [
+        {
+          "slot": "Wands",
+          "category": "weapon.wand",
+          "text": "All damage taken bypasses Runic Ward, Runic Ward Regeneration Rate is doubled",
+          "filters": [
+            {
+              "id": "rune.stat_3814102597"
+            },
+            {
+              "id": "rune.stat_2579974553"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Equinox",
+      "slots": [
+        {
+          "slot": "Caster Weapon",
+          "category": "weapon.caster",
+          "text": "60% less Mana Regeneration Rate, Mana Recovery from Regeneration is also applied to Runic Ward",
+          "filters": [
+            {
+              "id": "rune.stat_762761075",
+              "min": 60
+            },
+            {
+              "id": "rune.stat_3145796865"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Salvaging",
+      "slots": [
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Recover 3% of maximum Runic Ward when one of your Reviving Minions is Killed",
+          "filters": [
+            {
+              "id": "rune.stat_3515226849",
+              "min": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Bodyguards",
+      "slots": [
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Minions in your Presence have Onslaught while you are on Low Runic Ward",
+          "filters": [
+            {
+              "id": "rune.stat_540694930"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Rune of Hollowing",
+      "slots": [
+        {
+          "slot": "Caster Weapon",
+          "category": "weapon.caster",
+          "text": "Gain 15% of maximum Life as Extra maximum Runic Ward, 15% less maximum Life",
+          "filters": [
+            {
+              "id": "rune.stat_386720106",
+              "min": 15
+            },
+            {
+              "id": "rune.stat_1020945697",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Passion of Aldur",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "Transforms all Cold and Lightning modifiers on the item into equivalent Fire modifiers",
+          "filters": [
+            {
+              "id": "rune.stat_602344904"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Breath of Aldur",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "When socketed, transforms all Fire and Lightning modifiers to equivalent Cold modifiers",
+          "filters": [
+            {
+              "id": "rune.stat_2390027291"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ire of Aldur",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "Transforms all Fire and Cold modifiers on the item into equivalent Lightning modifiers",
+          "filters": [
+            {
+              "id": "rune.stat_1433896639"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Betrayal of Aldur",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "Transforms all Fire, Cold and Lightning modifiers on the item into equivalent Chaos modifiers",
+          "filters": [
+            {
+              "id": "rune.stat_1624833382"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Rune of Splinters",
+      "slots": [
+        {
+          "slot": "Bows",
+          "category": "weapon.bow",
+          "text": "Bow Attacks have +50% Surpassing chance to fire an additional Projectile",
+          "filters": [
+            {
+              "id": "rune.stat_2463230181",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Rune of Dueling",
+      "slots": [
+        {
+          "slot": "Parrying Shields",
+          "category": "armour.buckler",
+          "text": "30% increased Parried Debuff Magnitude",
+          "filters": [
+            {
+              "id": "rune.stat_818877178",
+              "min": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Rune of the Titan",
+      "slots": [
+        {
+          "slot": "Two Hand Maces",
+          "category": "weapon.twomace",
+          "text": "10% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
+          "filters": [
+            {
+              "id": "rune.stat_2045949233",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Rune of Shattering",
+      "slots": [
+        {
+          "slot": "One Hand Maces",
+          "category": "weapon.onemace",
+          "text": "40% increased effect of Fully Broken Armour",
+          "filters": [
+            {
+              "id": "rune.stat_1879206848",
+              "min": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Rune of Prowess",
+      "slots": [
+        {
+          "slot": "Spears",
+          "category": "weapon.spear",
+          "text": "30% chance when you gain a Charge to gain an additional Charge",
+          "filters": [
+            {
+              "id": "rune.stat_1555237944",
+              "min": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Rune of Control",
+      "slots": [
+        {
+          "slot": "Quarterstaves",
+          "category": "weapon.warstaff",
+          "text": "50% increased Immobilisation Buildup",
+          "filters": [
+            {
+              "id": "rune.stat_330530785",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Rune of Discovery",
+      "slots": [
+        {
+          "slot": "Staves",
+          "category": "weapon.staff",
+          "text": "30% chance to create an additional Remnant",
+          "filters": [
+            {
+              "id": "rune.stat_2328443419",
+              "min": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Rune of Decay",
+      "slots": [
+        {
+          "slot": "Wands",
+          "category": "weapon.wand",
+          "text": "25% increased Withered Magnitude",
+          "filters": [
+            {
+              "id": "rune.stat_3973629633",
+              "min": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Rune of Witchcraft",
+      "slots": [
+        {
+          "slot": "Foci",
+          "category": "armour.focus",
+          "text": "40% increased Area of Effect of Curses",
+          "filters": [
+            {
+              "id": "rune.stat_153777645",
+              "min": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Rune of the Horde",
+      "slots": [
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Minions have 8% increased Attack and Cast Speed",
+          "filters": [
+            {
+              "id": "rune.stat_3091578504",
+              "min": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Rune of Animosity",
+      "slots": [
+        {
+          "slot": "Talismans",
+          "category": "weapon.talisman",
+          "text": "Gain 2 Druidic Prowess when you Heavy Stun a Rare or Unique Enemy",
+          "filters": [
+            {
+              "id": "rune.stat_3444646646",
+              "min": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Rune of Detonation",
+      "slots": [
+        {
+          "slot": "Crossbows",
+          "category": "weapon.crossbow",
+          "text": "Grenades have 10% chance to activate a second time",
+          "filters": [
+            {
+              "id": "rune.stat_538981065",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Rune of Retaliation",
+      "slots": [
+        {
+          "slot": "Shields",
+          "category": "armour.shield",
+          "text": "8% increased Attack Speed if you have Blocked Recently",
+          "filters": [
+            {
+              "id": "rune.stat_3203854378",
+              "min": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rune of Vitality",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "+80 to maximum Life",
+          "filters": [
+            {
+              "id": "rune.stat_3299347043",
+              "min": 80
+            }
+          ]
+        },
+        {
+          "slot": "Shields",
+          "category": "armour.shield",
+          "text": "Recover 15 Life when you Block",
+          "filters": [
+            {
+              "id": "rune.stat_1678831767",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rune of the Hunt",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "8% increased Movement Speed while Sprinting",
+          "filters": [
+            {
+              "id": "rune.stat_3107707789",
+              "min": 8
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Companions deal 30% increased Damage",
+          "filters": [
+            {
+              "id": "rune.stat_234296660",
+              "min": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rune of Liberation",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "+1 Charm Slots",
+          "filters": [
+            {
+              "id": "rune.stat_554899692",
+              "min": 1
+            }
+          ]
+        },
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "+0.3 metres to Dodge Roll distance",
+          "filters": [
+            {
+              "id": "rune.stat_258119672",
+              "min": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rune of Culmination",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "50% chance to build an additional Combo on Hit",
+          "filters": [
+            {
+              "id": "rune.stat_4258524206",
+              "min": 50
+            }
+          ]
+        },
+        {
+          "slot": "One Hand Mace or Quarterstaff",
+          "category": null,
+          "text": "Rolls only the minimum or maximum Damage value for Physical Damage",
+          "filters": [
+            {
+              "id": "rune.stat_103706408"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rune of Renown",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "50% increased Glory generation",
+          "filters": [
+            {
+              "id": "rune.stat_3143918757",
+              "min": 50
+            }
+          ]
+        },
+        {
+          "slot": "Caster Weapon",
+          "category": "weapon.caster",
+          "text": "Archon recovery period expires 30% faster",
+          "filters": [
+            {
+              "id": "rune.stat_2586152168",
+              "min": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rune of Accumulation",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "Gain 3 Life per Enemy Hit with Attacks, Gain 1 Mana per Enemy Hit with Attacks",
+          "filters": [
+            {
+              "id": "rune.stat_2797971005",
+              "min": 3
+            },
+            {
+              "id": "rune.stat_820939409",
+              "min": 1
+            }
+          ]
+        },
+        {
+          "slot": "Crossbow, Bow or Spear",
+          "category": null,
+          "text": "On Hitting an enemy, gains maximum added Cold damage equal to the enemy's Power for 20 seconds, up to a total of 32",
+          "filters": [
+            {
+              "id": "rune.stat_2616640048",
+              "min": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rune of Foundations",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "+30 to Armour, +30 to Evasion Rating, +10 to maximum Energy Shield",
+          "filters": [
+            {
+              "id": "rune.stat_3484657501",
+              "min": 30
+            },
+            {
+              "id": "rune.stat_53045048",
+              "min": 30
+            },
+            {
+              "id": "rune.stat_3489782002",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rune of the Prism",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "-10% to all Maximum Elemental Resistances, +20% to all Elemental Resistances",
+          "filters": [
+            {
+              "id": "rune.stat_1978899297",
+              "max": -10
+            },
+            {
+              "id": "rune.stat_2901986750",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rune of the Blossom",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "+50 to Spirit, -1 to Spirit per 2 Levels",
+          "filters": [
+            {
+              "id": "rune.stat_3981240776",
+              "min": 50
+            },
+            {
+              "id": "rune.stat_610569665",
+              "max": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rune of Consistency",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "200% increased Critical Hit Chance, You have no Critical Damage Bonus",
+          "filters": [
+            {
+              "id": "rune.stat_587431675",
+              "min": 200
+            },
+            {
+              "id": "rune.stat_4058681894"
+            }
+          ]
+        },
+        {
+          "slot": "Caster Weapon",
+          "category": "weapon.caster",
+          "text": "50% increased Spell Damage while your Companion is in your Presence",
+          "filters": [
+            {
+              "id": "rune.stat_4063732952",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rune of Reach",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Remnants you create have 15% increased effect",
+          "filters": [
+            {
+              "id": "rune.stat_1999910726",
+              "min": 15
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Remnants you create have 25% reduced effect, Remnants can be collected from 50% further away",
+          "filters": [
+            {
+              "id": "rune.stat_1999910726",
+              "max": -25
+            },
+            {
+              "id": "rune.stat_3482326075",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rune of Vital Flame",
+      "slots": [
+        {
+          "slot": "One Hand Mace, Two Hand Mace or Talisman",
+          "category": null,
+          "text": "Adds 13 to 16 Fire Damage, 15% of Skill Mana Costs Converted to Life Costs",
+          "filters": [
+            {
+              "id": "rune.stat_709508406",
+              "min": 14
+            },
+            {
+              "id": "rune.stat_2480498143",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rune of Confrontation",
+      "slots": [
+        {
+          "slot": "Quarterstaff or Spear",
+          "category": null,
+          "text": "Gain 4 Rage on Melee Hit, -10 to Maximum Rage",
+          "filters": [
+            {
+              "id": "rune.stat_2709367754",
+              "min": 4
+            },
+            {
+              "id": "rune.stat_1181501418",
+              "max": -10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Rune of Extraction",
+      "slots": [
+        {
+          "slot": "Daggers",
+          "category": "weapon.dagger",
+          "text": "30% Surpassing chance to extract an additional Impale",
+          "filters": [
+            {
+              "id": "rune.stat_2158964500",
+              "min": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Rune of Blades",
+      "slots": [
+        {
+          "slot": "Sword",
+          "category": null,
+          "text": "20% reduced Movement Speed Penalty while Readied",
+          "filters": [
+            {
+              "id": "rune.stat_227374493",
+              "max": -20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Rune of Mechanism",
+      "slots": [
+        {
+          "slot": "Traps",
+          "category": "weapon.trap",
+          "text": "Traps have 15% Surpassing Chance to Rearm",
+          "filters": [
+            {
+              "id": "rune.stat_138409382",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Serle's Triumph",
+      "slots": [
+        {
+          "slot": "All Equipment",
+          "category": null,
+          "text": "+1 Suffix Modifier allowed, local maximum mods allowed + [1]",
+          "filters": [
+            {
+              "id": "rune.stat_718638445",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cadigan's Epiphany",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "Destroys all Augment Sockets on the item to create a Jewel Socket",
+          "filters": [
+            {
+              "id": "rune.stat_1933674044"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Astrid's Creativity",
+      "slots": [
+        {
+          "slot": "All Equipment",
+          "category": null,
+          "text": "Can have 1 additional Crafted Modifiers",
+          "filters": [
+            {
+              "id": "rune.stat_1963398329",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Uhtred's Sidereus",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "Can roll Chronomancy modifiers",
+          "filters": [
+            {
+              "id": "rune.stat_3132681620"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kolr's Hunt",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "Can roll Marksman modifiers",
+          "filters": [
+            {
+              "id": "rune.stat_201332984"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vorana's Carnage",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Can roll Berserking modifiers",
+          "filters": [
+            {
+              "id": "rune.stat_1770091046"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Thrud's Might",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "Can roll Destruction modifiers",
+          "filters": [
+            {
+              "id": "rune.stat_1676950499"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Medved's Tending",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "Can roll Soul modifiers",
+          "filters": [
+            {
+              "id": "rune.stat_1927467683"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Katla's Gloom",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "Can roll Decay modifiers",
+          "filters": [
+            {
+              "id": "rune.stat_2547063279"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Bramblejack",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "250% of Melee Physical Damage taken reflected to Attacker",
+          "filters": [
+            {
+              "id": "rune.stat_1092987622",
+              "min": 250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Blackbraid",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "+50% of Armour also applies to Elemental Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3362812763",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Edyrn's Tusks",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "120 to 160 Physical Thorns damage",
+          "filters": [
+            {
+              "id": "rune.stat_2881298780",
+              "min": 140
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Kingsguard",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "Recover 5% of maximum Life for each Endurance Charge consumed",
+          "filters": [
+            {
+              "id": "rune.stat_939832726",
+              "min": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Bristleboar",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "Every Rage also grants 1 Life Regeneration per second, Gain 5 Rage when Hit by an Enemy",
+          "filters": [
+            {
+              "id": "rune.stat_990861711",
+              "min": 1
+            },
+            {
+              "id": "rune.stat_3292710273",
+              "min": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Foxshade",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "10% increased Movement Speed when on Full Life, 100% increased Evasion Rating when on Full Life",
+          "filters": [
+            {
+              "id": "rune.stat_3393547195",
+              "min": 10
+            },
+            {
+              "id": "rune.stat_88817332",
+              "min": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Ashrend",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "Cannot be Ignited, -10 Physical Damage taken from Attack Hits",
+          "filters": [
+            {
+              "id": "rune.stat_331731406"
+            },
+            {
+              "id": "rune.stat_3441651621",
+              "max": -10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Briskwrap",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "Gain Deflection Rating equal to 30% of Evasion Rating",
+          "filters": [
+            {
+              "id": "rune.stat_3033371881",
+              "min": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of The Unleashed",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "20% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half",
+          "filters": [
+            {
+              "id": "rune.stat_1311130924",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Horns of Brynden",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Every Rage also grants 1% increased Armour, Gain 1 Rage on Melee Hit",
+          "filters": [
+            {
+              "id": "rune.stat_2995914769",
+              "min": 1
+            },
+            {
+              "id": "rune.stat_2709367754",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Wings of Caelyn",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Gain 1 Rage on Melee Hit, Every Rage also grants 1% increased Stun Threshold",
+          "filters": [
+            {
+              "id": "rune.stat_2709367754",
+              "min": 1
+            },
+            {
+              "id": "rune.stat_352044736",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Ezomyte Peak",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "15% increased Area of Effect, Unwavering Stance",
+          "filters": [
+            {
+              "id": "rune.stat_280731498",
+              "min": 15
+            },
+            {
+              "id": "rune.stat_1683578560"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Deidbell",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Warcries Explode Corpses dealing 10% of their Life as Physical Damage",
+          "filters": [
+            {
+              "id": "rune.stat_11014011",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Starkonja's Head",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "100% increased Global Evasion Rating when on Low Life, 5% of Damage from Hits is taken from your Damageable Companion's Life before you",
+          "filters": [
+            {
+              "id": "rune.stat_2695354435",
+              "min": 100
+            },
+            {
+              "id": "rune.stat_1150343007",
+              "min": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Crown of Thorns",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Pain Attunement",
+          "filters": [
+            {
+              "id": "rune.stat_98977150"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Greymake",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "+50 to all Attributes",
+          "filters": [
+            {
+              "id": "rune.stat_1379411836",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Erian's Cobble",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "+30 to Accuracy Rating, +10 to maximum Life, +10 to maximum Mana, 10% increased Rarity of Items found, 10% increased Critical Hit Chance, +5 to all Attributes, +5% to all Elemental Resistances, 3 Life Regeneration per second",
+          "filters": [
+            {
+              "id": "rune.stat_803737631",
+              "min": 30
+            },
+            {
+              "id": "rune.stat_3299347043",
+              "min": 10
+            },
+            {
+              "id": "rune.stat_1050105434",
+              "min": 10
+            },
+            {
+              "id": "rune.stat_3917489142",
+              "min": 10
+            },
+            {
+              "id": "rune.stat_587431675",
+              "min": 10
+            },
+            {
+              "id": "rune.stat_1379411836",
+              "min": 5
+            },
+            {
+              "id": "rune.stat_2901986750",
+              "min": 5
+            },
+            {
+              "id": "rune.stat_3325883026",
+              "min": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of The Smiling Knight",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "50% chance to Aggravate Bleeding on targets you Critically Hit with Attacks",
+          "filters": [
+            {
+              "id": "rune.stat_2438634449",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of The Vile Knight",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Deal 4% increased Damage with Hits to Rare or Unique Enemies for each second they've ever been in your Presence, up to a maximum of 200%",
+          "filters": [
+            {
+              "id": "rune.stat_4258409981",
+              "min": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Northpaw",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "Base Critical Hit Chance for Attacks with Weapons is 7%",
+          "filters": [
+            {
+              "id": "rune.stat_2635559734",
+              "min": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Candlemaker",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "40% increased Fire Damage, Flammability Magnitude is doubled",
+          "filters": [
+            {
+              "id": "rune.stat_3962278098",
+              "min": 40
+            },
+            {
+              "id": "rune.stat_1540254896"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Deathblow",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "Culling Strike",
+          "filters": [
+            {
+              "id": "rune.stat_2524254339"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Legionstride",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "+10% to Block chance",
+          "filters": [
+            {
+              "id": "rune.stat_1702195217",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Trampletoe",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "Deal 10% of Overkill damage to enemies within 2 metres of the enemy killed",
+          "filters": [
+            {
+              "id": "rune.stat_1993713050",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Briarpatch",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "+15% to Thorns Critical Hit Chance",
+          "filters": [
+            {
+              "id": "rune.stat_2715190555",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Bushwhack",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "Physical Damage is Pinning",
+          "filters": [
+            {
+              "id": "rune.stat_2041668411"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Wanderlust",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "66% reduced Slowing Potency of Debuffs on You",
+          "filters": [
+            {
+              "id": "rune.stat_924253255",
+              "max": -66
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of The Knight-errant",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "Iron Reflexes",
+          "filters": [
+            {
+              "id": "rune.stat_326965591"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Obern's Bastion",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "200% increased Stun Recovery",
+          "filters": [
+            {
+              "id": "rune.stat_2511217560",
+              "min": 200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Dionadair",
+      "slots": [
+        {
+          "slot": "Shields",
+          "category": "armour.shield",
+          "text": "Stun Threshold is Doubled while Blocking",
+          "filters": [
+            {
+              "id": "rune.stat_3686997387"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Chernobog's Pillar",
+      "slots": [
+        {
+          "slot": "Shields",
+          "category": "armour.shield",
+          "text": "Gain 1% of damage as Fire damage per 2% Chance to Block",
+          "filters": [
+            {
+              "id": "rune.stat_2621116283",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Alkem Eira",
+      "slots": [
+        {
+          "slot": "Shields",
+          "category": "armour.shield",
+          "text": "30% of damage Blocked is Recouped as Mana",
+          "filters": [
+            {
+              "id": "rune.stat_2875218423"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Oaksworn",
+      "slots": [
+        {
+          "slot": "Shields",
+          "category": "armour.shield",
+          "text": "50% increased Life Regeneration rate",
+          "filters": [
+            {
+              "id": "rune.stat_44972811",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Dunkelhalt",
+      "slots": [
+        {
+          "slot": "Bucklers",
+          "category": "armour.buckler",
+          "text": "50% increased Parried Debuff Magnitude",
+          "filters": [
+            {
+              "id": "rune.stat_818877178",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Brynhand's Mark",
+      "slots": [
+        {
+          "slot": "One Hand Maces",
+          "category": "weapon.onemace",
+          "text": "Causes Double Stun Buildup",
+          "filters": [
+            {
+              "id": "rune.stat_769129523"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Trenchtimbre",
+      "slots": [
+        {
+          "slot": "One Hand Maces",
+          "category": "weapon.onemace",
+          "text": "Increases and Reductions to Minion Attack Speed also affect you",
+          "filters": [
+            {
+              "id": "rune.stat_2293111154"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Mjölner",
+      "slots": [
+        {
+          "slot": "One Hand Maces",
+          "category": "weapon.onemace",
+          "text": "+200 Intelligence Requirement, +3 to Level of all Lightning Skills",
+          "filters": [
+            {
+              "id": "rune.stat_2153364323",
+              "min": 200
+            },
+            {
+              "id": "rune.stat_1147690586",
+              "min": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Twisted Empyrean",
+      "slots": [
+        {
+          "slot": "Two Hand Maces",
+          "category": "weapon.twomace",
+          "text": "Attacks with this Weapon have Added Cold Damage equal to 6% to 10% of maximum Mana",
+          "filters": [
+            {
+              "id": "rune.stat_566086661",
+              "min": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Hoghunt",
+      "slots": [
+        {
+          "slot": "Two Hand Maces",
+          "category": "weapon.twomace",
+          "text": "+3% to Critical Hit Chance, Maim on Critical Hit",
+          "filters": [
+            {
+              "id": "rune.stat_518292764",
+              "min": 3
+            },
+            {
+              "id": "rune.stat_2895144208"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Hrimnor's Hymn",
+      "slots": [
+        {
+          "slot": "Two Hand Maces",
+          "category": "weapon.twomace",
+          "text": "40% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
+          "filters": [
+            {
+              "id": "rune.stat_2045949233",
+              "min": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Brain Rattler",
+      "slots": [
+        {
+          "slot": "Two Hand Maces",
+          "category": "weapon.twomace",
+          "text": "All damage with this Weapon causes Electrocution buildup",
+          "filters": [
+            {
+              "id": "rune.stat_1910743684"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Lifesprig",
+      "slots": [
+        {
+          "slot": "Wands",
+          "category": "weapon.wand",
+          "text": "After spending 200 mana your next Plant skill will be Overgrown",
+          "filters": [
+            {
+              "id": "rune.stat_4185805262"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Duality",
+      "slots": [
+        {
+          "slot": "Quarterstaves",
+          "category": "weapon.warstaff",
+          "text": "Gain 250 Guard for 0.5 seconds per Combo expended when using Skills",
+          "filters": [
+            {
+              "id": "rune.stat_2443032293",
+              "min": 250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Tyranny's Grip",
+      "slots": [
+        {
+          "slot": "Spears",
+          "category": "weapon.spear",
+          "text": "Strikes deal Splash Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3675300253"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of The Sentry",
+      "slots": [
+        {
+          "slot": "Quarterstaves",
+          "category": "weapon.warstaff",
+          "text": "Adds 23 to 34 Fire damage to Attacks, 100% increased Flammability Magnitude",
+          "filters": [
+            {
+              "id": "rune.stat_1573130764",
+              "min": 28
+            },
+            {
+              "id": "rune.stat_2968503605",
+              "min": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Adonia's Ego",
+      "slots": [
+        {
+          "slot": "Wands",
+          "category": "weapon.wand",
+          "text": "+1 to Maximum Power Charges",
+          "filters": [
+            {
+              "id": "rune.stat_227523295",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Cursecarver",
+      "slots": [
+        {
+          "slot": "Wands",
+          "category": "weapon.wand",
+          "text": "+3 to Level of all Curse Skills",
+          "filters": [
+            {
+              "id": "rune.stat_805298720",
+              "min": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Dusk Vigil",
+      "slots": [
+        {
+          "slot": "Staves",
+          "category": "weapon.staff",
+          "text": "Gain 30% of Physical Damage as Extra Fire Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1936645603",
+              "min": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of The Blood Thorn",
+      "slots": [
+        {
+          "slot": "Quarterstaves",
+          "category": "weapon.warstaff",
+          "text": "Adds 10 to 17 Physical Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1940865751",
+              "min": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Quill Rain",
+      "slots": [
+        {
+          "slot": "Bows",
+          "category": "weapon.bow",
+          "text": "50% increased Attack Speed, 20% less Attack Damage",
+          "filters": [
+            {
+              "id": "rune.stat_681332047",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Ironbound",
+      "slots": [
+        {
+          "slot": "Bows",
+          "category": "weapon.bow",
+          "text": "Hits with this weapon have 1 to 3 Added Physical Damage per 1% Block Chance",
+          "filters": [
+            {
+              "id": "rune.stat_2036307261",
+              "min": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Amor Mandragora",
+      "slots": [
+        {
+          "slot": "Talismans",
+          "category": "weapon.talisman",
+          "text": "Gain 1 Druidic Prowess for every 20 total Rage spent",
+          "filters": [
+            {
+              "id": "rune.stat_1273508088"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Spiteful Floret",
+      "slots": [
+        {
+          "slot": "Talismans",
+          "category": "weapon.talisman",
+          "text": "Every 5 Rage also grants 5% of Damage taken Recouped as Life",
+          "filters": [
+            {
+              "id": "rune.stat_1895552497",
+              "min": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Svalinn",
+      "slots": [
+        {
+          "slot": "Shields",
+          "category": "armour.shield",
+          "text": "Chance to Block Damage is Lucky, You take 20% of damage from Blocked Hits",
+          "filters": [
+            {
+              "id": "rune.stat_2957287092"
+            },
+            {
+              "id": "rune.stat_2905515354",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Keeper of the Arc",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Runic Influx",
+          "filters": [
+            {
+              "id": "rune.stat_998711981"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Olrovasara",
+      "slots": [
+        {
+          "slot": "One Hand Maces",
+          "category": "weapon.onemace",
+          "text": "On Hitting an enemy, gains maximum added Lightning damage equal to the enemy's Power for 20 seconds, up to a total of 120",
+          "filters": [
+            {
+              "id": "rune.stat_3538915253",
+              "min": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Eyes of the Runefather",
+      "slots": [
+        {
+          "slot": "Shields",
+          "category": "armour.shield",
+          "text": "Off-hand Hits inflict Runefather's Challenge",
+          "filters": [
+            {
+              "id": "rune.stat_3430033313"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Serle's Grit",
+      "slots": [
+        {
+          "slot": "One Hand Maces",
+          "category": "weapon.onemace",
+          "text": "Maximum Quality is 40%",
+          "filters": [
+            {
+              "id": "rune.stat_275498888",
+              "min": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Runeseeker's Call",
+      "slots": [
+        {
+          "slot": "Wands",
+          "category": "weapon.wand",
+          "text": "65% increased effect of Socketed Runes",
+          "filters": [
+            {
+              "id": "rune.stat_704409219",
+              "min": 65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Facebreaker",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "+1 to Armour per Strength",
+          "filters": [
+            {
+              "id": "rune.stat_1291132817"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Winter's Bite",
+      "slots": [
+        {
+          "slot": "Daggers",
+          "category": "weapon.dagger",
+          "text": "Treat Cold Damage as though it was Physical for determining Impale Magnitude",
+          "filters": [
+            {
+              "id": "rune.stat_2244366478"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Shiversting",
+      "slots": [
+        {
+          "slot": "Two Hand Swords",
+          "category": "weapon.twosword",
+          "text": "Cannot be Frozen",
+          "filters": [
+            {
+              "id": "rune.stat_876831634"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Redbeak",
+      "slots": [
+        {
+          "slot": "One Hand Swords",
+          "category": "weapon.onesword",
+          "text": "75% increased Damage while on Low Life",
+          "filters": [
+            {
+              "id": "rune.stat_1513447578",
+              "min": 75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Aegis Aurora",
+      "slots": [
+        {
+          "slot": "Shields",
+          "category": "armour.shield",
+          "text": "+5% Chance to Block",
+          "filters": [
+            {
+              "id": "rune.stat_4253454700",
+              "min": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Gatecrasher",
+      "slots": [
+        {
+          "slot": "Crossbows",
+          "category": "weapon.crossbow",
+          "text": "Physical Damage from Hits also Contributes to Shock Chance",
+          "filters": [
+            {
+              "id": "rune.stat_3848047105"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "Soul Cores": [
+    {
+      "name": "Soul Core of Vizoma",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "+150 to Accuracy Rating",
+          "filters": [
+            {
+              "id": "rune.stat_803737631",
+              "min": 150
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "20% increased Critical Hit Chance for Spells",
+          "filters": [
+            {
+              "id": "rune.stat_737908626",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Core of Tacati",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "25% increased Magnitude of Poison you inflict",
+          "filters": [
+            {
+              "id": "rune.stat_2487305362",
+              "min": 25
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+13% to Chaos Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_2923486259",
+              "min": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Core of Opiloti",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "40% increased Magnitude of Bleeding you inflict",
+          "filters": [
+            {
+              "id": "rune.stat_3166958180",
+              "min": 40
+            }
+          ]
+        },
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "25% increased Pin Duration",
+          "filters": [
+            {
+              "id": "rune.stat_3985867204",
+              "min": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Core of Jiquani",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Recover 5% of maximum Life on Kill",
+          "filters": [
+            {
+              "id": "rune.stat_2023107756",
+              "min": 5
+            }
+          ]
+        },
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "5% increased maximum Life",
+          "filters": [
+            {
+              "id": "rune.stat_983749596",
+              "min": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Core of Zalatl",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Recover 4% of maximum Mana on Kill",
+          "filters": [
+            {
+              "id": "rune.stat_1030153674",
+              "min": 4
+            }
+          ]
+        },
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "5% increased maximum Mana",
+          "filters": [
+            {
+              "id": "rune.stat_2748665614",
+              "min": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Core of Citaqualotl",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "40% increased Elemental Damage with Attacks",
+          "filters": [
+            {
+              "id": "rune.stat_387439868",
+              "min": 40
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "+6% to all Elemental Resistances",
+          "filters": [
+            {
+              "id": "rune.stat_2901986750",
+              "min": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Core of Puhuarte",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "40% increased Ignite Magnitude",
+          "filters": [
+            {
+              "id": "rune.stat_3791899485",
+              "min": 40
+            }
+          ]
+        },
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "+2% to Maximum Fire Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_4095671657",
+              "min": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Core of Tzamoto",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "60% increased Freeze Buildup",
+          "filters": [
+            {
+              "id": "rune.stat_473429811",
+              "min": 60
+            }
+          ]
+        },
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "+2% to Maximum Cold Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_3676141501",
+              "min": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Core of Xopec",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "25% increased Magnitude of Shock you inflict",
+          "filters": [
+            {
+              "id": "rune.stat_2527686725",
+              "min": 25
+            }
+          ]
+        },
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "+2% to Maximum Lightning Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_1011760251",
+              "min": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Core of Azcapa",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "+15 to Spirit",
+          "filters": [
+            {
+              "id": "rune.stat_3981240776",
+              "min": 15
+            }
+          ]
+        },
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "10% increased Quantity of Gold Dropped by Slain Enemies",
+          "filters": [
+            {
+              "id": "rune.stat_3175163625",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Core of Topotante",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Attacks with this Weapon Penetrate 25% Elemental Resistances",
+          "filters": [
+            {
+              "id": "rune.stat_4064396395",
+              "min": 25
+            }
+          ]
+        },
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "25% reduced Effect of Non-Damaging Ailments on you",
+          "filters": [
+            {
+              "id": "rune.stat_1519474779",
+              "max": -25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Core of Quipolatl",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "5% increased Attack Speed",
+          "filters": [
+            {
+              "id": "rune.stat_681332047",
+              "min": 5
+            }
+          ]
+        },
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "15% reduced Slowing Potency of Debuffs on You",
+          "filters": [
+            {
+              "id": "rune.stat_924253255",
+              "max": -15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Core of Ticaba",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "+5% to Critical Damage Bonus",
+          "filters": [
+            {
+              "id": "rune.stat_2694482655",
+              "min": 5
+            }
+          ]
+        },
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "Hits against you have 50% reduced Critical Damage Bonus",
+          "filters": [
+            {
+              "id": "rune.stat_3855016469",
+              "min": 50
+            }
+          ]
+        },
+        {
+          "slot": "Shields",
+          "category": "armour.shield",
+          "text": "Hits against you have 50% reduced Critical Damage Bonus",
+          "filters": [
+            {
+              "id": "rune.stat_3855016469",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Core of Atmohua",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Convert 40% of Requirements to Strength",
+          "filters": [
+            {
+              "id": "rune.stat_1556124492",
+              "min": 40
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "Convert 40% of Requirements to Strength",
+          "filters": [
+            {
+              "id": "rune.stat_1556124492",
+              "min": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Core of Cholotl",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Convert 40% of Requirements to Dexterity",
+          "filters": [
+            {
+              "id": "rune.stat_1496740334",
+              "min": 40
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "Convert 40% of Requirements to Dexterity",
+          "filters": [
+            {
+              "id": "rune.stat_1496740334",
+              "min": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Core of Zantipi",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Convert 40% of Requirements to Intelligence",
+          "filters": [
+            {
+              "id": "rune.stat_2913012734",
+              "min": 40
+            }
+          ]
+        },
+        {
+          "slot": "Armour",
+          "category": "armour",
+          "text": "Convert 40% of Requirements to Intelligence",
+          "filters": [
+            {
+              "id": "rune.stat_2913012734",
+              "min": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hayoxi's Soul Core of Heatproofing",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "+40% of Armour also applies to Cold Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1947060170",
+              "min": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zalatl's Soul Core of Insulation",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "+40% of Armour also applies to Lightning Damage",
+          "filters": [
+            {
+              "id": "rune.stat_2200571612",
+              "min": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Topotante's Soul Core of Dampening",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "+40% of Armour also applies to Fire Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3897831687",
+              "min": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Atmohua's Soul Core of Retreat",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "40% increased Energy Shield from Equipped Focus",
+          "filters": [
+            {
+              "id": "rune.stat_3174700878",
+              "min": 40
+            }
+          ]
+        },
+        {
+          "slot": "Foci",
+          "category": "armour.focus",
+          "text": "30% increased Energy Shield from Equipped Body Armour",
+          "filters": [
+            {
+              "id": "rune.stat_1195319608",
+              "min": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Quipolatl's Soul Core of Flow",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "8% increased Skill Effect Duration, 8% increased Cooldown Recovery Rate",
+          "filters": [
+            {
+              "id": "rune.stat_3377888098",
+              "min": 8
+            },
+            {
+              "id": "rune.stat_1004011302",
+              "min": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tzamoto's Soul Core of Ferocity",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "+4 to Maximum Rage",
+          "filters": [
+            {
+              "id": "rune.stat_1181501418",
+              "min": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Uromoti's Soul Core of Attenuation",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "20% increased Curse Duration, 20% increased Poison Duration",
+          "filters": [
+            {
+              "id": "rune.stat_3824372849",
+              "min": 20
+            },
+            {
+              "id": "rune.stat_2011656677",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Opiloti's Soul Core of Assault",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge",
+          "filters": [
+            {
+              "id": "rune.stat_2916861134",
+              "min": 50
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge",
+          "filters": [
+            {
+              "id": "rune.stat_2916861134",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Guatelitzi's Soul Core of Endurance",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "50% chance when you gain an Endurance Charge to gain an additional Endurance Charge",
+          "filters": [
+            {
+              "id": "rune.stat_1228682002",
+              "min": 50
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "50% chance when you gain an Endurance Charge to gain an additional Endurance Charge",
+          "filters": [
+            {
+              "id": "rune.stat_1228682002",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Xopec's Soul Core of Power",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "50% chance when you gain a Power Charge to gain an additional Power Charge",
+          "filters": [
+            {
+              "id": "rune.stat_3537994888",
+              "min": 50
+            }
+          ]
+        },
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "50% chance when you gain a Power Charge to gain an additional Power Charge",
+          "filters": [
+            {
+              "id": "rune.stat_3537994888",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Estazunti's Soul Core of Convalescence",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "15% increased speed of Recoup Effects",
+          "filters": [
+            {
+              "id": "rune.stat_2363593824",
+              "min": 15
+            }
+          ]
+        },
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "10% of Damage taken Recouped as Life",
+          "filters": [
+            {
+              "id": "rune.stat_1444556985",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tacati's Soul Core of Affliction",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Enemies you Curse have -5% to Chaos Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_1772929282",
+              "max": -5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cholotl's Soul Core of War",
+      "slots": [
+        {
+          "slot": "Bows",
+          "category": "weapon.bow",
+          "text": "Projectiles have 20% chance to Chain an additional time from terrain",
+          "filters": [
+            {
+              "id": "rune.stat_4081947835",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Citaqualotl's Soul Core of Foulness",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Adds 19 to 29 Chaos damage",
+          "filters": [
+            {
+              "id": "rune.stat_2223678961",
+              "min": 24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Xipocado's Soul Core of Dominion",
+      "slots": [
+        {
+          "slot": "Wand or Staff",
+          "category": "weapon.caster",
+          "text": "Minions deal 40% increased Damage with Command Skills",
+          "filters": [
+            {
+              "id": "rune.stat_3742865955",
+              "min": 40
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Minions deal 40% increased Damage with Command Skills",
+          "filters": [
+            {
+              "id": "rune.stat_3742865955",
+              "min": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jiquani's Soul Core of Automation",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "+1 to Level of all Totem Skill Gems",
+          "filters": [
+            {
+              "id": "rune.stat_2336703514",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jiquani's Soul Core of Malediction",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "+1 to Level of all Curse Skills",
+          "filters": [
+            {
+              "id": "rune.stat_805298720",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jiquani's Soul Core of Targeting",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "+1 to Level of all Mark Skills",
+          "filters": [
+            {
+              "id": "rune.stat_1992191903",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jiquani's Soul Core of Rallying",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "+1 to Level of all Warcry Skill Gems",
+          "filters": [
+            {
+              "id": "rune.stat_2148999925",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jiquani's Soul Core of Radiance",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "+1 to Level of all Herald Skill Gems",
+          "filters": [
+            {
+              "id": "rune.stat_776287420",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jiquani's Soul Core of Severing",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "+1 to Level of all Strike Skill Gems",
+          "filters": [
+            {
+              "id": "rune.stat_2305301734",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jiquani's Soul Core of Rippling",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "+1 to Level of all Nova Skill Gems",
+          "filters": [
+            {
+              "id": "rune.stat_3148103963",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jiquani's Soul Core of Quaking",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "+1 to Level of all Slam Skill Gems",
+          "filters": [
+            {
+              "id": "rune.stat_1839315243",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jiquani's Soul Core of Munitions",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "+1 to Level of all Grenade Skill Gems",
+          "filters": [
+            {
+              "id": "rune.stat_3268281424",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jiquani's Soul Core of Snares",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "+1 to Level of all Hazard Skill Gems",
+          "filters": [
+            {
+              "id": "rune.stat_1078570138",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jiquani's Soul Core of Abundance",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "+1 to Level of all Plant Skill Gems",
+          "filters": [
+            {
+              "id": "rune.stat_2296009672",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jiquani's Soul Core of Squalls",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "+1 to Level of all Wind Skill Gems",
+          "filters": [
+            {
+              "id": "rune.stat_653358410",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jiquani's Soul Core of Thundering",
+      "slots": [
+        {
+          "slot": "Weapon",
+          "category": "weapon",
+          "text": "+1 to Level of all Storm Skill Gems",
+          "filters": [
+            {
+              "id": "rune.stat_1062190843",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Atziri's Soul Core of Devotion",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "1% increased Spirit for each Corrupted Item Equipped, Corrupting will always result in change",
+          "filters": [
+            {
+              "id": "rune.stat_2247017114",
+              "min": 1
+            },
+            {
+              "id": "rune.stat_2139847597"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Atziri's Soul Core of Vitality",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "1% increased Maximum Life for each Corrupted Item Equipped, Corrupting will always result in change",
+          "filters": [
+            {
+              "id": "rune.stat_4169430079",
+              "min": 1
+            },
+            {
+              "id": "rune.stat_2139847597"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Atziri's Soul Core of Alacrity",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "1% increased Skill Speed for each Corrupted Item Equipped, Corrupting will always result in change",
+          "filters": [
+            {
+              "id": "rune.stat_2203195791",
+              "min": 1
+            },
+            {
+              "id": "rune.stat_2139847597"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Atziri's Soul Core of Inoculation",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "+2% to Chaos Resistance for each Corrupted Item Equipped, Corrupting will always result in change",
+          "filters": [
+            {
+              "id": "rune.stat_138373935",
+              "min": 2
+            },
+            {
+              "id": "rune.stat_2139847597"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Guatelitzi's Thesis",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Gain Armour equal to 35% of Life Lost from Hits in the past 8 seconds",
+          "filters": [
+            {
+              "id": "rune.stat_3903510399",
+              "min": 35
+            }
+          ]
+        },
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "10% of Physical Damage prevented Recouped as Life",
+          "filters": [
+            {
+              "id": "rune.stat_1374654984",
+              "min": 10
+            }
+          ]
+        },
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "Lose 5% of maximum Life per second while Sprinting, 25% increased Movement Speed while Sprinting",
+          "filters": [
+            {
+              "id": "rune.stat_3473409233",
+              "min": 5
+            },
+            {
+              "id": "rune.stat_3107707789",
+              "min": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Citaqualotl's Thesis",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "You Recoup 50% of Damage taken by your Offerings as Life",
+          "filters": [
+            {
+              "id": "rune.stat_1937310173",
+              "min": 50
+            }
+          ]
+        },
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "One of your Persistent Minions revives when an Offering expires",
+          "filters": [
+            {
+              "id": "rune.stat_1480688478"
+            }
+          ]
+        },
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "Sacrifice 10% of maximum Life to gain that much Guard when you Dodge Roll",
+          "filters": [
+            {
+              "id": "rune.stat_1585886916",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jiquani's Thesis",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "+1 to maximum Mana per 3 Item Armour on Equipped Helmet",
+          "filters": [
+            {
+              "id": "rune.stat_995044379",
+              "min": 1
+            }
+          ]
+        },
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "Energy Shield Recharge starts after spending a total of 2000 Mana, no more than once every 2 seconds",
+          "filters": [
+            {
+              "id": "rune.stat_2241849004"
+            }
+          ]
+        },
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "Increases and Reductions to Movement Speed also apply to Energy Shield Recharge Rate",
+          "filters": [
+            {
+              "id": "rune.stat_4282982513"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Quipolatl's Thesis",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "A random Skill that requires Glory generates 50% of its maximum Glory when your Marks Activate",
+          "filters": [
+            {
+              "id": "rune.stat_2231410646",
+              "min": 50
+            }
+          ]
+        },
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "Your Energy Shield Recharge starts when your Minions are Revived by the timer",
+          "filters": [
+            {
+              "id": "rune.stat_1919509054"
+            }
+          ]
+        },
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "+75% of Armour also applies to Chaos Damage while on full Energy Shield",
+          "filters": [
+            {
+              "id": "rune.stat_2191621386",
+              "min": 75
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "Idols": [
+    {
+      "name": "Snake Idol",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "8% increased Curse Magnitudes",
+          "filters": [
+            {
+              "id": "rune.stat_2353576063",
+              "min": 8
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Allies in your Presence have 10% increased Attack Speed",
+          "filters": [
+            {
+              "id": "rune.stat_1998951374",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Primate Idol",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Minions have 15% increased maximum Life",
+          "filters": [
+            {
+              "id": "rune.stat_770672621",
+              "min": 15
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Allies in your Presence deal 40% increased Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1798257884",
+              "min": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Owl Idol",
+      "slots": [
+        {
+          "slot": "Foci",
+          "category": "armour.focus",
+          "text": "12% increased Cooldown Recovery Rate",
+          "filters": [
+            {
+              "id": "rune.stat_1004011302",
+              "min": 12
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Allies in your Presence have 10% increased Cast Speed",
+          "filters": [
+            {
+              "id": "rune.stat_289128254",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cat Idol",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "25% increased Accuracy Rating",
+          "filters": [
+            {
+              "id": "rune.stat_624954515",
+              "min": 25
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Allies in your Presence have 14% increased Critical Hit Chance",
+          "filters": [
+            {
+              "id": "rune.stat_1250712710",
+              "min": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wolf Idol",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "15% increased Magnitude of Bleeding you inflict",
+          "filters": [
+            {
+              "id": "rune.stat_3166958180",
+              "min": 15
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Allies in your Presence have 20% increased Critical Damage Bonus",
+          "filters": [
+            {
+              "id": "rune.stat_3057012405",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stag Idol",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Projectiles have 15% chance to Fork",
+          "filters": [
+            {
+              "id": "rune.stat_1549287843",
+              "min": 15
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Allies in your Presence deal 1 to 40 added Attack Lightning Damage",
+          "filters": [
+            {
+              "id": "rune.stat_2854751904",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Boar Idol",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "Gain 1 Rage on Melee Hit",
+          "filters": [
+            {
+              "id": "rune.stat_2709367754",
+              "min": 1
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Allies in your Presence Regenerate 0.5% of your Maximum Life per second",
+          "filters": [
+            {
+              "id": "rune.stat_1911097163",
+              "min": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bear Idol",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "10% increased Area of Effect",
+          "filters": [
+            {
+              "id": "rune.stat_280731498",
+              "min": 10
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Allies in your Presence deal 12 to 18 added Attack Physical Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1574590649",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ox Idol",
+      "slots": [
+        {
+          "slot": "Shields",
+          "category": "armour.shield",
+          "text": "15% increased Block chance",
+          "filters": [
+            {
+              "id": "rune.stat_2481353198",
+              "min": 15
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Allies in your Presence have +12% to all Elemental Resistances",
+          "filters": [
+            {
+              "id": "rune.stat_3850614073",
+              "min": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rabbit Idol",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "12% increased Rarity of Items found",
+          "filters": [
+            {
+              "id": "rune.stat_3917489142",
+              "min": 12
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "15% increased Spirit",
+          "filters": [
+            {
+              "id": "rune.stat_3984865854",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fox Idol",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "Other Idols socketed in this item gain the benefits of their Bonded modifiers, display additional socketable mods for idols [1]",
+          "filters": [
+            {
+              "id": "rune.stat_3177172878"
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "50% increased Presence Area of Effect",
+          "filters": [
+            {
+              "id": "rune.stat_101878827",
+              "min": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of Sirrius",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "8% increased Attack Speed",
+          "filters": [
+            {
+              "id": "rune.stat_681332047",
+              "min": 8
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Allies in your Presence have 8% increased Movement Speed",
+          "filters": [
+            {
+              "id": "rune.stat_632743438",
+              "min": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of Thruldana",
+      "slots": [
+        {
+          "slot": "Martial Weapon",
+          "category": "weapon",
+          "text": "Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+          "filters": [
+            {
+              "id": "rune.stat_1755296234",
+              "min": 1
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Allies in your Presence deal 13 to 27 added Attack Chaos Damage",
+          "filters": [
+            {
+              "id": "rune.stat_262946222",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of Grold",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "50% increased total Power counted by Warcries",
+          "filters": [
+            {
+              "id": "rune.stat_2663359259",
+              "min": 50
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "15% increased Damage per each different Companion in your Presence",
+          "filters": [
+            {
+              "id": "rune.stat_3151560620",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of Eeshta",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "15% increased Cost Efficiency",
+          "filters": [
+            {
+              "id": "rune.stat_263495202",
+              "min": 15
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "15% increased Mana Recovery rate while your Companion is in your Presence",
+          "filters": [
+            {
+              "id": "rune.stat_1779262102",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of Egrin",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Enemies you Curse take 6% increased Damage",
+          "filters": [
+            {
+              "id": "rune.stat_1984310483",
+              "min": 6
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "20% increased Curse Duration",
+          "filters": [
+            {
+              "id": "rune.stat_3824372849",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of Maxarius",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "+1 Charm Slots",
+          "filters": [
+            {
+              "id": "rune.stat_554899692",
+              "min": 1
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Flasks gain 0.3 charges per Second",
+          "filters": [
+            {
+              "id": "rune.stat_731781020",
+              "min": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of Ralakesh",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "8% increased Reservation Efficiency of Minion Skills",
+          "filters": [
+            {
+              "id": "rune.stat_1805633363",
+              "min": 8
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "40% increased Armour, Evasion and Energy Shield while your Companion is in your Presence",
+          "filters": [
+            {
+              "id": "rune.stat_2829985691",
+              "min": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of Greust",
+      "slots": [
+        {
+          "slot": "Parrying Shields",
+          "category": "armour.buckler",
+          "text": "Gain Deflection Rating equal to 20% of Evasion Rating",
+          "filters": [
+            {
+              "id": "rune.stat_3033371881",
+              "min": 20
+            }
+          ]
+        },
+        {
+          "slot": "Other Shields",
+          "category": "armour.shield",
+          "text": "+25% of Armour also applies to Elemental Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3362812763",
+              "min": 25
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Companions deal 10% more Damage for each different type of dead Companion you have",
+          "filters": [
+            {
+              "id": "rune.stat_2882351629",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of Yeena",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "30% increased Skill Effect Duration for Plant Skills",
+          "filters": [
+            {
+              "id": "rune.stat_4065951768",
+              "min": 30
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Plants have a 25% chance to immediately Overgrow when they enter your Presence for the first time",
+          "filters": [
+            {
+              "id": "rune.stat_2681952497",
+              "min": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of Eramir",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "Skills have 10% chance to not remove Charges but still count as consuming them",
+          "filters": [
+            {
+              "id": "rune.stat_2942439603",
+              "min": 10
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Allies in your Presence share Charges with you",
+          "filters": [
+            {
+              "id": "rune.stat_3329501096"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of Oak",
+      "slots": [
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "15% chance when you gain an Endurance Charge to gain an additional Endurance Charge",
+          "filters": [
+            {
+              "id": "rune.stat_1228682002",
+              "min": 15
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead",
+          "filters": [
+            {
+              "id": "rune.stat_1881314095"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of Alira",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "15% chance when you gain a Power Charge to gain an additional Power Charge",
+          "filters": [
+            {
+              "id": "rune.stat_3537994888",
+              "min": 15
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "If you would gain a Power Charge, Allies in your Presence gain that Charge instead",
+          "filters": [
+            {
+              "id": "rune.stat_4226127445"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of Kraityn",
+      "slots": [
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "15% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge",
+          "filters": [
+            {
+              "id": "rune.stat_2916861134",
+              "min": 15
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "If you would gain a Frenzy Charge, Allies in your Presence gain that Charge instead",
+          "filters": [
+            {
+              "id": "rune.stat_2211478554"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of Silk",
+      "slots": [
+        {
+          "slot": "Shields",
+          "category": "armour.shield",
+          "text": "15% increased Block chance while your Companion is in your Presence",
+          "filters": [
+            {
+              "id": "rune.stat_3087034595",
+              "min": 15
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Companions in your Presence gain 1 Rage on hit",
+          "filters": [
+            {
+              "id": "rune.stat_2652394701",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of the Sycophant",
+      "slots": [
+        {
+          "slot": "Martial Weapon, Wand or Staff",
+          "category": "weapon",
+          "text": "Gain 20% of Damage as Extra Damage of a random Element, -20% to all Elemental Resistances",
+          "filters": [
+            {
+              "id": "rune.stat_3617669804",
+              "min": 20
+            },
+            {
+              "id": "rune.stat_2901986750",
+              "max": -20
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Companions in your Presence have -20% to all Elemental Resistances, Companions in your Presence Gain 20% of Damage as Extra Damage of a random Element",
+          "filters": [
+            {
+              "id": "rune.stat_1539508682",
+              "max": -20
+            },
+            {
+              "id": "rune.stat_4200448078",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of the Martyr",
+      "slots": [
+        {
+          "slot": "Martial Weapon, Wand or Staff",
+          "category": "weapon",
+          "text": "25% reduced Spirit, Meta Skills gain 40% increased Energy",
+          "filters": [
+            {
+              "id": "rune.stat_3984865854",
+              "max": -25
+            },
+            {
+              "id": "rune.stat_4236566306",
+              "min": 40
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "40% reduced Presence Area of Effect, Aura Skills have 25% increased Magnitudes",
+          "filters": [
+            {
+              "id": "rune.stat_101878827",
+              "max": -40
+            },
+            {
+              "id": "rune.stat_315791320",
+              "min": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Idol of the Pharisee",
+      "slots": [
+        {
+          "slot": "Martial Weapon, Wand or Staff",
+          "category": "weapon",
+          "text": "Gain 2% of Damage as Extra Physical Damage per ten percent missing Mana, 30% reduced maximum Mana",
+          "filters": [
+            {
+              "id": "rune.stat_1693515857",
+              "min": 2
+            },
+            {
+              "id": "rune.stat_2748665614",
+              "max": -30
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "30% reduced Mana Cost Efficiency of Command Skills, Minions deal 60% increased Damage with Command Skills",
+          "filters": [
+            {
+              "id": "rune.stat_553018427",
+              "max": -30
+            },
+            {
+              "id": "rune.stat_3742865955",
+              "min": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Panther Idol",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "+10% of Armour also applies to Chaos Damage",
+          "filters": [
+            {
+              "id": "rune.stat_3972229254",
+              "min": 10
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Minions have +20% to Chaos Resistance",
+          "filters": [
+            {
+              "id": "rune.stat_3837707023",
+              "min": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hawk Idol",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "10% increased Deflection Rating",
+          "filters": [
+            {
+              "id": "rune.stat_3040571529",
+              "min": 10
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Companions have 12% increased Attack Speed",
+          "filters": [
+            {
+              "id": "rune.stat_666077204",
+              "min": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stoat Idol",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "5% of Damage taken bypasses Energy Shield",
+          "filters": [
+            {
+              "id": "rune.stat_2448633171",
+              "min": 5
+            }
+          ]
+        },
+        {
+          "slot": "Sceptres",
+          "category": "weapon.sceptre",
+          "text": "Companions have 25% increased maximum Life",
+          "filters": [
+            {
+              "id": "rune.stat_1805182458",
+              "min": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Carved Cunning",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Enemies which are on Full Life cannot Evade your Hits",
+          "filters": [
+            {
+              "id": "rune.stat_4111745607"
+            }
+          ]
+        },
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "Prevent +5% of Damage from Deflected Hits if you've Deflected no Hits Recently",
+          "filters": [
+            {
+              "id": "rune.stat_967155385",
+              "min": 5
+            }
+          ]
+        },
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "Gain Onslaught for 4 seconds when your Marks Activate",
+          "filters": [
+            {
+              "id": "rune.stat_1811977226",
+              "min": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Carved Majesty",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "+3 to Spirit per Idol socketed in your Equipment",
+          "filters": [
+            {
+              "id": "rune.stat_1073847159",
+              "min": 3
+            }
+          ]
+        },
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "Companions gain Onslaught for 4 seconds on Hitting your Marked targets",
+          "filters": [
+            {
+              "id": "rune.stat_226999623",
+              "min": 4
+            }
+          ]
+        },
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "1% increased Movement Speed while Sprinting per Persistent Minion",
+          "filters": [
+            {
+              "id": "rune.stat_3639405795",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Carved Mischief",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Gain Guard equal to 10% of maximum Life for 4 seconds on taking Savage Hit",
+          "filters": [
+            {
+              "id": "rune.stat_3863682550",
+              "min": 10
+            }
+          ]
+        },
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "+5% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
+          "filters": [
+            {
+              "id": "rune.stat_3617372509",
+              "min": 5
+            }
+          ]
+        },
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "200% increased Stun Threshold if you've been Stunned Recently",
+          "filters": [
+            {
+              "id": "rune.stat_751944209",
+              "min": 200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Carved Tenacity",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Enemies have no Critical Damage Bonus for 4 seconds after you Blind them",
+          "filters": [
+            {
+              "id": "rune.stat_25786091",
+              "min": 4
+            }
+          ]
+        },
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "Enemies you Critically Hit get 100% reduced Life Regeneration Rate for 4 seconds",
+          "filters": [
+            {
+              "id": "rune.stat_3370077792",
+              "max": -100
+            }
+          ]
+        },
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "Your speed is unaffected by Slows while Sprinting",
+          "filters": [
+            {
+              "id": "rune.stat_3128773415"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "Abyssal Eyes": [
+    {
+      "name": "Amanamu's Gaze",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Remove a Damaging Ailment when you use a Command Skill",
+          "filters": [
+            {
+              "id": "rune.stat_594547430"
+            }
+          ]
+        },
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "+2 to Armour per 1 Spirit",
+          "filters": [
+            {
+              "id": "rune.stat_1197632982",
+              "min": 2
+            }
+          ]
+        },
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "1% increased Movement Speed per 15 Spirit, up to a maximum of 40% Other Modifiers to Movement Speed except for Sprinting do not apply",
+          "filters": [
+            {
+              "id": "rune.stat_2703838669",
+              "min": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tecrod's Gaze",
+      "slots": [
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "Regenerate 1.5% of maximum Life per second",
+          "filters": [
+            {
+              "id": "rune.stat_836936635",
+              "min": 1.5
+            }
+          ]
+        },
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "25% increased Life Cost Efficiency",
+          "filters": [
+            {
+              "id": "rune.stat_310945763",
+              "min": 25
+            }
+          ]
+        },
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "10% increased Movement Speed when on Low Life",
+          "filters": [
+            {
+              "id": "rune.stat_649025131",
+              "min": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kurgal's Gaze",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Increases and Reductions to Life Regeneration Rate also apply to Mana Regeneration Rate",
+          "filters": [
+            {
+              "id": "rune.stat_3570773271"
+            }
+          ]
+        },
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "40% increased effect of Arcane Surge on you",
+          "filters": [
+            {
+              "id": "rune.stat_2103650854",
+              "min": 40
+            }
+          ]
+        },
+        {
+          "slot": "Boots",
+          "category": "armour.boots",
+          "text": "15% increased Mana Cost Efficiency if you haven't Dodge Rolled Recently",
+          "filters": [
+            {
+              "id": "rune.stat_2876843277",
+              "min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ulaman's Gaze",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "+1 to Accuracy Rating per 1 Item Evasion Rating on Equipped Helmet",
+          "filters": [
+            {
+              "id": "rune.stat_687156079",
+              "min": 1
+            }
+          ]
+        },
+        {
+          "slot": "Gloves",
+          "category": "armour.gloves",
+          "text": "Critical Hit chance is Lucky against Parried enemies",
+          "filters": [
+            {
+              "id": "rune.stat_935518591"
+            }
+          ]
+        },
+        {
+          "slot": "Body Armours",
+          "category": "armour.chest",
+          "text": "Prevent +3% of Damage from Deflected Hits",
+          "filters": [
+            {
+              "id": "rune.stat_3552135623",
+              "min": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "Congealed Mist": [
+    {
+      "name": "Raven-Touched Shard",
+      "slots": [
+        {
+          "slot": "Helmets",
+          "category": "armour.helmet",
+          "text": "Raven-Touched",
+          "filters": [
+            {
+              "id": "rune.stat_3198163869"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
