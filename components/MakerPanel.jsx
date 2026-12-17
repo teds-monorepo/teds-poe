@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Modal from '@/components/Modal';
 import { EmptyState } from '@/components/EmptyState';
-import SnippetModal, { copyText } from './Snippet';
+import { copyText, openWithExtensions } from './Snippet';
 import { downloadBlob } from '@/lib/zip';
 import {
   GROUP_STATS_FILE,
@@ -348,18 +348,15 @@ export default function MakerPanel({
   league,
   onAddGroup,
   onRemoveGroup,
-  onAddConfig,
 }) {
   const [entries, setEntries] = useState(null);
   const [loadError, setLoadError] = useState('');
   const [statTexts, setStatTexts] = useState({});
   const [selected, setSelected] = useState(() => new Set());
   const [openNames, setOpenNames] = useState(() => new Set());
+  const [tab, setTab] = useState('select');
   const [newOpen, setNewOpen] = useState(false);
-  const [snippetOpen, setSnippetOpen] = useState(false);
   const [copied, setCopied] = useState(false);
-  const [saveOpen, setSaveOpen] = useState(false);
-  const [saveName, setSaveName] = useState('');
   const timer = useRef(null);
 
   useEffect(() => () => clearTimeout(timer.current), []);
@@ -449,9 +446,8 @@ export default function MakerPanel({
     );
   }
 
-  async function search() {
+  async function copySnippet() {
     if (!merged) return;
-    setSnippetOpen(true);
     if (await copyText(buildTradeSearchSnippet({ payload: merged, league }))) {
       clearTimeout(timer.current);
       setCopied(true);
@@ -459,15 +455,9 @@ export default function MakerPanel({
     }
   }
 
-  function openSave() {
-    setSaveName(chosenNames);
-    setSaveOpen(true);
-  }
-
-  function save() {
-    if (!merged || !saveName.trim()) return;
-    onAddConfig({ name: saveName, payload: merged });
-    setSaveOpen(false);
+  function openInExtension() {
+    if (!merged) return;
+    openWithExtensions(buildTradeSearchSnippet({ payload: merged, league }));
   }
 
   const row = (entry, removable) => (
@@ -483,62 +473,89 @@ export default function MakerPanel({
     />
   );
 
+  const tabs = [
+    { id: 'select', label: 'Select' },
+    { id: 'result', label: selected.size > 0 ? `Result (${selected.size})` : 'Result' },
+  ];
+
   return (
     <>
-      <div className="flex justify-between items-center gap-3 flex-wrap mb-2.5">
-        <div className="text-[12.5px] text-muted">
-          {loading ? (
-            'Loading groups…'
-          ) : (
-            <>
-              {groups.length} group{groups.length === 1 ? '' : 's'} — tick the ones to merge,
-              searching <span className="text-text font-medium">{league}</span>
-            </>
-          )}
-        </div>
-        <div className="flex items-center gap-2">
-          <button onClick={() => setNewOpen(true)} className={ghostBtn}>
-            + New group
-          </button>
-          <button onClick={exportFile} disabled={groups.length === 0} className={ghostBtn}>
-            Export .json
-          </button>
-          {selected.size > 0 ? (
-            <button onClick={() => setSelected(new Set())} className={ghostBtn}>
-              Clear
+      <div className="flex items-center gap-1.5 flex-wrap pb-2.5 mb-3 border-b border-border">
+        {tabs.map((t) => {
+          const active = t.id === tab;
+          return (
+            <button
+              key={t.id}
+              type="button"
+              onClick={() => setTab(t.id)}
+              className={`px-3 py-1.5 rounded-lg text-[12.5px] border ${
+                active
+                  ? 'bg-accent/[0.14] border-accent/30 text-text'
+                  : 'border-transparent text-muted hover:text-text hover:bg-panel2'
+              }`}
+            >
+              {t.label}
             </button>
+          );
+        })}
+      </div>
+
+      {tab === 'select' ? (
+        <>
+          <div className="flex justify-between items-center gap-3 flex-wrap mb-2.5">
+            <div className="text-[12.5px] text-muted">
+              {loading ? (
+                'Loading groups…'
+              ) : (
+                <>
+                  {groups.length} group{groups.length === 1 ? '' : 's'} — tick the ones to merge,
+                  searching <span className="text-text font-medium">{league}</span>
+                </>
+              )}
+            </div>
+            <div className="flex items-center gap-2">
+              <button onClick={() => setNewOpen(true)} className={ghostBtn}>
+                + New group
+              </button>
+              <button onClick={exportFile} disabled={groups.length === 0} className={ghostBtn}>
+                Export .json
+              </button>
+              {selected.size > 0 ? (
+                <button onClick={() => setSelected(new Set())} className={ghostBtn}>
+                  Clear
+                </button>
+              ) : null}
+            </div>
+          </div>
+
+          {loadError ? (
+            <div className="text-[11.5px] text-red-400 mb-2.5">
+              Could not load {GROUP_STATS_URL} — {loadError}
+            </div>
           ) : null}
-        </div>
-      </div>
 
-      {loadError ? (
-        <div className="text-[11.5px] text-red-400 mb-2.5">
-          Could not load {GROUP_STATS_URL} — {loadError}
-        </div>
-      ) : null}
+          <div className="flex flex-col">
+            {saved.length > 0 ? (
+              <>
+                <div className={sectionLabel}>Your groups</div>
+                <div className="flex flex-col gap-2">{saved.map((g) => row(g, true))}</div>
+              </>
+            ) : null}
 
-      <div className="flex flex-col">
-        {saved.length > 0 ? (
-          <>
-            <div className={sectionLabel}>Your groups</div>
-            <div className="flex flex-col gap-2">{saved.map((g) => row(g, true))}</div>
-          </>
-        ) : null}
-
-        {loading ? (
-          <div className="text-[12.5px] text-muted mt-2.5">Loading…</div>
-        ) : groups.length === 0 ? (
-          <EmptyState text={`No groups in ${GROUP_STATS_FILE} — import one with + New group.`} />
-        ) : (
-          <>
-            {saved.length > 0 ? <div className={sectionLabel}>Bundled</div> : null}
-            <div className="flex flex-col gap-2">{bundled.map((e) => row(e, false))}</div>
-          </>
-        )}
-      </div>
-
-      {merged ? (
-        <div className="mt-3 bg-panel2 border border-accent/40 rounded-xl px-3 py-3">
+            {loading ? (
+              <div className="text-[12.5px] text-muted mt-2.5">Loading…</div>
+            ) : groups.length === 0 ? (
+              <EmptyState text={`No groups in ${GROUP_STATS_FILE} — import one with + New group.`} />
+            ) : (
+              <>
+                {saved.length > 0 ? <div className={sectionLabel}>Bundled</div> : null}
+                <div className="flex flex-col gap-2">{bundled.map((e) => row(e, false))}</div>
+              </>
+            )}
+          </div>
+        </>
+      ) : merged ? (
+        <div className="bg-panel2 border border-accent/40 rounded-xl px-3 py-3">
           <div className="flex items-center gap-3 flex-wrap mb-2.5">
             <div
               className="flex-1 min-w-[160px] text-[12.5px] text-muted truncate"
@@ -548,24 +565,29 @@ export default function MakerPanel({
               {summarizeTradeConfig({ payload: merged })}
             </div>
             <button
-              onClick={search}
-              className={`flex-shrink-0 px-3 py-1.5 rounded-lg text-[13px] ${
+              onClick={copySnippet}
+              className={`flex-shrink-0 px-2.5 py-1.5 rounded-lg text-[12.5px] ${
                 copied
                   ? 'bg-transparent border border-accent2/40 text-accent2'
-                  : 'bg-accent text-white font-medium'
+                  : 'bg-transparent border border-border text-muted hover:text-text'
               }`}
             >
-              {copied ? 'Copied' : 'Search'}
+              {copied ? 'Copied' : 'Copy'}
             </button>
-            <button onClick={openSave} className={ghostBtn}>
-              Save to Trade
+            <button
+              onClick={openInExtension}
+              className="flex-shrink-0 bg-accent text-white font-medium px-3 py-1.5 rounded-lg text-[12.5px]"
+            >
+              Open With Extensions
             </button>
           </div>
-          <pre className="bg-bg border border-border rounded-lg p-3 text-[12px] font-mono text-muted whitespace-pre-wrap break-all max-h-[280px] overflow-y-auto">
+          <pre className="bg-bg border border-border rounded-lg p-3 text-[12px] font-mono text-muted whitespace-pre-wrap break-all max-h-[480px] overflow-y-auto">
             {JSON.stringify(merged, null, 2)}
           </pre>
         </div>
-      ) : null}
+      ) : (
+        <EmptyState text="Select at least one group in the Select tab to see the merged result." />
+      )}
 
       <NewGroupModal
         open={newOpen}
@@ -577,42 +599,6 @@ export default function MakerPanel({
         }}
         onClose={() => setNewOpen(false)}
       />
-
-      <SnippetModal
-        open={snippetOpen}
-        title={`Snippet — ${chosenNames}`}
-        snippet={merged ? buildTradeSearchSnippet({ payload: merged, league }) : ''}
-        league={league}
-        onClose={() => setSnippetOpen(false)}
-      />
-
-      <Modal open={saveOpen} title="Save merged search" onClose={() => setSaveOpen(false)}>
-        <label className="block text-[12.5px] text-muted mt-2.5 mb-1.5">Name</label>
-        <input
-          type="text"
-          value={saveName}
-          onChange={(e) => setSaveName(e.target.value)}
-          placeholder="e.g. Boots + Res"
-          className="w-full bg-bg border border-border text-text px-2.5 py-2 rounded-lg text-[13.5px]"
-        />
-        <div className="text-[11.5px] text-muted mt-2.5">
-          Adds it to the Trade tab, where its stat filters can be edited like any other config.
-        </div>
-        <div className="flex justify-end gap-2 mt-4">
-          <button
-            onClick={() => setSaveOpen(false)}
-            className="bg-transparent border border-border text-text px-3.5 py-2 rounded-lg text-[13.5px]"
-          >
-            Cancel
-          </button>
-          <button
-            onClick={save}
-            className="bg-accent text-white px-3.5 py-2 rounded-lg text-[13.5px] font-medium"
-          >
-            Save config
-          </button>
-        </div>
-      </Modal>
     </>
   );
 }

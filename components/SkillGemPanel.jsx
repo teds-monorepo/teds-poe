@@ -1,8 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import Modal from '@/components/Modal';
-import SnippetModal, { copyText } from './Snippet';
+import { copyText, openWithExtensions } from './Snippet';
 import {
   SKILL_GEM_LEVELS,
   SKILL_GEM_QUALITIES,
@@ -25,15 +24,12 @@ function optionBtnClass(active) {
   }`;
 }
 
-export default function SkillGemPanel({ league, onAddConfig }) {
+export default function SkillGemPanel({ league }) {
   const [quality, setQuality] = useState(null);
   const [sockets, setSockets] = useState(null);
   const [level, setLevel] = useState(null);
   const [plusOne, setPlusOne] = useState(false);
-  const [snippetOpen, setSnippetOpen] = useState(false);
   const [copied, setCopied] = useState(false);
-  const [saveOpen, setSaveOpen] = useState(false);
-  const [saveName, setSaveName] = useState('');
   const timer = useRef(null);
 
   useEffect(() => () => clearTimeout(timer.current), []);
@@ -56,9 +52,8 @@ export default function SkillGemPanel({ league, onAddConfig }) {
     setPlusOne(false);
   }
 
-  async function search() {
+  async function copySnippet() {
     if (!payload) return;
-    setSnippetOpen(true);
     if (await copyText(buildTradeSearchSnippet({ payload, league }))) {
       clearTimeout(timer.current);
       setCopied(true);
@@ -66,15 +61,9 @@ export default function SkillGemPanel({ league, onAddConfig }) {
     }
   }
 
-  function openSave() {
-    setSaveName(`[Skill Gem] ${label}`);
-    setSaveOpen(true);
-  }
-
-  function save() {
-    if (!payload || !saveName.trim()) return;
-    onAddConfig({ name: saveName, payload });
-    setSaveOpen(false);
+  function openInExtension() {
+    if (!payload) return;
+    openWithExtensions(buildTradeSearchSnippet({ payload, league }));
   }
 
   return (
@@ -168,17 +157,20 @@ export default function SkillGemPanel({ league, onAddConfig }) {
               Skill Gem — <span className="text-text">{label}</span>
             </div>
             <button
-              onClick={search}
-              className={`flex-shrink-0 px-3 py-1.5 rounded-lg text-[13px] ${
+              onClick={copySnippet}
+              className={`flex-shrink-0 px-2.5 py-1.5 rounded-lg text-[12.5px] ${
                 copied
                   ? 'bg-transparent border border-accent2/40 text-accent2'
-                  : 'bg-accent text-white font-medium'
+                  : 'bg-transparent border border-border text-muted hover:text-text'
               }`}
             >
-              {copied ? 'Copied' : 'Search'}
+              {copied ? 'Copied' : 'Copy'}
             </button>
-            <button onClick={openSave} className={ghostBtn}>
-              Save to Trade
+            <button
+              onClick={openInExtension}
+              className="flex-shrink-0 bg-accent text-white font-medium px-3 py-1.5 rounded-lg text-[12.5px]"
+            >
+              Open With Extensions
             </button>
           </div>
           <pre className="bg-bg border border-border rounded-lg p-3 text-[12px] font-mono text-muted whitespace-pre-wrap break-all max-h-[280px] overflow-y-auto">
@@ -186,42 +178,6 @@ export default function SkillGemPanel({ league, onAddConfig }) {
           </pre>
         </div>
       ) : null}
-
-      <SnippetModal
-        open={snippetOpen}
-        title={`Snippet — Skill Gem (${label})`}
-        snippet={payload ? buildTradeSearchSnippet({ payload, league }) : ''}
-        league={league}
-        onClose={() => setSnippetOpen(false)}
-      />
-
-      <Modal open={saveOpen} title="Save skill gem search" onClose={() => setSaveOpen(false)}>
-        <label className="block text-[12.5px] text-muted mt-2.5 mb-1.5">Name</label>
-        <input
-          type="text"
-          value={saveName}
-          onChange={(e) => setSaveName(e.target.value)}
-          placeholder="e.g. [Skill Gem] Lv 20 · Q20 · 5S"
-          className="w-full bg-bg border border-border text-text px-2.5 py-2 rounded-lg text-[13.5px]"
-        />
-        <div className="text-[11.5px] text-muted mt-2.5">
-          Adds it to the Trade tab, where it can be searched or edited like any other config.
-        </div>
-        <div className="flex justify-end gap-2 mt-4">
-          <button
-            onClick={() => setSaveOpen(false)}
-            className="bg-transparent border border-border text-text px-3.5 py-2 rounded-lg text-[13.5px]"
-          >
-            Cancel
-          </button>
-          <button
-            onClick={save}
-            className="bg-accent text-white px-3.5 py-2 rounded-lg text-[13.5px] font-medium"
-          >
-            Save config
-          </button>
-        </div>
-      </Modal>
     </>
   );
 }

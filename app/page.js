@@ -186,17 +186,12 @@ export default function PoePage() {
               league={poeLeague}
               onAddGroup={addMakerGroup}
               onRemoveGroup={removeMakerGroup}
-              onAddConfig={addTradeConfig}
             />
           )}
 
-          {activeId === 'enchant-notable' && (
-            <EnchantNotablePanel league={poeLeague} onAddConfig={addTradeConfig} />
-          )}
+          {activeId === 'enchant-notable' && <EnchantNotablePanel league={poeLeague} />}
 
-          {activeId === 'skill-gem' && (
-            <SkillGemPanel league={poeLeague} onAddConfig={addTradeConfig} />
-          )}
+          {activeId === 'skill-gem' && <SkillGemPanel league={poeLeague} />}
 
           {activeId === 'socket' && (
             <SocketPanel

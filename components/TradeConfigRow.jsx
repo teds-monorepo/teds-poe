@@ -112,7 +112,8 @@ export default function TradeConfigRow({
   config,
   summary,
   groups,
-  onSearch,
+  onCopy,
+  onOpenExtension,
   onDelete,
   onEdit,
   onGroupChange,
@@ -151,14 +152,20 @@ export default function TradeConfigRow({
           Edit
         </button>
         <button
-          onClick={() => onSearch(config)}
-          className={`flex-shrink-0 px-3 py-1.5 rounded-lg text-[13px] ${
+          onClick={() => onCopy(config)}
+          className={`flex-shrink-0 px-2.5 py-1.5 rounded-lg text-[12.5px] ${
             copied
               ? 'bg-transparent border border-accent2/40 text-accent2'
-              : 'bg-accent text-white font-medium'
+              : 'bg-transparent border border-border text-muted hover:text-text'
           }`}
         >
-          {copied ? 'Copied' : 'Search'}
+          {copied ? 'Copied' : 'Copy'}
+        </button>
+        <button
+          onClick={() => onOpenExtension(config)}
+          className="flex-shrink-0 bg-accent text-white font-medium px-3 py-1.5 rounded-lg text-[12.5px]"
+        >
+          Open With Extensions
         </button>
         {onDelete ? (
           <div

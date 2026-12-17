@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Modal from '@/components/Modal';
 import { EmptyState } from '@/components/EmptyState';
-import SnippetModal, { copyText } from './Snippet';
+import { copyText, openWithExtensions } from './Snippet';
 import TradeConfigRow from './TradeConfigRow';
 import { downloadBlob } from '@/lib/zip';
 import {
@@ -39,7 +39,6 @@ export default function TradePanel({
   onUpdate,
   onRemove,
 }) {
-  const [snippetId, setSnippetId] = useState(null);
   const [copiedId, setCopiedId] = useState(null);
   const [open, setOpen] = useState(false);
   const [editingId, setEditingId] = useState(null);
@@ -58,20 +57,16 @@ export default function TradePanel({
     [configs, bundledPayloads]
   );
 
-  // Derived rather than stored, so editing a filter or switching league updates
-  // the visible snippet instead of leaving a stale one on screen.
-  const snippetConfig = configs.find((c) => c.id === snippetId) || null;
-  const snippet = snippetConfig
-    ? buildTradeSearchSnippet({ payload: snippetConfig.payload, league })
-    : '';
-
-  async function search(config) {
-    setSnippetId(config.id);
+  async function copyConfig(config) {
     if (await copyText(buildTradeSearchSnippet({ payload: config.payload, league }))) {
       clearTimeout(timer.current);
       setCopiedId(config.id);
       timer.current = setTimeout(() => setCopiedId(null), 1500);
     }
+  }
+
+  function openInExtension(config) {
+    openWithExtensions(buildTradeSearchSnippet({ payload: config.payload, league }));
   }
 
   function openNew() {
@@ -160,7 +155,8 @@ export default function TradePanel({
       config={c}
       summary={summarizeTradeConfig(c)}
       groups={statGroups(c)}
-      onSearch={search}
+      onCopy={copyConfig}
+      onOpenExtension={openInExtension}
       onEdit={openEdit}
       onDelete={removable ? onRemove : null}
       onGroupChange={(group, patch) => changeGroup(c, group, patch)}
@@ -208,14 +204,6 @@ export default function TradePanel({
           ) : null}
         </div>
       )}
-
-      <SnippetModal
-        open={snippetConfig !== null}
-        title={snippetConfig ? `Snippet for ${snippetConfig.name}` : ''}
-        snippet={snippet}
-        league={league}
-        onClose={() => setSnippetId(null)}
-      />
 
       <Modal
         open={open}
