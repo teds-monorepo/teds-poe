@@ -8,10 +8,12 @@ import { downloadBlob } from '@/lib/zip';
 import {
   GROUP_STATS_FILE,
   GROUP_STATS_URL,
+  MAKER_CATEGORIES,
   buildPayloadMap,
   buildTradeSearchSnippet,
   extractStatFilters,
   extractStatGroups,
+  makerGroupCategory,
   mergeTradePayloads,
   parseBundledPayloads,
   parseTradePayloadJson,
@@ -149,8 +151,9 @@ function GroupRow({ entry, checked, open, statTexts, onToggle, onToggleOpen, onR
  * is picked from a list; everything else about the pasted search (its filters,
  * name, status and sort) comes along with it.
  */
-function NewGroupModal({ open, existingNames, statTexts, onSave, onClose }) {
+function NewGroupModal({ open, defaultCategory, existingNames, statTexts, onSave, onClose }) {
   const [name, setName] = useState('');
+  const [group, setGroup] = useState('Other');
   const [payloadText, setPayloadText] = useState('');
   const [chosen, setChosen] = useState(0);
   const [error, setError] = useState('');
@@ -160,12 +163,13 @@ function NewGroupModal({ open, existingNames, statTexts, onSave, onClose }) {
   useEffect(() => {
     if (!open) return;
     setName('');
+    setGroup(MAKER_CATEGORIES.includes(defaultCategory) ? defaultCategory : 'Other');
     setPayloadText('');
     setChosen(0);
     setError('');
     setTexts({});
     requested.current = new Set();
-  }, [open]);
+  }, [open, defaultCategory]);
 
   // Parsed as you type so the group list, and the reason Save is blocked, are
   // on screen — the button can't be pressed to reveal the error.
@@ -225,7 +229,7 @@ function NewGroupModal({ open, existingNames, statTexts, onSave, onClose }) {
       setError('This payload has no stat group to import.');
       return;
     }
-    onSave({ name: name.trim(), payload: pickStatGroup(payload, chosen) });
+    onSave({ name: name.trim(), group, payload: pickStatGroup(payload, chosen) });
   }
 
   return (
@@ -241,6 +245,19 @@ function NewGroupModal({ open, existingNames, statTexts, onSave, onClose }) {
         placeholder="e.g. T1 Resistances"
         className="w-full bg-bg border border-border text-text px-2.5 py-2 rounded-lg text-[13.5px]"
       />
+
+      <label className="block text-[12.5px] text-muted mt-2.5 mb-1.5">Category</label>
+      <select
+        value={group}
+        onChange={(e) => setGroup(e.target.value)}
+        className="w-full bg-bg border border-border text-text px-2.5 py-2 rounded-lg text-[13.5px]"
+      >
+        {MAKER_CATEGORIES.map((c) => (
+          <option key={c} value={c}>
+            {c}
+          </option>
+        ))}
+      </select>
 
       <label className="block text-[12.5px] text-muted mt-2.5 mb-1.5">Payload (JSON)</label>
       <textarea
@@ -355,6 +372,7 @@ export default function MakerPanel({
   const [selected, setSelected] = useState(() => new Set());
   const [openNames, setOpenNames] = useState(() => new Set());
   const [tab, setTab] = useState('select');
+  const [category, setCategory] = useState('All');
   const [newOpen, setNewOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const timer = useRef(null);
@@ -391,6 +409,35 @@ export default function MakerPanel({
   );
   const groups = useMemo(() => [...saved, ...bundled], [saved, bundled]);
   const loading = !ready || (entries === null && !loadError);
+
+  const countsByCategory = useMemo(() => {
+    const counts = { All: groups.length };
+    for (const c of MAKER_CATEGORIES) counts[c] = 0;
+    for (const entry of groups) {
+      const cat = makerGroupCategory(entry);
+      counts[cat] = (counts[cat] || 0) + 1;
+    }
+    return counts;
+  }, [groups]);
+
+  const categoryTabs = useMemo(
+    () => [
+      'All',
+      ...MAKER_CATEGORIES.filter((c) => c !== 'Other' || (countsByCategory.Other || 0) > 0),
+    ],
+    [countsByCategory]
+  );
+
+  const visibleSaved = useMemo(
+    () => (category === 'All' ? saved : saved.filter((g) => makerGroupCategory(g) === category)),
+    [saved, category]
+  );
+  const visibleBundled = useMemo(
+    () =>
+      category === 'All' ? bundled : bundled.filter((e) => makerGroupCategory(e) === category),
+    [bundled, category]
+  );
+  const visibleCount = visibleSaved.length + visibleBundled.length;
 
   // Names come from the trade API, so they're resolved by the server action.
   // A failed request leaves the rows on their raw ids rather than blank.
@@ -502,14 +549,37 @@ export default function MakerPanel({
 
       {tab === 'select' ? (
         <>
+          <div className="flex items-center gap-1.5 flex-wrap pb-2.5 mb-3 border-b border-border">
+            {categoryTabs.map((cat) => {
+              const active = cat === category;
+              const count = countsByCategory[cat] || 0;
+              return (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => setCategory(cat)}
+                  className={`px-2.5 py-1 rounded-lg text-[12px] border flex items-center gap-1.5 ${
+                    active
+                      ? 'bg-accent/[0.14] border-accent/30 text-text'
+                      : 'border-transparent text-muted hover:text-text hover:bg-panel2'
+                  }`}
+                >
+                  <span>{cat}</span>
+                  <span className="text-[11px] text-muted">{count}</span>
+                </button>
+              );
+            })}
+          </div>
+
           <div className="flex justify-between items-center gap-3 flex-wrap mb-2.5">
             <div className="text-[12.5px] text-muted">
               {loading ? (
                 'Loading groups…'
               ) : (
                 <>
-                  {groups.length} group{groups.length === 1 ? '' : 's'} — tick the ones to merge,
-                  searching <span className="text-text font-medium">{league}</span>
+                  {visibleCount} group{visibleCount === 1 ? '' : 's'}
+                  {category === 'All' ? '' : ` in ${category}`} — tick the ones to merge, searching{' '}
+                  <span className="text-text font-medium">{league}</span>
                 </>
               )}
             </div>
@@ -535,23 +605,31 @@ export default function MakerPanel({
           ) : null}
 
           <div className="flex flex-col">
-            {saved.length > 0 ? (
+            {visibleSaved.length > 0 ? (
               <>
                 <div className={sectionLabel}>Your groups</div>
-                <div className="flex flex-col gap-2">{saved.map((g) => row(g, true))}</div>
+                <div className="flex flex-col gap-2">{visibleSaved.map((g) => row(g, true))}</div>
               </>
             ) : null}
 
             {loading ? (
               <div className="text-[12.5px] text-muted mt-2.5">Loading…</div>
-            ) : groups.length === 0 ? (
-              <EmptyState text={`No groups in ${GROUP_STATS_FILE} — import one with + New group.`} />
-            ) : (
+            ) : visibleCount === 0 ? (
+              <EmptyState
+                text={
+                  category === 'All'
+                    ? `No groups in ${GROUP_STATS_FILE} — import one with + New group.`
+                    : `No groups in ${category} yet — import one with + New group.`
+                }
+              />
+            ) : visibleBundled.length > 0 ? (
               <>
-                {saved.length > 0 ? <div className={sectionLabel}>Bundled</div> : null}
-                <div className="flex flex-col gap-2">{bundled.map((e) => row(e, false))}</div>
+                {visibleSaved.length > 0 ? <div className={sectionLabel}>Bundled</div> : null}
+                <div className="flex flex-col gap-2">
+                  {visibleBundled.map((e) => row(e, false))}
+                </div>
               </>
-            )}
+            ) : null}
           </div>
         </>
       ) : merged ? (
@@ -591,6 +669,7 @@ export default function MakerPanel({
 
       <NewGroupModal
         open={newOpen}
+        defaultCategory={category}
         existingNames={new Set(groups.map((e) => e.name))}
         statTexts={statTexts}
         onSave={(group) => {

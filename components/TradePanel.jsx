@@ -7,10 +7,13 @@ import { copyText, openWithExtensions } from './Snippet';
 import TradeConfigRow from './TradeConfigRow';
 import { downloadBlob } from '@/lib/zip';
 import {
+  DEFAULT_TRADE_GROUP,
   PAYLOADS_FILE,
-  buildPayloadMap,
+  TRADE_GROUPS,
+  buildTradePayloadMap,
   buildTradeSearchSnippet,
   extractStatGroups,
+  normalizeTradeGroup,
   parseTradePayloadJson,
   removeStatFilter,
   splitBundledConfigs,
@@ -38,23 +41,40 @@ export default function TradePanel({
   onAdd,
   onUpdate,
   onRemove,
+  onResetSeed,
 }) {
+  const [activeGroup, setActiveGroup] = useState(DEFAULT_TRADE_GROUP);
   const [copiedId, setCopiedId] = useState(null);
   const [open, setOpen] = useState(false);
   const [editingId, setEditingId] = useState(null);
   const [name, setName] = useState('');
+  const [group, setGroup] = useState(DEFAULT_TRADE_GROUP);
   const [payloadText, setPayloadText] = useState('');
   const [error, setError] = useState('');
   const timer = useRef(null);
 
   useEffect(() => () => clearTimeout(timer.current), []);
 
+  const countsByGroup = useMemo(() => {
+    const counts = Object.fromEntries(TRADE_GROUPS.map((g) => [g, 0]));
+    for (const c of configs) {
+      const g = normalizeTradeGroup(c.group);
+      counts[g] = (counts[g] || 0) + 1;
+    }
+    return counts;
+  }, [configs]);
+
+  const groupConfigs = useMemo(
+    () => configs.filter((c) => normalizeTradeGroup(c.group) === activeGroup),
+    [configs, activeGroup]
+  );
+
   // Your configs come first, then the copies that still match the bundled file
   // — same split, and same order, as the Maker tab. Editing a bundled config
   // makes it differ from the file, so it moves up on its own.
   const { own, bundled } = useMemo(
-    () => splitBundledConfigs(configs, bundledPayloads),
-    [configs, bundledPayloads]
+    () => splitBundledConfigs(groupConfigs, bundledPayloads),
+    [groupConfigs, bundledPayloads]
   );
 
   async function copyConfig(config) {
@@ -72,6 +92,7 @@ export default function TradePanel({
   function openNew() {
     setEditingId(null);
     setName('');
+    setGroup(activeGroup);
     setPayloadText('');
     setError('');
     setOpen(true);
@@ -80,6 +101,7 @@ export default function TradePanel({
   function openEdit(config) {
     setEditingId(config.id);
     setName(config.name);
+    setGroup(normalizeTradeGroup(config.group));
     setPayloadText(JSON.stringify(config.payload, null, 2));
     setError('');
     setOpen(true);
@@ -97,8 +119,10 @@ export default function TradePanel({
       setError('Give the config a name.');
       return;
     }
-    if (editingId) onUpdate(editingId, { name: name.trim(), payload });
-    else onAdd({ name, payload });
+    const nextGroup = normalizeTradeGroup(group);
+    if (editingId) onUpdate(editingId, { name: name.trim(), group: nextGroup, payload });
+    else onAdd({ name, group: nextGroup, payload });
+    setActiveGroup(nextGroup);
     close();
   }
 
@@ -138,7 +162,8 @@ export default function TradePanel({
    * `public/poe/poe2-payloads.json` and become the bundle for every browser.
    */
   function exportFile() {
-    const data = buildPayloadMap([...own, ...bundled]);
+    const all = splitBundledConfigs(configs, bundledPayloads);
+    const data = buildTradePayloadMap([...all.own, ...all.bundled]);
     downloadBlob(
       new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }),
       PAYLOADS_FILE
@@ -168,10 +193,33 @@ export default function TradePanel({
 
   return (
     <>
+      <div className="flex items-center gap-1.5 flex-wrap pb-2.5 mb-3 border-b border-border">
+        {TRADE_GROUPS.map((g) => {
+          const active = g === activeGroup;
+          const count = countsByGroup[g] || 0;
+          return (
+            <button
+              key={g}
+              type="button"
+              onClick={() => setActiveGroup(g)}
+              className={`px-3 py-1.5 rounded-lg text-[12.5px] border flex items-center gap-1.5 ${
+                active
+                  ? 'bg-accent/[0.14] border-accent/30 text-text'
+                  : 'border-transparent text-muted hover:text-text hover:bg-panel2'
+              }`}
+            >
+              <span>{g}</span>
+              <span className="text-[11px] text-muted">{count}</span>
+            </button>
+          );
+        })}
+      </div>
+
       <div className="flex justify-between items-center gap-3 mb-2.5">
         <div className="text-[12.5px] text-muted">
-          Searching <span className="text-text font-medium">{league}</span> — {configs.length} saved
-          config{configs.length === 1 ? '' : 's'}
+          Searching <span className="text-text font-medium">{league}</span> — {groupConfigs.length}{' '}
+          config{groupConfigs.length === 1 ? '' : 's'} in{' '}
+          <span className="text-text font-medium">{activeGroup}</span> ({configs.length} total)
         </div>
         <div className="flex items-center gap-2">
           <button onClick={openNew} className={ghostBtn}>
@@ -180,13 +228,31 @@ export default function TradePanel({
           <button onClick={exportFile} disabled={configs.length === 0} className={ghostBtn}>
             Export .json
           </button>
+          {onResetSeed ? (
+            <button
+              onClick={() => {
+                if (
+                  window.confirm(
+                    'Reset all trade configs back to the bundled seed? Your custom/edited trade configs will be replaced.'
+                  )
+                ) {
+                  onResetSeed();
+                }
+              }}
+              className={ghostBtn}
+            >
+              Reset seed
+            </button>
+          ) : null}
         </div>
       </div>
 
       {!ready ? (
         <EmptyState text="Loading…" />
-      ) : configs.length === 0 ? (
-        <EmptyState text="No saved configs yet — add one with a trade payload." />
+      ) : groupConfigs.length === 0 ? (
+        <EmptyState
+          text={`No saved configs in ${activeGroup} yet — add one with a trade payload.`}
+        />
       ) : (
         <div className="flex flex-col">
           {own.length > 0 ? (
@@ -218,6 +284,18 @@ export default function TradePanel({
           placeholder="e.g. Resistance"
           className="w-full bg-bg border border-border text-text px-2.5 py-2 rounded-lg text-[13.5px]"
         />
+        <label className="block text-[12.5px] text-muted mt-2.5 mb-1.5">Category</label>
+        <select
+          value={group}
+          onChange={(e) => setGroup(e.target.value)}
+          className="w-full bg-bg border border-border text-text px-2.5 py-2 rounded-lg text-[13.5px]"
+        >
+          {TRADE_GROUPS.map((g) => (
+            <option key={g} value={g}>
+              {g}
+            </option>
+          ))}
+        </select>
         <label className="block text-[12.5px] text-muted mt-2.5 mb-1.5">Payload (JSON)</label>
         <textarea
           value={payloadText}

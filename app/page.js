@@ -56,6 +56,7 @@ export default function PoePage() {
     addTradeConfig,
     updateTradeConfig,
     removeTradeConfig,
+    resetTradeSeed,
     addMakerGroup,
     removeMakerGroup,
     addExchangeCost,
@@ -176,6 +177,7 @@ export default function PoePage() {
               onAdd={addTradeConfig}
               onUpdate={updateTradeConfig}
               onRemove={removeTradeConfig}
+              onResetSeed={resetTradeSeed}
             />
           )}
 
