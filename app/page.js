@@ -5,7 +5,6 @@ import { SubSidebar, SubItem, ContentPane } from '@/components/SubSidebar';
 import { usePoeData } from '@/lib/usePoeData';
 import { FALLBACK_LEAGUES, extractStatFilters } from '@/lib/poe';
 import TradePanel from '@/components/TradePanel';
-import MakerPanel from '@/components/MakerPanel';
 import EnchantNotablePanel from '@/components/EnchantNotablePanel';
 import SkillGemPanel from '@/components/SkillGemPanel';
 import SocketPanel from '@/components/SocketPanel';
@@ -15,8 +14,7 @@ import SystemPanel from '@/components/SystemPanel';
 import { getPoe2Leagues, getStatTexts } from '@/lib/poeClientApi';
 
 const SECTIONS = [
-  { id: 'trade', label: 'Trade', desc: 'Saved trade searches', icon: '⇄' },
-  { id: 'maker', label: 'Maker', desc: 'Merge stat groups into a search', icon: '⊕' },
+  { id: 'trade', label: 'Trade', desc: 'Saved searches & Addition groups', icon: '⇄' },
   {
     id: 'enchant-notable',
     label: 'Enchant Notable',
@@ -158,7 +156,6 @@ export default function PoePage() {
               {active.id === 'league'
                 ? `Selected: ${poeLeague}`
                 : active.id === 'trade' ||
-                    active.id === 'maker' ||
                     active.id === 'enchant-notable' ||
                     active.id === 'skill-gem' ||
                     active.id === 'socket'
@@ -172,22 +169,15 @@ export default function PoePage() {
               ready={ready}
               configs={tradeConfigs}
               bundledPayloads={bundledPayloads}
+              makerGroups={makerGroups}
               league={poeLeague}
               statTexts={statTexts}
               onAdd={addTradeConfig}
               onUpdate={updateTradeConfig}
               onRemove={removeTradeConfig}
               onResetSeed={resetTradeSeed}
-            />
-          )}
-
-          {activeId === 'maker' && (
-            <MakerPanel
-              ready={ready}
-              savedGroups={makerGroups}
-              league={poeLeague}
-              onAddGroup={addMakerGroup}
-              onRemoveGroup={removeMakerGroup}
+              onAddMakerGroup={addMakerGroup}
+              onRemoveMakerGroup={removeMakerGroup}
             />
           )}
 

@@ -11,13 +11,24 @@ const boundWidth = 'w-[68px]';
  * group's name and type, its own range when the type carries one, then a row
  * per stat.
  */
-function StatGroup({ group, onGroupChange, onFilterChange, onFilterRemove }) {
+export function StatGroup({
+  group,
+  sourceLabel,
+  onGroupChange,
+  onGroupRemove,
+  onFilterChange,
+  onFilterRemove,
+}) {
   const label = statGroupLabel(group.type);
   const help = statGroupHelp(group.type);
 
   return (
-    <div className="bg-bg border border-border rounded-lg px-2.5 pt-2 pb-2.5">
-      <div className="flex items-center gap-2 flex-wrap pb-2 mb-2.5 border-b border-border">
+    <div
+      className={`bg-bg border rounded-lg px-3 pt-2.5 pb-3 ${
+        sourceLabel ? 'border-border border-l-2 border-l-accent3' : 'border-border'
+      }`}
+    >
+      <div className="flex items-center gap-2 flex-wrap pb-2 mb-2.5 border-b border-border/80">
         <input
           type="checkbox"
           checked={!group.disabled}
@@ -32,6 +43,14 @@ function StatGroup({ group, onGroupChange, onFilterChange, onFilterRemove }) {
         >
           {label}
         </span>
+        {sourceLabel ? (
+          <span
+            className="text-[10.5px] font-medium px-1.5 py-0.5 rounded bg-accent3/[0.15] border border-accent3/30 text-accent3 truncate max-w-[260px]"
+            title={`Added from ${sourceLabel}`}
+          >
+            + {sourceLabel}
+          </span>
+        ) : null}
         {help ? (
           <span className="text-[11px] text-muted/60 cursor-help" title={help}>
             (?)
@@ -54,8 +73,18 @@ function StatGroup({ group, onGroupChange, onFilterChange, onFilterRemove }) {
               dimmed={group.disabled}
               onCommit={(text) => onGroupChange(group, { max: parseStatBound(text) })}
             />
-            <span className="w-[26px] flex-shrink-0" />
           </>
+        ) : null}
+        {onGroupRemove ? (
+          <div
+            title="Remove this stat group"
+            onClick={() => onGroupRemove(group)}
+            className="text-muted hover:text-red-400 hover:bg-red-400/10 cursor-pointer text-base leading-none px-1.5 py-0.5 rounded-md flex-shrink-0"
+          >
+            ×
+          </div>
+        ) : statGroupHasBounds(group.type) ? (
+          <span className="w-[26px] flex-shrink-0" />
         ) : null}
       </div>
 
@@ -112,11 +141,14 @@ export default function TradeConfigRow({
   config,
   summary,
   groups,
+  selected,
+  onSelect,
   onCopy,
   onOpenExtension,
   onDelete,
   onEdit,
   onGroupChange,
+  onGroupRemove,
   onFilterChange,
   onFilterRemove,
   copied,
@@ -126,7 +158,11 @@ export default function TradeConfigRow({
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="bg-panel2 border border-border rounded-xl px-3 py-2">
+    <div
+      className={`bg-panel2 border rounded-xl px-3.5 py-2.5 transition-colors ${
+        selected ? 'border-accent/60 bg-accent/[0.06]' : 'border-border hover:border-border/80'
+      }`}
+    >
       <div className="flex items-center gap-3 flex-wrap">
         <div className="w-2 h-2 rounded-full bg-accent flex-shrink-0" />
         <button
@@ -144,6 +180,20 @@ export default function TradeConfigRow({
             {summary ? <span className="text-[11px] text-muted truncate">{summary}</span> : null}
           </span>
         </button>
+        {onSelect ? (
+          <button
+            type="button"
+            onClick={() => onSelect(config)}
+            title="Select this trade and open Result"
+            className={`flex-shrink-0 px-2.5 py-1.5 rounded-lg text-[12.5px] font-medium border ${
+              selected
+                ? 'bg-accent text-white border-accent'
+                : 'bg-accent/[0.12] border-accent/30 text-accent hover:bg-accent/20'
+            }`}
+          >
+            {selected ? 'Selected' : 'Select'}
+          </button>
+        ) : null}
         <button
           onClick={() => onEdit(config)}
           title="Edit payload JSON"
@@ -151,22 +201,26 @@ export default function TradeConfigRow({
         >
           Edit
         </button>
-        <button
-          onClick={() => onCopy(config)}
-          className={`flex-shrink-0 px-2.5 py-1.5 rounded-lg text-[12.5px] ${
-            copied
-              ? 'bg-transparent border border-accent2/40 text-accent2'
-              : 'bg-transparent border border-border text-muted hover:text-text'
-          }`}
-        >
-          {copied ? 'Copied' : 'Copy'}
-        </button>
-        <button
-          onClick={() => onOpenExtension(config)}
-          className="flex-shrink-0 bg-accent text-white font-medium px-3 py-1.5 rounded-lg text-[12.5px]"
-        >
-          Open With Extensions
-        </button>
+        {onCopy ? (
+          <button
+            onClick={() => onCopy(config)}
+            className={`flex-shrink-0 px-2.5 py-1.5 rounded-lg text-[12.5px] ${
+              copied
+                ? 'bg-transparent border border-accent2/40 text-accent2'
+                : 'bg-transparent border border-border text-muted hover:text-text'
+            }`}
+          >
+            {copied ? 'Copied' : 'Copy'}
+          </button>
+        ) : null}
+        {onOpenExtension ? (
+          <button
+            onClick={() => onOpenExtension(config)}
+            className="flex-shrink-0 bg-accent text-white font-medium px-3 py-1.5 rounded-lg text-[12.5px]"
+          >
+            Open With Extensions
+          </button>
+        ) : null}
         {onDelete ? (
           <div
             title="Delete this config"
@@ -187,6 +241,7 @@ export default function TradeConfigRow({
               key={group.groupIndex}
               group={group}
               onGroupChange={onGroupChange}
+              onGroupRemove={onGroupRemove}
               onFilterChange={onFilterChange}
               onFilterRemove={onFilterRemove}
             />

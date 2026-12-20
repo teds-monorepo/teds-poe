@@ -3,25 +3,29 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Modal from '@/components/Modal';
 import { EmptyState } from '@/components/EmptyState';
-import { copyText, openWithExtensions } from './Snippet';
 import TradeConfigRow from './TradeConfigRow';
+import { AdditionTab, ResultTab } from './MakerPanel';
 import { downloadBlob } from '@/lib/zip';
 import {
   DEFAULT_TRADE_GROUP,
+  GROUP_STATS_URL,
   PAYLOADS_FILE,
   TRADE_GROUPS,
   buildTradePayloadMap,
-  buildTradeSearchSnippet,
+  extractStatFilters,
   extractStatGroups,
   normalizeTradeGroup,
+  parseBundledPayloads,
   parseTradePayloadJson,
   removeStatFilter,
+  removeStatGroup,
   splitBundledConfigs,
   statFilterFallbackText,
   summarizeTradeConfig,
   updateStatFilter,
   updateStatGroup,
 } from '@/lib/poe';
+import { getStatTexts } from '@/lib/poeClientApi';
 
 const PAYLOAD_PLACEHOLDER =
   '{"query":{"status":{"option":"online"},"stats":[{"type":"and","filters":[{"id":"explicit.stat_3299347043"}]}]},"sort":{"price":"asc"}}';
@@ -36,24 +40,89 @@ export default function TradePanel({
   ready,
   configs,
   bundledPayloads,
+  makerGroups,
   league,
-  statTexts,
+  statTexts: parentStatTexts,
   onAdd,
   onUpdate,
   onRemove,
   onResetSeed,
+  onAddMakerGroup,
+  onRemoveMakerGroup,
 }) {
+  const [tab, setTab] = useState('select');
   const [activeGroup, setActiveGroup] = useState(DEFAULT_TRADE_GROUP);
-  const [copiedId, setCopiedId] = useState(null);
+  const [selectedBaseId, setSelectedBaseId] = useState(null);
+  const [selectedGroups, setSelectedGroups] = useState(() => new Set());
+  const [additionEntries, setAdditionEntries] = useState(null);
+  const [additionLoadError, setAdditionLoadError] = useState('');
+  const [additionStatTexts, setAdditionStatTexts] = useState({});
   const [open, setOpen] = useState(false);
   const [editingId, setEditingId] = useState(null);
   const [name, setName] = useState('');
   const [group, setGroup] = useState(DEFAULT_TRADE_GROUP);
   const [payloadText, setPayloadText] = useState('');
   const [error, setError] = useState('');
-  const timer = useRef(null);
 
-  useEffect(() => () => clearTimeout(timer.current), []);
+  // Load bundled Addition stat groups once so switching between Addition and
+  // Result is instant and never drops resolved group data.
+  useEffect(() => {
+    let cancelled = false;
+    fetch(GROUP_STATS_URL)
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then((data) => {
+        if (!cancelled) setAdditionEntries(parseBundledPayloads(data));
+      })
+      .catch((e) => {
+        if (!cancelled) setAdditionLoadError(e.message || 'Could not read the group file.');
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const savedAddition = makerGroups || [];
+  const savedAdditionNames = useMemo(
+    () => new Set(savedAddition.map((g) => g.name)),
+    [savedAddition]
+  );
+  const bundledAddition = useMemo(
+    () => (additionEntries || []).filter((e) => !savedAdditionNames.has(e.name)),
+    [additionEntries, savedAdditionNames]
+  );
+  const allAdditionGroups = useMemo(
+    () => [...savedAddition, ...bundledAddition],
+    [savedAddition, bundledAddition]
+  );
+  const additionLoading = !ready || (additionEntries === null && !additionLoadError);
+
+  const statTexts = useMemo(
+    () => ({ ...(parentStatTexts || {}), ...additionStatTexts }),
+    [parentStatTexts, additionStatTexts]
+  );
+
+  // Resolve stat display names for Addition groups lazily when Addition or
+  // Result is opened (and skip ids already resolved by the Trade tab).
+  const requestedAddition = useRef(new Set());
+  useEffect(() => {
+    if (tab !== 'addition' && tab !== 'result') return;
+    const ids = [
+      ...new Set(allAdditionGroups.flatMap((e) => extractStatFilters(e.payload).map((f) => f.id))),
+    ];
+    const wanted = ids.filter(
+      (id) => !requestedAddition.current.has(id) && !(parentStatTexts && parentStatTexts[id])
+    );
+    if (wanted.length === 0) return;
+
+    for (const id of wanted) requestedAddition.current.add(id);
+    getStatTexts(wanted).then((res) => {
+      if (res.ok) setAdditionStatTexts((prev) => ({ ...prev, ...res.texts }));
+      else for (const id of wanted) requestedAddition.current.delete(id);
+    });
+  }, [tab, allAdditionGroups, parentStatTexts]);
 
   const countsByGroup = useMemo(() => {
     const counts = Object.fromEntries(TRADE_GROUPS.map((g) => [g, 0]));
@@ -69,25 +138,20 @@ export default function TradePanel({
     [configs, activeGroup]
   );
 
-  // Your configs come first, then the copies that still match the bundled file
-  // — same split, and same order, as the Maker tab. Editing a bundled config
-  // makes it differ from the file, so it moves up on its own.
   const { own, bundled } = useMemo(
     () => splitBundledConfigs(groupConfigs, bundledPayloads),
     [groupConfigs, bundledPayloads]
   );
 
-  async function copyConfig(config) {
-    if (await copyText(buildTradeSearchSnippet({ payload: config.payload, league }))) {
-      clearTimeout(timer.current);
-      setCopiedId(config.id);
-      timer.current = setTimeout(() => setCopiedId(null), 1500);
-    }
-  }
+  const baseConfig = useMemo(
+    () => (selectedBaseId ? configs.find((c) => c.id === selectedBaseId) || null : null),
+    [configs, selectedBaseId]
+  );
 
-  function openInExtension(config) {
-    openWithExtensions(buildTradeSearchSnippet({ payload: config.payload, league }));
-  }
+  const chosenAddition = useMemo(
+    () => allAdditionGroups.filter((e) => selectedGroups.has(e.name)),
+    [allAdditionGroups, selectedGroups]
+  );
 
   function openNew() {
     setEditingId(null);
@@ -144,8 +208,10 @@ export default function TradePanel({
     onUpdate(config.id, { payload: removeStatFilter(config.payload, filter) });
   }
 
-  // Stat ids are resolved by the server action and fall back to the raw id
-  // until they arrive (or if the trade API is unreachable).
+  function removeGroup(config, group) {
+    onUpdate(config.id, { payload: removeStatGroup(config.payload, group.groupIndex) });
+  }
+
   function statGroups(config) {
     return extractStatGroups(config.payload).map((group) => ({
       ...group,
@@ -156,11 +222,6 @@ export default function TradePanel({
     }));
   }
 
-  /**
-   * The list as it reads on screen — your configs, then the bundled ones — in
-   * the payload file's own shape, so the download can replace
-   * `public/poe/poe2-payloads.json` and become the bundle for every browser.
-   */
   function exportFile() {
     const all = splitBundledConfigs(configs, bundledPayloads);
     const data = buildTradePayloadMap([...all.own, ...all.bundled]);
@@ -170,105 +231,197 @@ export default function TradePanel({
     );
   }
 
-  // Only your own configs get the × — the bundled ones are the app's data, and
-  // deleting the copy the file put there would just bring it back on the next
-  // seed. Editing one takes it over (it stops matching the file), after which
-  // it is yours to delete. Same rule as the Maker's bundled groups.
+  function toggleGroup(groupName) {
+    setSelectedGroups((prev) => {
+      const next = new Set(prev);
+      if (next.has(groupName)) next.delete(groupName);
+      else next.add(groupName);
+      return next;
+    });
+  }
+
+  function clearGroups() {
+    setSelectedGroups(new Set());
+  }
+
+  function handleSelectTrade(config) {
+    setSelectedBaseId(config.id);
+    setTab('result');
+  }
+
+  const additionLabel =
+    selectedGroups.size > 0 ? `Addition (${selectedGroups.size})` : 'Addition';
+
+  const resultLabel = baseConfig
+    ? selectedGroups.size > 0
+      ? `Result (${baseConfig.name} + ${selectedGroups.size})`
+      : `Result (${baseConfig.name})`
+    : selectedGroups.size > 0
+      ? `Result (${selectedGroups.size})`
+      : 'Result';
+
+  const tabs = [
+    { id: 'select', label: 'Select' },
+    { id: 'addition', label: additionLabel, tone: 'accent3' },
+    { id: 'result', label: resultLabel },
+  ];
+
   const row = (c, removable) => (
     <TradeConfigRow
       key={c.id}
       config={c}
       summary={summarizeTradeConfig(c)}
       groups={statGroups(c)}
-      onCopy={copyConfig}
-      onOpenExtension={openInExtension}
+      selected={c.id === selectedBaseId}
+      onSelect={handleSelectTrade}
       onEdit={openEdit}
       onDelete={removable ? onRemove : null}
       onGroupChange={(group, patch) => changeGroup(c, group, patch)}
+      onGroupRemove={(group) => removeGroup(c, group)}
       onFilterChange={(filter, patch) => changeFilter(c, filter, patch)}
       onFilterRemove={(filter) => removeFilter(c, filter)}
-      copied={copiedId === c.id}
     />
   );
 
   return (
     <>
-      <div className="flex items-center gap-1.5 flex-wrap pb-2.5 mb-3 border-b border-border">
-        {TRADE_GROUPS.map((g) => {
-          const active = g === activeGroup;
-          const count = countsByGroup[g] || 0;
+      <div className="flex items-center gap-1.5 flex-wrap pb-2.5 mb-3.5 border-b border-border">
+        {tabs.map((t) => {
+          const active = t.id === tab;
+          const activeCls =
+            t.tone === 'accent3'
+              ? 'bg-accent3/[0.16] border-accent3/40 text-text font-medium'
+              : 'bg-accent/[0.14] border-accent/30 text-text font-medium';
           return (
             <button
-              key={g}
+              key={t.id}
               type="button"
-              onClick={() => setActiveGroup(g)}
-              className={`px-3 py-1.5 rounded-lg text-[12.5px] border flex items-center gap-1.5 ${
+              onClick={() => setTab(t.id)}
+              title={t.label}
+              className={`px-3 py-1.5 rounded-lg text-[12.5px] border max-w-[320px] truncate transition-colors ${
                 active
-                  ? 'bg-accent/[0.14] border-accent/30 text-text'
+                  ? activeCls
                   : 'border-transparent text-muted hover:text-text hover:bg-panel2'
               }`}
             >
-              <span>{g}</span>
-              <span className="text-[11px] text-muted">{count}</span>
+              {t.label}
             </button>
           );
         })}
       </div>
 
-      <div className="flex justify-between items-center gap-3 mb-2.5">
-        <div className="text-[12.5px] text-muted">
-          Searching <span className="text-text font-medium">{league}</span> — {groupConfigs.length}{' '}
-          config{groupConfigs.length === 1 ? '' : 's'} in{' '}
-          <span className="text-text font-medium">{activeGroup}</span> ({configs.length} total)
-        </div>
-        <div className="flex items-center gap-2">
-          <button onClick={openNew} className={ghostBtn}>
-            + New config
-          </button>
-          <button onClick={exportFile} disabled={configs.length === 0} className={ghostBtn}>
-            Export .json
-          </button>
-          {onResetSeed ? (
-            <button
-              onClick={() => {
-                if (
-                  window.confirm(
-                    'Reset all trade configs back to the bundled seed? Your custom/edited trade configs will be replaced.'
-                  )
-                ) {
-                  onResetSeed();
-                }
-              }}
-              className={ghostBtn}
-            >
-              Reset seed
-            </button>
-          ) : null}
-        </div>
-      </div>
+      {tab === 'select' ? (
+        <>
+          <div className="flex items-center gap-1.5 flex-wrap pb-2.5 mb-3 border-b border-border">
+            {TRADE_GROUPS.map((g) => {
+              const active = g === activeGroup;
+              const count = countsByGroup[g] || 0;
+              return (
+                <button
+                  key={g}
+                  type="button"
+                  onClick={() => setActiveGroup(g)}
+                  className={`px-3 py-1.5 rounded-lg text-[12.5px] border flex items-center gap-1.5 transition-colors ${
+                    active
+                      ? 'bg-accent/[0.14] border-accent/30 text-text'
+                      : 'border-transparent text-muted hover:text-text hover:bg-panel2'
+                  }`}
+                >
+                  <span>{g}</span>
+                  <span className="text-[11px] text-muted">{count}</span>
+                </button>
+              );
+            })}
+          </div>
 
-      {!ready ? (
-        <EmptyState text="Loading…" />
-      ) : groupConfigs.length === 0 ? (
-        <EmptyState
-          text={`No saved configs in ${activeGroup} yet — add one with a trade payload.`}
+          <div className="flex justify-between items-center gap-3 mb-2.5 flex-wrap">
+            <div className="text-[12.5px] text-muted">
+              Searching <span className="text-text font-medium">{league}</span> —{' '}
+              {groupConfigs.length} config{groupConfigs.length === 1 ? '' : 's'} in{' '}
+              <span className="text-text font-medium">{activeGroup}</span> ({configs.length} total)
+            </div>
+            <div className="flex items-center gap-2">
+              <button onClick={openNew} className={ghostBtn}>
+                + New config
+              </button>
+              <button onClick={exportFile} disabled={configs.length === 0} className={ghostBtn}>
+                Export .json
+              </button>
+              {onResetSeed ? (
+                <button
+                  onClick={() => {
+                    if (
+                      window.confirm(
+                        'Reset all trade configs back to the bundled seed? Your custom/edited trade configs will be replaced.'
+                      )
+                    ) {
+                      onResetSeed();
+                    }
+                  }}
+                  className={ghostBtn}
+                >
+                  Reset seed
+                </button>
+              ) : null}
+            </div>
+          </div>
+
+          {!ready ? (
+            <EmptyState text="Loading…" />
+          ) : groupConfigs.length === 0 ? (
+            <EmptyState
+              text={`No saved configs in ${activeGroup} yet — add one with a trade payload.`}
+            />
+          ) : (
+            <div className="flex flex-col">
+              {own.length > 0 ? (
+                <>
+                  <div className={sectionLabel}>Your configs</div>
+                  <div className="flex flex-col gap-2.5">{own.map((c) => row(c, true))}</div>
+                </>
+              ) : null}
+
+              {bundled.length > 0 ? (
+                <>
+                  {own.length > 0 ? <div className={sectionLabel}>Bundled</div> : null}
+                  <div className="flex flex-col gap-2.5">{bundled.map((c) => row(c, false))}</div>
+                </>
+              ) : null}
+            </div>
+          )}
+        </>
+      ) : tab === 'addition' ? (
+        <AdditionTab
+          loading={additionLoading}
+          loadError={additionLoadError}
+          saved={savedAddition}
+          bundled={bundledAddition}
+          groups={allAdditionGroups}
+          selectedGroups={selectedGroups}
+          league={league}
+          statTexts={statTexts}
+          onToggleGroup={toggleGroup}
+          onClearGroups={clearGroups}
+          onAddGroup={onAddMakerGroup}
+          onRemoveGroup={onRemoveMakerGroup}
         />
       ) : (
-        <div className="flex flex-col">
-          {own.length > 0 ? (
-            <>
-              <div className={sectionLabel}>Your configs</div>
-              <div className="flex flex-col gap-3">{own.map((c) => row(c, true))}</div>
-            </>
-          ) : null}
-
-          {bundled.length > 0 ? (
-            <>
-              {own.length > 0 ? <div className={sectionLabel}>Bundled</div> : null}
-              <div className="flex flex-col gap-3">{bundled.map((c) => row(c, false))}</div>
-            </>
-          ) : null}
-        </div>
+        <ResultTab
+          baseConfig={baseConfig}
+          chosen={chosenAddition}
+          league={league}
+          statTexts={statTexts}
+          onSelectTrade={() => setTab('select')}
+          onOpenAddition={() => setTab('addition')}
+          onClearBase={() => setSelectedBaseId(null)}
+          onToggleGroup={toggleGroup}
+          onClearGroups={clearGroups}
+          onUpdateBase={onUpdate}
+          onSaveAsNew={({ name: newName, group: newGroup, payload }) => {
+            onAdd({ name: newName, group: newGroup, payload });
+            setActiveGroup(normalizeTradeGroup(newGroup));
+          }}
+        />
       )}
 
       <Modal
