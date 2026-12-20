@@ -527,11 +527,11 @@ function ChainCell({ label, title, value = '', tone = 'text-text', children }) {
 }
 
 /**
- * A round's amount cell: what the round works out to, and beside it the same
- * trade at its roundest — the smallest whole numbers in that ratio, so a round
- * buying 9.5 for 1 reads as one buying 19 for 2. Each box carries its own
- * caption; the pair is one suggestion, so both cells of a round show the same
- * two numbers, each its own side.
+ * A round's amount cell: what the round works out to, and beside it the closest
+ * whole-number trade in the same ratio at or below `spent` (or the smallest
+ * whole-number pair when `spent` is below one unit of that ratio). Each box
+ * carries its own caption; the pair is one suggestion, so both cells of a round
+ * show the same two numbers, each its own side.
  */
 function AmountCell({ label, title, current, suggested, hint }) {
   return (

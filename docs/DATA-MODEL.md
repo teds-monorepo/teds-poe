@@ -344,13 +344,13 @@ first item — and `goldPerProfit`: `totalGold` over that profit, the gold tied 
 for each one made, which is what makes two flips of different sizes comparable.
 "Gold" is whatever unit the cost list prices in; only the ratio matters.
 
-`roundAmounts({ got, spent })` answers a round's amounts at their roundest: the
-smallest whole numbers in the same ratio (9.5 for 1 is 19 for 2). It reads the
-ratio rather than the amounts, so the answer is the same whatever size the round
-is, and walks it as a continued fraction so it lands on the shortest fraction
-that matches instead of the long denominator scaling a decimal by tens gives.
-It is a suggestion the card shows beside the working — nothing stores it, and
-nothing is derived from it.
+`roundAmounts({ got, spent })` answers the closest whole-number trade in the
+same ratio whose spent side stays at or below `spent` (e.g. 42.86 for 100 at 3:7
+is 42 for 98), falling back to the smallest whole-number pair when `spent` is
+below one unit of that ratio (9.5 for 1 is 19 for 2). It walks the ratio as a
+continued fraction to find the shortest exact fraction, then scales it up to
+`floor(|spent| / k)` (at least 1). It is a suggestion the card shows beside the
+working — nothing stores it, and nothing is derived from it.
 
 Every figure is null until the inputs it needs are filled in — a round that can't
 be worked out carries null and so does every round after it, and `goldPerProfit`
@@ -372,8 +372,9 @@ the totals:
   typed amount and every later round's carried-over amount, read-only. Each
   amount cell carries two boxes, captioned for what they are — **get** beside
   **suggest get**, **spent** beside **suggest spent**: what the round works out
-  to, and `roundAmounts`' answer, the smallest whole numbers in the same ratio,
-  so a round buying 9.5 for 1 reads as one buying 19 for 2. It is one suggestion
+  to, and `roundAmounts`' answer — the closest whole-number trade in the same
+  ratio at or below `spent` (falling back to the smallest whole-number pair when
+  `spent` is below one unit, so 9.5 for 1 reads as 19 for 2). It is one suggestion
   for the round, so both cells show the same pair, each its own side.
 - the **totals**: `total cost`, `profit` (green or red) and `gold / profit`, with
   the group's remove button.
