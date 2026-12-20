@@ -20,11 +20,7 @@
       "run_at": "document_start"
     },
     {
-      "matches": [
-        "https://teds-poe.vercel.app/*",
-        "http://localhost/*",
-        "http://127.0.0.1/*"
-      ],
+      "matches": ["https://teds-poe.vercel.app/*", "http://localhost/*", "http://127.0.0.1/*"],
       "js": ["content.js"],
       "run_at": "document_idle"
     }

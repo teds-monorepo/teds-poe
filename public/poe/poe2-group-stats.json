@@ -1,278 +1,66 @@
 {
-  "[Prefix] Add Damage to Attacks T1": {
+  "[Suffix] Resistances T1": {
     "query": {
       "status": {
-        "option": "securable"
+        "option": "any"
       },
       "stats": [
         {
           "type": "count",
           "filters": [
             {
-              "id": "explicit.stat_3032590688",
+              "id": "explicit.stat_4220027924",
               "value": {
-                "min": 17
+                "min": 41
               },
               "disabled": false
             },
             {
-              "id": "explicit.stat_1754445556",
+              "id": "explicit.stat_1671376347",
               "value": {
-                "min": 30.5
+                "min": 41
               },
               "disabled": false
             },
             {
-              "id": "explicit.stat_4067062424",
+              "id": "explicit.stat_3372524247",
               "value": {
-                "min": 26.5
+                "min": 41
               },
               "disabled": false
             },
             {
-              "id": "explicit.stat_1573130764",
+              "id": "explicit.stat_2923486259",
               "value": {
-                "min": 31
-              },
-              "disabled": false
-            }
-          ],
-          "value": {
-            "min": 1
-          }
-        }
-      ]
-    },
-    "sort": {
-      "price": "asc"
-    }
-  },
-  "[Prefix] Add Damage to Attacks T2": {
-    "query": {
-      "status": {
-        "option": "securable"
-      },
-      "stats": [
-        {
-          "type": "count",
-          "filters": [
-            {
-              "id": "explicit.stat_3032590688",
-              "value": {
-                "min": 14
+                "min": 24
               },
               "disabled": false
             },
             {
-              "id": "explicit.stat_1754445556",
+              "id": "explicit.stat_2901986750",
               "value": {
-                "min": 24.5
+                "min": 15
               },
               "disabled": false
             },
             {
-              "id": "explicit.stat_4067062424",
+              "id": "explicit.stat_3465022881",
               "value": {
-                "min": 20.5
+                "min": 13
               },
               "disabled": false
             },
             {
-              "id": "explicit.stat_1573130764",
+              "id": "explicit.stat_3393628375",
               "value": {
-                "min": 26.5
-              },
-              "disabled": false
-            }
-          ],
-          "value": {
-            "min": 1
-          }
-        }
-      ]
-    },
-    "sort": {
-      "price": "asc"
-    }
-  },
-  "[Prefix] Add Damage (1H/Bow) T1": {
-    "query": {
-      "status": {
-        "option": "securable"
-      },
-      "stats": [
-        {
-          "type": "count",
-          "filters": [
-            {
-              "id": "explicit.stat_1940865751",
-              "value": {
-                "min": 35
+                "min": 13
               },
               "disabled": false
             },
             {
-              "id": "explicit.stat_3336890334",
+              "id": "explicit.stat_378817135",
               "value": {
-                "min": 101.5
-              },
-              "disabled": false
-            },
-            {
-              "id": "explicit.stat_709508406",
-              "value": {
-                "min": 110.5
-              },
-              "disabled": false
-            },
-            {
-              "id": "explicit.stat_1037193709",
-              "value": {
-                "min": 91
-              },
-              "disabled": false
-            }
-          ],
-          "value": {
-            "min": 1
-          }
-        }
-      ]
-    },
-    "sort": {
-      "price": "asc"
-    }
-  },
-  "[Prefix] Add Damage (1H/Bow) T2": {
-    "query": {
-      "status": {
-        "option": "securable"
-      },
-      "stats": [
-        {
-          "type": "count",
-          "filters": [
-            {
-              "id": "explicit.stat_1940865751",
-              "value": {
-                "min": 28.5
-              },
-              "disabled": false
-            },
-            {
-              "id": "explicit.stat_3336890334",
-              "value": {
-                "min": 79
-              },
-              "disabled": false
-            },
-            {
-              "id": "explicit.stat_709508406",
-              "value": {
-                "min": 81.5
-              },
-              "disabled": false
-            },
-            {
-              "id": "explicit.stat_1037193709",
-              "value": {
-                "min": 69
-              },
-              "disabled": false
-            }
-          ],
-          "value": {
-            "min": 1
-          }
-        }
-      ]
-    },
-    "sort": {
-      "price": "asc"
-    }
-  },
-  "[Prefix] Add Damage (2H) T1": {
-    "query": {
-      "status": {
-        "option": "securable"
-      },
-      "stats": [
-        {
-          "type": "count",
-          "filters": [
-            {
-              "id": "explicit.stat_1940865751",
-              "value": {
-                "min": 46
-              },
-              "disabled": false
-            },
-            {
-              "id": "explicit.stat_3336890334",
-              "value": {
-                "min": 142
-              },
-              "disabled": false
-            },
-            {
-              "id": "explicit.stat_709508406",
-              "value": {
-                "min": 155
-              },
-              "disabled": false
-            },
-            {
-              "id": "explicit.stat_1037193709",
-              "value": {
-                "min": 128
-              },
-              "disabled": false
-            }
-          ],
-          "value": {
-            "min": 1
-          }
-        }
-      ]
-    },
-    "sort": {
-      "price": "asc"
-    }
-  },
-  "[Prefix] Add Damage (2H) T2": {
-    "query": {
-      "status": {
-        "option": "securable"
-      },
-      "stats": [
-        {
-          "type": "count",
-          "filters": [
-            {
-              "id": "explicit.stat_1940865751",
-              "value": {
-                "min": 36.5
-              },
-              "disabled": false
-            },
-            {
-              "id": "explicit.stat_3336890334",
-              "value": {
-                "min": 110
-              },
-              "disabled": false
-            },
-            {
-              "id": "explicit.stat_709508406",
-              "value": {
-                "min": 117.5
-              },
-              "disabled": false
-            },
-            {
-              "id": "explicit.stat_1037193709",
-              "value": {
-                "min": 96
+                "min": 13
               },
               "disabled": false
             }
@@ -363,7 +151,7 @@
       "price": "asc"
     }
   },
-  "[Suffix] Resistances T1": {
+  "[Suffix] Resistances T3": {
     "query": {
       "status": {
         "option": "any"
@@ -375,35 +163,35 @@
             {
               "id": "explicit.stat_4220027924",
               "value": {
-                "min": 41
+                "min": 31
               },
               "disabled": false
             },
             {
               "id": "explicit.stat_1671376347",
               "value": {
-                "min": 41
+                "min": 31
               },
               "disabled": false
             },
             {
               "id": "explicit.stat_3372524247",
               "value": {
-                "min": 41
+                "min": 31
               },
               "disabled": false
             },
             {
               "id": "explicit.stat_2923486259",
               "value": {
-                "min": 24
+                "min": 16
               },
               "disabled": false
             },
             {
               "id": "explicit.stat_2901986750",
               "value": {
-                "min": 15
+                "min": 9
               },
               "disabled": false
             },
@@ -434,54 +222,6 @@
           }
         }
       ]
-    },
-    "sort": {
-      "price": "asc"
-    }
-  },
-  "[Implicit] Ring Base": {
-    "query": {
-      "filters": {
-        "type_filters": {
-          "filters": {
-            "category": {
-              "option": "accessory.ring"
-            }
-          }
-        }
-      },
-      "stats": [
-        {
-          "filters": [],
-          "type": "and"
-        },
-        {
-          "filters": [
-            {
-              "id": "implicit.stat_4220027924"
-            },
-            {
-              "id": "implicit.stat_1671376347"
-            },
-            {
-              "id": "implicit.stat_3372524247"
-            },
-            {
-              "id": "implicit.stat_2923486259"
-            },
-            {
-              "id": "implicit.stat_2901986750"
-            }
-          ],
-          "type": "count",
-          "value": {
-            "min": 1
-          }
-        }
-      ],
-      "status": {
-        "option": "securable"
-      }
     },
     "sort": {
       "price": "asc"
@@ -783,6 +523,4411 @@
             },
             {
               "id": "enchant.stat_2954116742|10315"
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Belt] Prefix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 140
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 105
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_809229260",
+              "value": {
+                "min": 160
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3489782002",
+              "value": {
+                "min": 48
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_821241191",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2222186378",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2881298780",
+              "value": {
+                "min": 100
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Belt] Prefix T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 120
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 90
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_809229260",
+              "value": {
+                "min": 128
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3489782002",
+              "value": {
+                "min": 42
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_821241191",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2222186378",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2881298780",
+              "value": {
+                "min": 75
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Belt] Prefix T3": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 100
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_809229260",
+              "value": {
+                "min": 96
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3489782002",
+              "value": {
+                "min": 34
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_821241191",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2222186378",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2881298780",
+              "value": {
+                "min": 50
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Belt] Suffix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 24
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2582079000",
+              "value": {
+                "min": 2
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1389754388",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3585532255",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1570770415",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1836676211",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_644456512",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_915769802",
+              "value": {
+                "min": 160
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3325883026",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -35
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Belt] Suffix T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2582079000",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1389754388",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3585532255",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1570770415",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1836676211",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_644456512",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_915769802",
+              "value": {
+                "min": 120
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3325883026",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -30
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Belt] Suffix T3": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 16
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2582079000",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1389754388",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3585532255",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1570770415",
+              "value": {
+                "min": 10
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1836676211",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_644456512",
+              "value": {
+                "min": 10
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_915769802",
+              "value": {
+                "min": 90
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3325883026",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -25
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Belt] Minion Prefix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_770672621",
+              "value": {
+                "min": 27
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2639966148",
+              "value": {
+                "min": 10
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3742865955",
+              "value": {
+                "min": 53
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_54812069",
+              "value": {
+                "min": 5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1589917703",
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Belt] Minion Suffix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_2162097452",
+              "value": {
+                "min": 2
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_174664100",
+              "value": {
+                "min": 14
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1805633363",
+              "value": {
+                "min": 7
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_999511066",
+              "value": {
+                "min": 35
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3249412463",
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3091578504",
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1423639565",
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Ring] Implicit Base": {
+    "query": {
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "accessory.ring"
+            }
+          }
+        }
+      },
+      "stats": [
+        {
+          "filters": [],
+          "type": "and"
+        },
+        {
+          "filters": [
+            {
+              "id": "implicit.stat_4220027924"
+            },
+            {
+              "id": "implicit.stat_1671376347"
+            },
+            {
+              "id": "implicit.stat_3372524247"
+            },
+            {
+              "id": "implicit.stat_2923486259"
+            },
+            {
+              "id": "implicit.stat_2901986750"
+            }
+          ],
+          "type": "count",
+          "value": {
+            "min": 1
+          }
+        }
+      ],
+      "status": {
+        "option": "securable"
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Ring] Prefix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 120
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 165
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2144192055",
+              "value": {
+                "min": 203
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_803737631",
+              "value": {
+                "min": 347
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3032590688",
+              "value": {
+                "min": 17
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1573130764",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4067062424",
+              "value": {
+                "min": 26.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1754445556",
+              "value": {
+                "min": 30.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3962278098",
+              "value": {
+                "min": 35
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3291658075",
+              "value": {
+                "min": 35
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2231156303",
+              "value": {
+                "min": 35
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_736967255",
+              "value": {
+                "min": 35
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3917489142",
+              "value": {
+                "min": 16
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Ring] Prefix T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 100
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 150
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2144192055",
+              "value": {
+                "min": 175
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_803737631",
+              "value": {
+                "min": 237
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3032590688",
+              "value": {
+                "min": 14
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1573130764",
+              "value": {
+                "min": 26.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4067062424",
+              "value": {
+                "min": 20.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1754445556",
+              "value": {
+                "min": 24.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3962278098",
+              "value": {
+                "min": 29
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3291658075",
+              "value": {
+                "min": 29
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2231156303",
+              "value": {
+                "min": 29
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_736967255",
+              "value": {
+                "min": 29
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3917489142",
+              "value": {
+                "min": 12
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Ring] Prefix T3": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 125
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2144192055",
+              "value": {
+                "min": 142
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_803737631",
+              "value": {
+                "min": 168
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3032590688",
+              "value": {
+                "min": 10.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1573130764",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4067062424",
+              "value": {
+                "min": 18
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1754445556",
+              "value": {
+                "min": 21
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3962278098",
+              "value": {
+                "min": 23
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3291658075",
+              "value": {
+                "min": 23
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2231156303",
+              "value": {
+                "min": 23
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_736967255",
+              "value": {
+                "min": 23
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3917489142",
+              "value": {
+                "min": 8
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Ring] Suffix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3261801346",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_328541901",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1379411836",
+              "value": {
+                "min": 11
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 24
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2901986750",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2891184298",
+              "value": {
+                "min": 19
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_789117908",
+              "value": {
+                "min": 60
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3325883026",
+              "value": {
+                "min": 13.1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3917489142",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3695891184",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1368271171",
+              "value": {
+                "min": 21
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2557965901",
+              "value": {
+                "min": 7
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_707457662",
+              "value": {
+                "min": 6
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Ring] Suffix T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3261801346",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_328541901",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1379411836",
+              "value": {
+                "min": 8
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2901986750",
+              "value": {
+                "min": 12
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2891184298",
+              "value": {
+                "min": 17
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_789117908",
+              "value": {
+                "min": 50
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3325883026",
+              "value": {
+                "min": 9.1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3917489142",
+              "value": {
+                "min": 11
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3695891184",
+              "value": {
+                "min": 29
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1368271171",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2557965901",
+              "value": {
+                "min": 6
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_707457662",
+              "value": {
+                "min": 5
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Ring] Suffix T3": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3261801346",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_328541901",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1379411836",
+              "value": {
+                "min": 5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 16
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2901986750",
+              "value": {
+                "min": 9
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2891184298",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_789117908",
+              "value": {
+                "min": 40
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3325883026",
+              "value": {
+                "min": 6.1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3917489142",
+              "value": {
+                "min": 6
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3695891184",
+              "value": {
+                "min": 19
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1368271171",
+              "value": {
+                "min": 10
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2557965901",
+              "value": {
+                "min": 6
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_707457662",
+              "value": {
+                "min": 5
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Ring] Minion Prefix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_1589917703",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_770672621",
+              "value": {
+                "min": 27
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2337295272",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_195270549",
+              "value": {
+                "min": 2
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_953593695",
+              "value": {
+                "min": 35
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Ring] Minion Suffix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3091578504",
+              "value": {
+                "min": 9
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_491450213",
+              "value": {
+                "min": 45
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1854213750",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1423639565",
+              "value": {
+                "min": 23
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_73032170",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1691403182",
+              "value": {
+                "min": 21
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1058934731",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Amulet] Prefix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 140
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 105
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3489782002",
+              "value": {
+                "min": 48
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_983749596",
+              "value": {
+                "min": 6
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2748665614",
+              "value": {
+                "min": 6
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2482852589",
+              "value": {
+                "min": 40
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2866361420",
+              "value": {
+                "min": 40
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2106365538",
+              "value": {
+                "min": 40
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2974417149",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3981240776",
+              "value": {
+                "min": 45
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3917489142",
+              "value": {
+                "min": 22
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Amulet] Prefix T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 120
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 90
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3489782002",
+              "value": {
+                "min": 42
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_983749596",
+              "value": {
+                "min": 5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2748665614",
+              "value": {
+                "min": 5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2482852589",
+              "value": {
+                "min": 32
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2866361420",
+              "value": {
+                "min": 32
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2106365538",
+              "value": {
+                "min": 32
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2974417149",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3981240776",
+              "value": {
+                "min": 35
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3917489142",
+              "value": {
+                "min": 19
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Amulet] Prefix T3": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 100
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3489782002",
+              "value": {
+                "min": 34
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_983749596",
+              "value": {
+                "min": 3
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2748665614",
+              "value": {
+                "min": 3
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2482852589",
+              "value": {
+                "min": 26
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2866361420",
+              "value": {
+                "min": 26
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2106365538",
+              "value": {
+                "min": 26
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2974417149",
+              "value": {
+                "min": 22
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3981240776",
+              "value": {
+                "min": 30
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3917489142",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Amulet] Suffix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_1202301673",
+              "value": {
+                "min": 3
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_9187492",
+              "value": {
+                "min": 3
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_124131830",
+              "value": {
+                "min": 3
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2162097452",
+              "value": {
+                "min": 3
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3261801346",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_328541901",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1379411836",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 24
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2901986750",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2891184298",
+              "value": {
+                "min": 14
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_587431675",
+              "value": {
+                "min": 30
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3556824919",
+              "value": {
+                "min": 30
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_789117908",
+              "value": {
+                "min": 60
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3325883026",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -35
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Amulet] Suffix T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_1202301673",
+              "value": {
+                "min": 2
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_9187492",
+              "value": {
+                "min": 2
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_124131830",
+              "value": {
+                "min": 2
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2162097452",
+              "value": {
+                "min": 2
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3261801346",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_328541901",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1379411836",
+              "value": {
+                "min": 12
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2901986750",
+              "value": {
+                "min": 12
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2891184298",
+              "value": {
+                "min": 11
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_587431675",
+              "value": {
+                "min": 24
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3556824919",
+              "value": {
+                "min": 24
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_789117908",
+              "value": {
+                "min": 50
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3325883026",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -30
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Amulet] Suffix T3": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_1202301673",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_9187492",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_124131830",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2162097452",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3261801346",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_328541901",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1379411836",
+              "value": {
+                "min": 9
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 16
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2901986750",
+              "value": {
+                "min": 9
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2891184298",
+              "value": {
+                "min": 9
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_587431675",
+              "value": {
+                "min": 19
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3556824919",
+              "value": {
+                "min": 19
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_789117908",
+              "value": {
+                "min": 40
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3325883026",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -25
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Amulet] Minion Prefix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3981240776",
+              "value": {
+                "min": 45
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2337295272",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Amulet] Minion Suffix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_2162097452",
+              "value": {
+                "min": 3
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1691403182",
+              "value": {
+                "min": 12
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Gloves (STR)] Prefix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 140
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3484657501",
+              "value": {
+                "min": 160
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1062208444",
+              "value": {
+                "min": 92
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3032590688",
+              "value": {
+                "min": 17
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1573130764",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4067062424",
+              "value": {
+                "min": 26.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1754445556",
+              "value": {
+                "min": 30.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_803737631",
+              "value": {
+                "min": 451
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Gloves (STR)] Prefix T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 120
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3484657501",
+              "value": {
+                "min": 128
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1062208444",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3032590688",
+              "value": {
+                "min": 14
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1573130764",
+              "value": {
+                "min": 26.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4067062424",
+              "value": {
+                "min": 20.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1754445556",
+              "value": {
+                "min": 24.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_803737631",
+              "value": {
+                "min": 347
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Gloves (STR)] Prefix T3": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 100
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3484657501",
+              "value": {
+                "min": 99
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1062208444",
+              "value": {
+                "min": 68
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3032590688",
+              "value": {
+                "min": 10.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1573130764",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4067062424",
+              "value": {
+                "min": 18
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1754445556",
+              "value": {
+                "min": 21
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_803737631",
+              "value": {
+                "min": 237
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Gloves (STR)] Suffix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 24
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_681332047",
+              "value": {
+                "min": 14
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_9187492",
+              "value": {
+                "min": 2
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2557965901",
+              "value": {
+                "min": 5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3362812763",
+              "value": {
+                "min": 44
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -35
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Gloves (STR)] Suffix T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_681332047",
+              "value": {
+                "min": 11
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_9187492",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2557965901",
+              "value": {
+                "min": 4
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3362812763",
+              "value": {
+                "min": 38
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -30
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Gloves (STR)] Suffix T3": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 16
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_681332047",
+              "value": {
+                "min": 8
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_9187492",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2557965901",
+              "value": {
+                "min": 3
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3362812763",
+              "value": {
+                "min": 32
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -25
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Boots (STR)] Prefix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_2250533757",
+              "value": {
+                "min": 35
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 140
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3484657501",
+              "value": {
+                "min": 160
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1062208444",
+              "value": {
+                "min": 92
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3917489142",
+              "value": {
+                "min": 22
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Boots (STR)] Prefix T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_2250533757",
+              "value": {
+                "min": 30
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 120
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3484657501",
+              "value": {
+                "min": 128
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1062208444",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3917489142",
+              "value": {
+                "min": 19
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Boots (STR)] Prefix T3": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_2250533757",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 100
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3484657501",
+              "value": {
+                "min": 99
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1062208444",
+              "value": {
+                "min": 68
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3917489142",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Boots (STR)] Suffix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 24
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3362812763",
+              "value": {
+                "min": 44
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_915769802",
+              "value": {
+                "min": 95
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3325883026",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -35
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Boots (STR)] Suffix T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3362812763",
+              "value": {
+                "min": 38
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_915769802",
+              "value": {
+                "min": 64
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3325883026",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -30
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Boots (STR)] Suffix T3": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 16
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3362812763",
+              "value": {
+                "min": 32
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_915769802",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3325883026",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -25
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Sceptre] Prefix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3984865854",
+              "value": {
+                "min": 61
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2162097452",
+              "value": {
+                "min": 4
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1798257884",
+              "value": {
+                "min": 105
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 150
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1574590649",
+              "value": {
+                "min": 17
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_849987426",
+              "value": {
+                "min": 32
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2347036682",
+              "value": {
+                "min": 26.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2854751904",
+              "value": {
+                "min": 30.5
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Sceptre] Prefix T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3984865854",
+              "value": {
+                "min": 56
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2162097452",
+              "value": {
+                "min": 3
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1798257884",
+              "value": {
+                "min": 90
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 125
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1574590649",
+              "value": {
+                "min": 14
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_849987426",
+              "value": {
+                "min": 25.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2347036682",
+              "value": {
+                "min": 20.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2854751904",
+              "value": {
+                "min": 24.5
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Sceptre] Prefix T3": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3984865854",
+              "value": {
+                "min": 51
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2162097452",
+              "value": {
+                "min": 2
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1798257884",
+              "value": {
+                "min": 75
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 105
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1574590649",
+              "value": {
+                "min": 10.5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_849987426",
+              "value": {
+                "min": 22
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2347036682",
+              "value": {
+                "min": 18
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2854751904",
+              "value": {
+                "min": 21
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Sceptre] Suffix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_328541901",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3850614073",
+              "value": {
+                "min": 17
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -35
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4010677958",
+              "value": {
+                "min": 29.1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_789117908",
+              "value": {
+                "min": 60
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1998951374",
+              "value": {
+                "min": 14
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_289128254",
+              "value": {
+                "min": 17
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1250712710",
+              "value": {
+                "min": 35
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3057012405",
+              "value": {
+                "min": 35
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1263695895",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_101878827",
+              "value": {
+                "min": 66
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_770672621",
+              "value": {
+                "min": 46
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Sceptre] Suffix T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_328541901",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3850614073",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -30
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4010677958",
+              "value": {
+                "min": 23.1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_789117908",
+              "value": {
+                "min": 50
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1998951374",
+              "value": {
+                "min": 11
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_289128254",
+              "value": {
+                "min": 13
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1250712710",
+              "value": {
+                "min": 30
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3057012405",
+              "value": {
+                "min": 30
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1263695895",
+              "value": {
+                "min": 10
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_101878827",
+              "value": {
+                "min": 56
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_770672621",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Sceptre] Suffix T3": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_328541901",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3850614073",
+              "value": {
+                "min": 12
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4010677958",
+              "value": {
+                "min": 18.1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_789117908",
+              "value": {
+                "min": 40
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1998951374",
+              "value": {
+                "min": 8
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_289128254",
+              "value": {
+                "min": 9
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1250712710",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3057012405",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1263695895",
+              "value": {
+                "min": 5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_101878827",
+              "value": {
+                "min": 46
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_770672621",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Tower Shield] Prefix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 180
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3484657501",
+              "value": {
+                "min": 249
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1062208444",
+              "value": {
+                "min": 101
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2481353198",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2881298780",
+              "value": {
+                "min": 126.5
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Tower Shield] Prefix T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 160
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3484657501",
+              "value": {
+                "min": 222
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1062208444",
+              "value": {
+                "min": 92
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2481353198",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2881298780",
+              "value": {
+                "min": 81
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Tower Shield] Prefix T3": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 140
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3484657501",
+              "value": {
+                "min": 191
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1062208444",
+              "value": {
+                "min": 80
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2481353198",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2881298780",
+              "value": {
+                "min": 50.5
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Tower Shield] Suffix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 41
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 24
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -35
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_915769802",
+              "value": {
+                "min": 254
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3771516363",
+              "value": {
+                "min": 8
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4095671657",
+              "value": {
+                "min": 3
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3676141501",
+              "value": {
+                "min": 3
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1011760251",
+              "value": {
+                "min": 3
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1301765461",
+              "value": {
+                "min": 3
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1978899297",
+              "value": {
+                "min": 2
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3362812763",
+              "value": {
+                "min": 44
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Tower Shield] Suffix T2": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 20
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -30
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_915769802",
+              "value": {
+                "min": 207
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3771516363",
+              "value": {
+                "min": 7
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4095671657",
+              "value": {
+                "min": 2
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3676141501",
+              "value": {
+                "min": 2
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1011760251",
+              "value": {
+                "min": 2
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1301765461",
+              "value": {
+                "min": 2
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1978899297",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3362812763",
+              "value": {
+                "min": 38
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Tower Shield] Suffix T3": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1671376347",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2923486259",
+              "value": {
+                "min": 16
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_915769802",
+              "value": {
+                "min": 164
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3771516363",
+              "value": {
+                "min": 6
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_4095671657",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3676141501",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1011760251",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1301765461",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1978899297",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3362812763",
+              "value": {
+                "min": 32
+              },
+              "disabled": false
             }
           ],
           "value": {

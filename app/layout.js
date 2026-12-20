@@ -2,7 +2,8 @@ import './globals.css';
 
 export const metadata = {
   title: "Ted's POE Tools",
-  description: 'Path of Exile 2 trade helpers: saved searches, Maker and Exchange.',
+  description:
+    'Path of Exile 2 trade helpers: saved searches, Addition groups, Enchant Notable, Skill Gem, Socket and Exchange.',
 };
 
 export default function RootLayout({ children }) {

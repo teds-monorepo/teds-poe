@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import Modal from '@/components/Modal';
 import { createZip, downloadBlob } from '@/lib/zip';
 import {
@@ -29,6 +29,7 @@ export default function SystemPanel({
   exchangeCosts,
   duoGroups,
   tripleGroups,
+  socketFavorites,
   poeLeague,
   onReplace,
 }) {
@@ -42,6 +43,9 @@ export default function SystemPanel({
   const [zipNote, setZipNote] = useState('');
   const [zipError, setZipError] = useState('');
   const fileRef = useRef(null);
+  const copyTimer = useRef(null);
+
+  useEffect(() => () => clearTimeout(copyTimer.current), []);
 
   const summary = useMemo(
     () =>
@@ -51,9 +55,10 @@ export default function SystemPanel({
         exchangeCosts,
         duoGroups,
         tripleGroups,
+        socketFavorites,
         poeLeague,
       }),
-    [tradeConfigs, makerGroups, exchangeCosts, duoGroups, tripleGroups, poeLeague]
+    [tradeConfigs, makerGroups, exchangeCosts, duoGroups, tripleGroups, socketFavorites, poeLeague]
   );
 
   // Derived, so the export always mirrors what's stored right now.
@@ -65,9 +70,10 @@ export default function SystemPanel({
         exchangeCosts,
         duoGroups,
         tripleGroups,
+        socketFavorites,
         poeLeague,
       }),
-    [tradeConfigs, makerGroups, exchangeCosts, duoGroups, tripleGroups, poeLeague]
+    [tradeConfigs, makerGroups, exchangeCosts, duoGroups, tripleGroups, socketFavorites, poeLeague]
   );
   const exportedText = useMemo(() => JSON.stringify(exported, null, 2), [exported]);
 
@@ -95,8 +101,9 @@ export default function SystemPanel({
 
   async function copyExport() {
     if (await copyText(exportedText)) {
+      clearTimeout(copyTimer.current);
       setCopied(true);
-      setTimeout(() => setCopied(false), 1500);
+      copyTimer.current = setTimeout(() => setCopied(false), 1500);
     }
   }
 
@@ -148,10 +155,11 @@ export default function SystemPanel({
     setNote(
       [
         `Imported ${count} config${count === 1 ? '' : 's'}`,
-        part(preview.makerGroups, 'Maker groups kept', 'Maker groups'),
+        part(preview.makerGroups, 'Addition groups kept', 'Addition groups'),
         part(preview.exchangeCosts, 'exchange costs kept', 'exchange items'),
         part(preview.duoGroups, 'Duo groups kept', 'Duo groups'),
         part(preview.tripleGroups, 'Triple groups kept', 'Triple groups'),
+        part(preview.socketFavorites, 'socket favorites kept', 'socket favorites'),
         preview.poeLeague,
       ].join(' · ')
     );

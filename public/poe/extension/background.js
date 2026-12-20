@@ -12,7 +12,7 @@
  * If that shape changes, this reader has to change with it.
  */
 function constant(script, name) {
-  const match = script.match(new RegExp(`^\\s*const ${name} = (.+);\\s*$`, "m"));
+  const match = script.match(new RegExp(`^\\s*const ${name} = (.+);\\s*$`, 'm'));
   if (!match) throw new Error(`Could not read "${name}" from the snippet.`);
   try {
     return JSON.parse(match[1]);
@@ -21,20 +21,30 @@ function constant(script, name) {
   }
 }
 
+const TRADE_API_PREFIX = 'https://www.pathofexile.com/api/trade2/search/';
+const TRADE_URL_PREFIX = 'https://www.pathofexile.com/trade2/search/';
+
 async function runTradeScript(script) {
-  const url = constant(script, "url");
-  const api = constant(script, "api");
-  const payload = constant(script, "payload");
+  const url = constant(script, 'url');
+  const api = constant(script, 'api');
+  const payload = constant(script, 'payload');
+
+  if (typeof api !== 'string' || !api.startsWith(TRADE_API_PREFIX)) {
+    throw new Error('Refusing to call a non-trade API URL.');
+  }
+  if (typeof url !== 'string' || !url.startsWith(TRADE_URL_PREFIX)) {
+    throw new Error('Refusing to open a non-trade search URL.');
+  }
 
   const res = await fetch(api, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(payload),
   });
   if (!res.ok) throw new Error(`Trade API returned HTTP ${res.status}.`);
 
   const data = await res.json();
-  if (!data || !data.id) throw new Error("Trade API returned no search id.");
+  if (!data || !data.id) throw new Error('Trade API returned no search id.');
 
   const results = `${url}/${data.id}`;
   await chrome.tabs.create({ url: results });
@@ -47,31 +57,31 @@ async function runTradeScript(script) {
  * searches, and a second copy here would only need its own sync rules.
  */
 async function saveCapture(capture) {
-  if (!capture || typeof capture !== "object" || !capture.payload || !capture.payload.query) {
-    throw new Error("The captured search had no query.");
+  if (!capture || typeof capture !== 'object' || !capture.payload || !capture.payload.query) {
+    throw new Error('The captured search had no query.');
   }
 
   await chrome.storage.local.set({ capturedSearch: { ...capture, at: new Date().toISOString() } });
-  return { league: capture.league || "" };
+  return { league: capture.league || '' };
 }
 
-const LEAGUES_ENDPOINT = "https://www.pathofexile.com/api/trade2/data/leagues";
-const STATS_ENDPOINT = "https://www.pathofexile.com/api/trade2/data/stats";
+const LEAGUES_ENDPOINT = 'https://www.pathofexile.com/api/trade2/data/leagues';
+const STATS_ENDPOINT = 'https://www.pathofexile.com/api/trade2/data/stats';
 const STATS_TTL_MS = 6 * 60 * 60 * 1000;
 let statsTable = null;
 
 async function fetchPoe2Leagues() {
   const res = await fetch(LEAGUES_ENDPOINT, {
-    cache: "no-store",
-    headers: { Accept: "application/json" },
+    cache: 'no-store',
+    headers: { Accept: 'application/json' },
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
 
   const data = await res.json();
   const leagues = (data.result || [])
-    .filter((l) => l && l.realm === "poe2" && l.id)
+    .filter((l) => l && l.realm === 'poe2' && l.id)
     .map((l) => l.id);
-  if (leagues.length === 0) throw new Error("No poe2 leagues returned");
+  if (leagues.length === 0) throw new Error('No poe2 leagues returned');
   return { leagues };
 }
 
@@ -79,8 +89,8 @@ async function loadStatsTable() {
   if (statsTable && Date.now() - statsTable.at < STATS_TTL_MS) return statsTable.map;
 
   const res = await fetch(STATS_ENDPOINT, {
-    cache: "no-store",
-    headers: { Accept: "application/json" },
+    cache: 'no-store',
+    headers: { Accept: 'application/json' },
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
 
@@ -91,7 +101,7 @@ async function loadStatsTable() {
       if (entry && entry.id) map[entry.id] = entry.text;
     }
   }
-  if (Object.keys(map).length === 0) throw new Error("No stats returned");
+  if (Object.keys(map).length === 0) throw new Error('No stats returned');
 
   statsTable = { at: Date.now(), map };
   return map;
@@ -99,7 +109,7 @@ async function loadStatsTable() {
 
 async function fetchPoe2StatTexts(ids) {
   const wanted = [
-    ...new Set((Array.isArray(ids) ? ids : []).filter((id) => typeof id === "string" && id)),
+    ...new Set((Array.isArray(ids) ? ids : []).filter((id) => typeof id === 'string' && id)),
   ];
   if (wanted.length === 0) return { texts: {} };
 
@@ -114,7 +124,7 @@ async function fetchPoe2StatTexts(ids) {
 chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
   if (!msg) return;
 
-  if (msg.type === "RUN_TRADE_SCRIPT") {
+  if (msg.type === 'RUN_TRADE_SCRIPT') {
     runTradeScript(msg.script)
       .then((result) => sendResponse({ ok: true, ...result }))
       .catch((e) => sendResponse({ ok: false, error: e.message }));
@@ -123,24 +133,24 @@ chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
     return true;
   }
 
-  if (msg.type === "SAVE_CAPTURE") {
+  if (msg.type === 'SAVE_CAPTURE') {
     saveCapture(msg.capture)
       .then((result) => sendResponse({ ok: true, ...result }))
       .catch((e) => sendResponse({ ok: false, error: e.message }));
     return true;
   }
 
-  if (msg.type === "FETCH_POE2_LEAGUES") {
+  if (msg.type === 'FETCH_POE2_LEAGUES') {
     fetchPoe2Leagues()
       .then((result) => sendResponse({ ok: true, ...result }))
-      .catch((e) => sendResponse({ ok: false, reason: e.message || "Request failed" }));
+      .catch((e) => sendResponse({ ok: false, reason: e.message || 'Request failed' }));
     return true;
   }
 
-  if (msg.type === "FETCH_POE2_STAT_TEXTS") {
+  if (msg.type === 'FETCH_POE2_STAT_TEXTS') {
     fetchPoe2StatTexts(msg.ids)
       .then((result) => sendResponse({ ok: true, ...result }))
-      .catch((e) => sendResponse({ ok: false, reason: e.message || "Request failed", texts: {} }));
+      .catch((e) => sendResponse({ ok: false, reason: e.message || 'Request failed', texts: {} }));
     return true;
   }
 });

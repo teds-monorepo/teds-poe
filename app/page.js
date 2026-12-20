@@ -230,6 +230,7 @@ export default function PoePage() {
               exchangeCosts={exchangeCosts}
               duoGroups={duoGroups}
               tripleGroups={tripleGroups}
+              socketFavorites={socketFavorites}
               poeLeague={poeLeague}
               onReplace={replacePoeData}
             />

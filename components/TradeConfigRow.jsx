@@ -143,15 +143,12 @@ export default function TradeConfigRow({
   groups,
   selected,
   onSelect,
-  onCopy,
-  onOpenExtension,
   onDelete,
   onEdit,
   onGroupChange,
   onGroupRemove,
   onFilterChange,
   onFilterRemove,
-  copied,
 }) {
   // Filters stay hidden until asked for, so a list of configs reads as a list
   // of names rather than a wall of stat rows.
@@ -201,26 +198,6 @@ export default function TradeConfigRow({
         >
           Edit
         </button>
-        {onCopy ? (
-          <button
-            onClick={() => onCopy(config)}
-            className={`flex-shrink-0 px-2.5 py-1.5 rounded-lg text-[12.5px] ${
-              copied
-                ? 'bg-transparent border border-accent2/40 text-accent2'
-                : 'bg-transparent border border-border text-muted hover:text-text'
-            }`}
-          >
-            {copied ? 'Copied' : 'Copy'}
-          </button>
-        ) : null}
-        {onOpenExtension ? (
-          <button
-            onClick={() => onOpenExtension(config)}
-            className="flex-shrink-0 bg-accent text-white font-medium px-3 py-1.5 rounded-lg text-[12.5px]"
-          >
-            Open With Extensions
-          </button>
-        ) : null}
         {onDelete ? (
           <div
             title="Delete this config"

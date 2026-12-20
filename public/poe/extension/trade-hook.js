@@ -11,7 +11,7 @@
   if (window.__tedsPoeHook) return;
   window.__tedsPoeHook = true;
 
-  const EVENT = "TEDSTOOLS_CAPTURE";
+  const EVENT = 'TEDSTOOLS_CAPTURE';
   // /api/trade2/search/<realm>/<league> — the POST that actually runs a search.
   const SEARCH_RE = /\/api\/trade2\/search\/([^/?#]+)\/([^/?#]+)/;
 
@@ -21,7 +21,7 @@
 
     // A stream or FormData can't be read without disturbing the request, and
     // would not be a trade payload anyway.
-    if (typeof body !== "string") return;
+    if (typeof body !== 'string') return;
 
     let payload;
     try {
@@ -29,7 +29,7 @@
     } catch (e) {
       return;
     }
-    if (!payload || typeof payload !== "object" || typeof payload.query !== "object") return;
+    if (!payload || typeof payload !== 'object' || typeof payload.query !== 'object') return;
 
     try {
       // detail must be a primitive: an object created in this world is not
@@ -49,12 +49,12 @@
   }
 
   const origFetch = window.fetch;
-  if (typeof origFetch === "function") {
+  if (typeof origFetch === 'function') {
     window.fetch = function (input, init) {
       try {
-        const url = typeof input === "string" ? input : input && input.url;
-        const method = (init && init.method) || "GET";
-        if (String(method).toUpperCase() === "POST") capture(url, init && init.body);
+        const url = typeof input === 'string' ? input : input && input.url;
+        const method = (init && init.method) || 'GET';
+        if (String(method).toUpperCase() === 'POST') capture(url, init && init.body);
       } catch (e) {
         /* ignore */
       }
@@ -76,7 +76,7 @@
 
   XMLHttpRequest.prototype.send = function (body) {
     try {
-      if (this.__tedsPoe && this.__tedsPoe.method === "POST") {
+      if (this.__tedsPoe && this.__tedsPoe.method === 'POST') {
         capture(this.__tedsPoe.url, body);
       }
     } catch (e) {

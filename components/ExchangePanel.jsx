@@ -48,14 +48,6 @@ const profitColor = (value) =>
   value > 0 ? 'text-accent2' : value < 0 ? 'text-red-400' : 'text-muted';
 
 /**
- * The card's closing column, ruled off from the chain. It stretches so its
- * divider runs the full height of the row while the figures inside stay
- * centred against the item columns beside them.
- */
-const resultCell =
-  'self-stretch border-l border-border flex items-center justify-center min-w-0 px-1';
-
-/**
  * The item name, committed on blur rather than per keystroke: a half-typed name
  * is neither unique nor worth writing, and a rename has to cascade to the Duo
  * groups that reference it. `onCommit` returns false to refuse a name, and the
@@ -221,11 +213,7 @@ function ItemPicker({ open, value, items, onPick, onClose }) {
   return (
     <Modal open={open} title="Pick an item" onClose={onClose} wide>
       <div className="mb-3">
-        <CostFilter
-          autoFocus
-          value={query}
-          onChange={setQuery}
-        />
+        <CostFilter autoFocus value={query} onChange={setQuery} />
       </div>
 
       <div className="flex-1 min-h-0 flex gap-4">
@@ -252,7 +240,9 @@ function ItemPicker({ open, value, items, onPick, onClose }) {
                     onClick={() => onPick(item.name)}
                     title={item.name}
                     className={`w-full text-left px-2.5 py-1.5 rounded-[9px] text-[12.5px] flex items-center justify-between gap-3 ${
-                      picked ? 'bg-accent/[0.14] text-text' : 'text-muted hover:text-text hover:bg-panel2'
+                      picked
+                        ? 'bg-accent/[0.14] text-text'
+                        : 'text-muted hover:text-text hover:bg-panel2'
                     }`}
                   >
                     <span className="min-w-0 flex items-baseline gap-2">
@@ -304,7 +294,7 @@ function ExchangeCostPanel({ costs, onAdd, onUpdate, onRemove }) {
   // new row somewhere named rather than into "Other".
   const activeGroup = buckets.some((bucket) => bucket.name === tab)
     ? tab
-    : buckets[0]?.name ?? EXCHANGE_GROUPS[0];
+    : (buckets[0]?.name ?? EXCHANGE_GROUPS[0]);
 
   const filtered = filterCosts(costs, query);
   const needle = filtered !== null;

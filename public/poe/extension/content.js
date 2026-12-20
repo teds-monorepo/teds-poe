@@ -5,21 +5,21 @@
  * permissions. A fetch from the page itself (or from this content script, which
  * inherits the page's origin) would be rejected by CORS.
  */
-window.addEventListener("message", (event) => {
+window.addEventListener('message', (event) => {
   // A frame on the page can post too; only the hub's own window is trusted.
   if (event.source !== window) return;
 
   const data = event.data;
-  if (!data || data.source !== "TEDSTOOLS") return;
+  if (!data || data.source !== 'TEDSTOOLS') return;
 
-  if (data.type === "EXECUTE_SCRIPT") {
-    if (typeof data.script !== "string" || !data.script) return;
+  if (data.type === 'EXECUTE_SCRIPT') {
+    if (typeof data.script !== 'string' || !data.script) return;
 
     chrome.runtime
-      .sendMessage({ type: "RUN_TRADE_SCRIPT", script: data.script })
+      .sendMessage({ type: 'RUN_TRADE_SCRIPT', script: data.script })
       .then((res) => {
         if (res && res.ok === false) console.error("[Ted's POE] trade search failed:", res.error);
-        else if (res) console.log("[Ted's POE] trade search:", res.total, "results —", res.url);
+        else if (res) console.log("[Ted's POE] trade search:", res.total, 'results —', res.url);
       })
       .catch((e) => {
         // The worker is normally woken by the message; this only fires if the
@@ -30,36 +30,36 @@ window.addEventListener("message", (event) => {
   }
 
   if (
-    (data.type === "FETCH_POE2_LEAGUES" || data.type === "FETCH_POE2_STAT_TEXTS") &&
-    typeof data.requestId === "string"
+    (data.type === 'FETCH_POE2_LEAGUES' || data.type === 'FETCH_POE2_STAT_TEXTS') &&
+    typeof data.requestId === 'string'
   ) {
     const { requestId, type, ids } = data;
     // Acknowledge immediately so the page knows the extension is installed
     // and can wait for the network response instead of timing out early.
-    window.postMessage({ source: "TEDSTOOLS", type: "FETCH_ACK", requestId }, "*");
+    window.postMessage({ source: 'TEDSTOOLS', type: 'FETCH_ACK', requestId }, '*');
 
     chrome.runtime
       .sendMessage({ type, ids })
       .then((res) => {
         window.postMessage(
           {
-            source: "TEDSTOOLS",
-            type: "FETCH_RESULT",
+            source: 'TEDSTOOLS',
+            type: 'FETCH_RESULT',
             requestId,
-            result: res || { ok: false, reason: "Empty extension response" },
+            result: res || { ok: false, reason: 'Empty extension response' },
           },
-          "*"
+          '*'
         );
       })
       .catch((e) => {
         window.postMessage(
           {
-            source: "TEDSTOOLS",
-            type: "FETCH_RESULT",
+            source: 'TEDSTOOLS',
+            type: 'FETCH_RESULT',
             requestId,
-            result: { ok: false, reason: e.message || "Extension unreachable" },
+            result: { ok: false, reason: e.message || 'Extension unreachable' },
           },
-          "*"
+          '*'
         );
       });
   }

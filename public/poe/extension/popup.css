@@ -6,7 +6,7 @@
   --text: #e8eaf3;
   --muted: #8891ab;
   --accent: #6c8bff;
-  --mono: "Cascadia Code", Consolas, Menlo, monospace;
+  --mono: 'Cascadia Code', Consolas, Menlo, monospace;
 }
 
 * {
@@ -23,7 +23,12 @@ body {
   padding: 12px;
   background: var(--bg);
   color: var(--text);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
   font-size: 13px;
   line-height: 1.45;
 }

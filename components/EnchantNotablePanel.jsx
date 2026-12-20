@@ -221,7 +221,8 @@ export default function EnchantNotablePanel({ league }) {
               ) : (
                 <>
                   {groups.length} group{groups.length === 1 ? '' : 's'} — tick groups to combine
-                  into 1 Count node, searching <span className="text-text font-medium">{league}</span>
+                  into 1 Count node, searching{' '}
+                  <span className="text-text font-medium">{league}</span>
                 </>
               )}
             </div>

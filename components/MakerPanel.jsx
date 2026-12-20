@@ -430,11 +430,11 @@ export function AdditionTab({
   onRemoveGroup,
 }) {
   const [openNames, setOpenNames] = useState(() => new Set());
-  const [category, setCategory] = useState('All');
+  const [category, setCategory] = useState(MAKER_CATEGORIES[0]);
   const [newOpen, setNewOpen] = useState(false);
 
   const countsByCategory = useMemo(() => {
-    const counts = { All: groups.length };
+    const counts = {};
     for (const c of MAKER_CATEGORIES) counts[c] = 0;
     for (const entry of groups) {
       const cat = makerGroupCategory(entry);
@@ -444,20 +444,16 @@ export function AdditionTab({
   }, [groups]);
 
   const categoryTabs = useMemo(
-    () => [
-      'All',
-      ...MAKER_CATEGORIES.filter((c) => c !== 'Other' || (countsByCategory.Other || 0) > 0),
-    ],
+    () => MAKER_CATEGORIES.filter((c) => c !== 'Other' || (countsByCategory.Other || 0) > 0),
     [countsByCategory]
   );
 
   const visibleSaved = useMemo(
-    () => (category === 'All' ? saved : saved.filter((g) => makerGroupCategory(g) === category)),
+    () => saved.filter((g) => makerGroupCategory(g) === category),
     [saved, category]
   );
   const visibleBundled = useMemo(
-    () =>
-      category === 'All' ? bundled : bundled.filter((e) => makerGroupCategory(e) === category),
+    () => bundled.filter((e) => makerGroupCategory(e) === category),
     [bundled, category]
   );
   const visibleCount = visibleSaved.length + visibleBundled.length;
@@ -527,8 +523,7 @@ export function AdditionTab({
             'Loading groups…'
           ) : (
             <>
-              {visibleCount} group{visibleCount === 1 ? '' : 's'}
-              {category === 'All' ? '' : ` in ${category}`} — tick to add to{' '}
+              {visibleCount} group{visibleCount === 1 ? '' : 's'} in {category} — tick to add to{' '}
               <span className="text-text font-medium">Result</span>, searching{' '}
               <span className="text-text font-medium">{league}</span>
             </>
@@ -566,13 +561,7 @@ export function AdditionTab({
         {loading ? (
           <div className="text-[12.5px] text-muted mt-2.5">Loading…</div>
         ) : visibleCount === 0 ? (
-          <EmptyState
-            text={
-              category === 'All'
-                ? `No groups in ${GROUP_STATS_FILE} — import one with + New group.`
-                : `No groups in ${category} yet — import one with + New group.`
-            }
-          />
+          <EmptyState text={`No groups in ${category} yet — import one with + New group.`} />
         ) : visibleBundled.length > 0 ? (
           <>
             {visibleSaved.length > 0 ? <div className={sectionLabel}>Bundled</div> : null}
@@ -645,8 +634,7 @@ export function ResultTab({
       for (let i = 0; i < baseStats.length; i += 1) sources.push(null);
     }
     for (const entry of chosen) {
-      const entryStats =
-        (entry.payload && entry.payload.query && entry.payload.query.stats) || [];
+      const entryStats = (entry.payload && entry.payload.query && entry.payload.query.stats) || [];
       for (let i = 0; i < entryStats.length; i += 1) {
         if (entryStats[i] && typeof entryStats[i] === 'object') sources.push(entry.name);
       }
@@ -722,10 +710,9 @@ export function ResultTab({
     flashNotice(`Updated "${baseConfig.name}"`);
   }
 
-  const chosenNames = [
-    ...(baseConfig ? [baseConfig.name] : []),
-    ...chosen.map((e) => e.name),
-  ].join(' + ');
+  const chosenNames = [...(baseConfig ? [baseConfig.name] : []), ...chosen.map((e) => e.name)].join(
+    ' + '
+  );
 
   if (!activePayload) {
     return (

@@ -224,7 +224,7 @@ export default function TradePanel({
 
   function exportFile() {
     const all = splitBundledConfigs(configs, bundledPayloads);
-    const data = buildTradePayloadMap([...all.own, ...all.bundled]);
+    const data = buildTradePayloadMap([...all.bundled, ...all.own]);
     downloadBlob(
       new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }),
       PAYLOADS_FILE
@@ -249,8 +249,7 @@ export default function TradePanel({
     setTab('result');
   }
 
-  const additionLabel =
-    selectedGroups.size > 0 ? `Addition (${selectedGroups.size})` : 'Addition';
+  const additionLabel = selectedGroups.size > 0 ? `Addition (${selectedGroups.size})` : 'Addition';
 
   const resultLabel = baseConfig
     ? selectedGroups.size > 0
@@ -299,9 +298,7 @@ export default function TradePanel({
               onClick={() => setTab(t.id)}
               title={t.label}
               className={`px-3 py-1.5 rounded-lg text-[12.5px] border max-w-[320px] truncate transition-colors ${
-                active
-                  ? activeCls
-                  : 'border-transparent text-muted hover:text-text hover:bg-panel2'
+                active ? activeCls : 'border-transparent text-muted hover:text-text hover:bg-panel2'
               }`}
             >
               {t.label}

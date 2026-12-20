@@ -6,11 +6,18 @@
 type TradeConfig = {
   id: string;
   name: string;
+  group: string; // one of TRADE_GROUPS; defaults to "General"
   date: string;
   payload: object; // the raw Path of Exile trade POST body, stored verbatim
 };
 
-type MakerGroup = { id: string; name: string; date: string; payload: object };
+type MakerGroup = {
+  id: string;
+  name: string;
+  group?: string; // optional category from MAKER_CATEGORIES ("Prefix", "Suffix", …)
+  date: string;
+  payload: object;
+};
 
 type ExchangeCost = {
   id: string;
@@ -54,6 +61,7 @@ type DB = {
   exchangeCosts: ExchangeCost[];
   duoGroups: DuoGroup[];
   tripleGroups: TripleGroup[];
+  socketFavorites: string[]; // favorited socketable item names
   poeLeague: string; // league the POE trade searches run against
 };
 ```
@@ -74,9 +82,11 @@ not league-specific; the league comes from `poeLeague`.
 A config's stat filters are **not** stored, only the ids inside `payload`. The
 trade site's display text for an id (`explicit.stat_3299347043` → "# to maximum
 Life") lives in an ~850 KB table on the trade API, which the browser can't read
-(CORS) and which is too big to keep in the repo, so `fetchStatTexts` in
-`app/actions.js` resolves the ids the visible configs actually use, memoising
-the whole table server-side. An unresolvable id falls back to the raw id.
+directly (CORS). `getStatTexts` in `lib/poeClientApi.js` resolves requested ids
+through a three-step fallback: `fetchStatTexts` in `app/actions.js` (memoised
+server-side), then the browser extension (`FETCH_POE2_STAT_TEXTS`), and finally
+the bundled `public/poe/poe2-stats.json` snapshot. An unresolvable id falls back
+to the raw id.
 
 Everything is stored as one JSON blob under `localStorage["teds-poe-data"]`.
 
@@ -91,10 +101,10 @@ automatically. To carry old data over, use the **System** tab's export in
 
 ### Keys
 
-| Key | Purpose |
-| --- | ------- |
-| `teds-poe-data` | the DB blob |
-| `teds-poe-seeded` | trade configs have been seeded from `poe2-payloads.json` |
+| Key                        | Purpose                                                        |
+| -------------------------- | -------------------------------------------------------------- |
+| `teds-poe-data`            | the DB blob                                                    |
+| `teds-poe-seeded`          | trade configs have been seeded from `poe2-payloads.json`       |
 | `teds-poe-exchange-seeded` | exchange costs have been seeded from `poe2-exchange-cost.json` |
 
 These keys are **distinct on purpose** — the tools app had a bug where a seed
@@ -139,14 +149,15 @@ it, `parsePoeImport` validates it, and the data layer applies it through
 type PoeExport = {
   app: 'teds-poe'; // informational; not validated on import
   scope: 'poe'; // guards against importing some other JSON
-  version: number; // POE_EXPORT_VERSION; a newer one is refused
+  version: number; // POE_EXPORT_VERSION (10); a newer one is refused
   exportedAt: string; // ISO
   poeLeague: string;
-  tradeConfigs: TradeConfig[]; // full payloads, ids and dates included
-  makerGroups: MakerGroup[]; // since version 2
+  tradeConfigs: TradeConfig[]; // full payloads, groups, ids and dates included
+  makerGroups: MakerGroup[]; // since version 2 (group field since version 10)
   exchangeCosts: ExchangeCost[]; // since version 3
   duoGroups: DuoGroup[]; // since version 3
   tripleGroups: TripleGroup[]; // since version 4
+  socketFavorites: string[]; // since version 10
 };
 ```
 
@@ -156,15 +167,16 @@ Exchange cost (which an older file simply leaves off, defaulting to "Other"),
 version 6 the A/B split of each rate (a rate is a `{ a, b }` pair, and
 `normalizeRatePair` still reads a single number from an older file), version 7 a
 traded amount on each Duo group in place of the single `base` it used to invest,
-and version 8 the two tabs' chained rounds: a rate per round that is nobody
-else's reading, and one amount per group — what the first round spends. A file
+version 8 the two tabs' chained rounds (a rate per round and one amount per
+group), version 9 the `group` category on `tradeConfigs`, and version 10
+`socketFavorites` plus the optional `group` category on `makerGroups`. A file
 from before those imports with the amounts blank; a leftover `totalB` from
 version 7 is ignored. An older file still imports;
 `parsePoeImport` reports every collection added after the file was written as
 **null rather than `[]`** so `replacePoeData` can tell "this backup predates it"
 from "this backup has none", and leaves the stored collection alone in the first
 case. `MakerGroup` payloads are the same trade POST bodies as trade configs — see
-the Maker section below for what the group holds.
+the Trade Addition & Result section below for what the group holds.
 
 `parsePoeImport` **throws** (one message for the caller to show) on anything
 that isn't a POE export, and validates each config has a name and a payload
@@ -176,39 +188,43 @@ than merging.
 
 ## Seeds and bundled files
 
-**Trade configs are seeded** from the bundled `public/poe/poe2-payloads.json`.
+**Trade configs are seeded** from the bundled `public/poe/poe2-payloads.json`,
+which is grouped by category (`{ [group]: { [name]: payload } }`, with legacy
+flat `{ [name]: payload }` also accepted by `parseBundledTradePayloads`).
 The seed runs under `teds-poe-seeded`. Once seeded, the stored copy is
 authoritative: the flag means the seed never runs again, so a deleted config
 stays deleted rather than returning, and a name already saved is skipped, so a
-seed never overwrites a config the user has edited. The flag is set only after a
-successful fetch, so a failure (offline, or a bad file) retries on the next load
-instead of being stranded. `parseBundledPayloads` in `lib/poe.js` validates the
-file.
+seed never overwrites a config the user has edited. The **Reset seed** button in
+Trade calls `resetTradeSeed()`, which re-fetches `poe2-payloads.json` and
+replaces `tradeConfigs` with a fresh copy of the seed. The flag is set only
+after a successful fetch, so a failure (offline, or a bad file) retries on the
+next load instead of being stranded.
 
 The file is **fetched on every load**, not just the first: the hook returns it
-as `bundledPayloads` (a name → payload map) so the Trade tab can tell a config
-that still matches the file from one the user has changed. That split is
-derived, not stored — `splitBundledConfigs` in `lib/poe.js` compares each saved
-config against the file by name **and payload**, so editing a seeded config (a
-bound, a group, the JSON, its name) moves it under "Your configs" with no
-migration and no flag, including for configs seeded long before the split
-existed. The two sections are labelled only when both have rows, and your own
-configs come first.
+as `bundledPayloads` (a name → `{ payload, group }` map) so the Trade tab can
+tell a config that still matches the file from one the user has changed. That
+split is derived, not stored — `splitBundledConfigs` in `lib/poe.js` compares
+each saved config against the file by name, **group, and payload**, so editing a
+seeded config (a bound, a group, the JSON, its name) moves it under "Your
+configs" with no migration and no flag, including for configs seeded long before
+the split existed. The two sections are labelled only when both have rows, and
+your own configs come first.
 
-**A bundled config has no ×**, the same as a bundled Maker group: it is the
+**A bundled config has no ×**, the same as a bundled Addition group: it is the
 app's data, and deleting the stored copy would only bring it back the next time
 that name is missing from storage. Editing one takes it over — it stops matching
 the file, moves to "Your configs", and is deletable from there.
 
-The other bundled file, `public/poe/poe2-group-stats.json`, has the same
-name → payload shape but is **not** seeded: it is the Trade Maker tab's library
-of partial searches, fetched (and validated with `parseBundledPayloads`) each
-time that tab opens. It is read-only source material rather than stored user
-data, so it never goes through `usePoeData` — a failed fetch just shows an
-error, and the next visit tries again. `public/poe/poe2-enchant-notables.json`
-works the same way for the **Enchant Notable** tab: a read-only name → payload
-library of categorized `enchant.stat_2954116742|*` notable groups fetched on
-tab open and exported back out under the same filename.
+Other read-only bundled libraries (never seeded into `usePoeData`):
+
+- `public/poe/poe2-group-stats.json` — Trade **Addition** stat-group library
+  (`name → payload`), fetched and validated with `parseBundledPayloads`.
+- `public/poe/poe2-enchant-notables.json` — **Enchant Notable** library of
+  categorized `enchant.stat_2954116742|*` notable groups (`name → payload`).
+- `public/poe/poe2-sockets.json` — **Socket** library (`group → item[]`),
+  validated with `parseBundledSockets` and exported via `buildSocketsExport`.
+- `public/poe/poe2-stats.json` — offline snapshot of poe2 stat display texts
+  used as the last-resort fallback in `lib/poeClientApi.js`.
 
 **Exchange costs are seeded** from `public/poe/poe2-exchange-cost.json`, the
 same one-time way, under `teds-poe-exchange-seeded`. The file is a
@@ -226,38 +242,33 @@ and leaves an existing one's edited and deleted rows alone.
 Each tab's `Export .json` writes its own file back out, so a download can
 replace the file in `public/poe/` as it stands.
 
-## Maker
+## Trade Addition & Result
 
-`mergeTradePayloads(entries)` in `lib/poe.js` folds a selection of Maker entries
-into one payload: the **first selected entry in list order** is the base, every
-other entry's `query.stats` groups are appended in order, and each other `query`
-filter section (`type_filters`, …) is merged with the base keeping any key it
-already set. `status`, `sort` and `name` stay the base's — they describe the
-search, not a selected group. Groups keep their own `disabled` flag, so a merge
-never silently switches part of a search on or off. The result is either
-searched (the same console snippet the Trade tab builds) or saved with
-`addTradeConfig`, after which it is an ordinary config in the Trade tab.
+`mergeTradePayloads(entries)` in `lib/poe.js` folds the selected base Trade
+config (if any) and ticked **Addition** entries into one payload in the
+**Result** tab: the **first entry in order** is the base, every other entry's
+`query.stats` groups are appended in order, and each other `query` filter
+section (`type_filters`, …) is merged with the base keeping any key it already
+set. `status`, `sort` and `name` stay the base's — they describe the search, not
+a selected group. Groups keep their own `disabled` flag, so a merge never
+silently switches part of a search on or off. The result can be edited inline,
+run via `Copy` / `Open With Extensions`, saved back onto the base config
+(`Update Trade`), or saved as a new config (`Save as New`).
 
-**The list is `makerGroups` first, then the bundled file.** Your own groups come
-first — and since merge order is list order, that makes an imported group the
-base of a merge it takes part in, which is usually what you want of a filter you
-wrote yourself. A saved group also shadows a bundled entry of the same name, and
-the import refuses a name that is already taken so the list stays keyable and
-the export can't silently overwrite an entry.
+**The Addition list is `makerGroups` first, then the bundled file.** A saved
+group shadows a bundled entry of the same name, and `+ New group` refuses a
+duplicate name so the list stays keyable and `Export .json` can't silently
+overwrite an entry.
 
-Maker groups are added from the Maker tab, never typed into the data layer by
-hand: `+ New group` takes a name and a pasted trade payload, lists that
+Addition groups are added from Trade → **Addition** (`+ New group`), which takes
+a name, category (`MAKER_CATEGORIES`), and a pasted trade payload, lists that
 payload's `query.stats` groups, and stores the payload narrowed to the chosen
-one (`pickStatGroup`) — the rest of the pasted search, its filters, name, status
-and sort, comes along. `Export .json` writes the whole list back out through
-`buildPayloadMap` as one name → payload map and downloads it as
-`poe2-group-stats.json`, the same shape and filename as the bundled file, so the
-download can replace `public/poe/poe2-group-stats.json` as it stands.
+one (`pickStatGroup`). `Export .json` writes the whole list back out through
+`buildPayloadMap` as `poe2-group-stats.json`.
 
-**The Trade tab exports the same way**, through the same `buildPayloadMap`: its
-`Export .json` writes every saved config — your configs first, then the bundled
-ones, the order they are listed in — and downloads it as `poe2-payloads.json`,
-the file it seeds from.
+**Trade → Select exports through `buildTradePayloadMap`**, writing all saved
+configs grouped by `TRADE_GROUPS` (with user edits winning over same-named
+bundled copies) as `poe2-payloads.json`.
 
 ## Enchant Notable
 
@@ -266,14 +277,12 @@ the file it seeds from.
 `query.stats` group, it flattens every active filter across the selected
 categories into **one `count` stat group** and deduplicates by `filter.id` (a
 notable passive can belong to multiple categories). `min` defaults to `1` and
-`max` is optional, edited via `NumberField` in the combined output card at the
-bottom of the panel.
+`max` is optional, edited via `NumberField` in the **Result** tab.
 
 Stat display texts (`Allocates …`) are resolved lazily via `getStatTexts` only
 when a category row is expanded, so opening the tab does not request all 960
-notable ids up front. The combined search can be run as a snippet or saved into
-`tradeConfigs` via `addTradeConfig`; the tab stores no collection of its own in
-`usePoeData`.
+notable ids up front. The combined search is run via `Copy` or `Open With
+Extensions`; the tab stores no collection of its own in `usePoeData`.
 
 ## Skill Gem
 
@@ -287,8 +296,20 @@ from three selector groups:
 - **+1 Level (Corrupted)** (`plusOne`) → sets `misc_filters.filters.corrupted = { option: "true" }`, shifts `gem_level` to `level + 1` (min = max), and for base levels `1–19` caps `req_filters.filters.lvl = { max: SKILL_GEM_REQ_LEVELS[level] }` because a corrupted `+1` gem keeps its base level's character level requirement while its gem level rises by 1 (Lv 20+1 searches `gem_level: 21` directly).
 
 Like Enchant Notable, the tab stores no collection of its own in `usePoeData`;
-generated filters can be run as a snippet or saved into `tradeConfigs` via
-`addTradeConfig`.
+generated filters are run via `Copy` or `Open With Extensions`.
+
+## Socket
+
+`buildSocketPayload(selectedSlots, { min, max, category, includeValues })` in
+`lib/poe.js` builds a trade payload for gear socketed with selected Runes, Soul
+Cores, or Idols from `public/poe/poe2-sockets.json`:
+
+- A single selected slot builds an `and` stat group; multiple slots merge shared
+  stat ids using the widest bounds into one `count` group.
+- When every selected slot shares the same equipment `category`, `type_filters`
+  sets `category` automatically (`resolveSocketCategory`).
+- Favorited item names are stored in `db.socketFavorites` via
+  `toggleSocketFavorite(name)` and included in System backups.
 
 ## Exchange
 
@@ -420,11 +441,12 @@ its name and is marked rather than dropped.
 {
   ready,        // bool — false until localStorage has been read (avoids SSR mismatch)
   tradeConfigs, makerGroups, exchangeCosts, duoGroups, tripleGroups,
-  poeLeague, bundledPayloads,
-  addTradeConfig({ name, payload }),
+  socketFavorites, poeLeague, bundledPayloads,
+  addTradeConfig({ name, payload, group }),
   updateTradeConfig(id, patch),
   removeTradeConfig(id),
-  addMakerGroup({ name, payload }),
+  resetTradeSeed(),
+  addMakerGroup({ name, payload, group }),
   removeMakerGroup(id),
   addExchangeCost({ name, cost, group }),
   updateExchangeCost(id, patch),   // a rename cascades to every trade group
@@ -435,9 +457,11 @@ its name and is marked rather than dropped.
   addTripleGroup({ aName, bName, cName }),
   updateTripleGroup(id, patch),
   removeTripleGroup(id),
+  toggleSocketFavorite(name),
   setPoeLeague(league),
-  replacePoeData({ tradeConfigs, poeLeague, makerGroups,   // the last four are
-                   exchangeCosts, duoGroups, tripleGroups }), // optional
+  replacePoeData({ tradeConfigs, poeLeague, makerGroups,   // the last five are
+                   exchangeCosts, duoGroups, tripleGroups, // optional
+                   socketFavorites }),
 }
 ```
 

@@ -4,8 +4,8 @@
  * but not the page's objects. Together they put the captured search in
  * chrome.storage.local, where the Trade tab reads it back.
  */
-window.addEventListener("TEDSTOOLS_CAPTURE", (event) => {
-  if (typeof event.detail !== "string") return;
+window.addEventListener('TEDSTOOLS_CAPTURE', (event) => {
+  if (typeof event.detail !== 'string') return;
 
   let capture;
   try {
@@ -15,12 +15,16 @@ window.addEventListener("TEDSTOOLS_CAPTURE", (event) => {
   }
 
   chrome.runtime
-    .sendMessage({ type: "SAVE_CAPTURE", capture })
+    .sendMessage({ type: 'SAVE_CAPTURE', capture })
     .then((res) => {
       if (res && res.ok === false) {
         console.error("[Ted's POE] could not save the captured search:", res.error);
       } else {
-        console.log("[Ted's POE] saved", capture.league, "search — Trade tab → From extension");
+        console.log(
+          "[Ted's POE] saved",
+          capture.league,
+          'search — click the extension icon to copy payload'
+        );
       }
     })
     .catch((e) => {
