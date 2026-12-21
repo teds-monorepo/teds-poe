@@ -14,6 +14,7 @@ const TIER_STYLES = {
   A: 'bg-accent/15 border-accent/40 text-accent',
   B: 'bg-bg border-border text-muted',
   'B–C': 'bg-bg border-border text-muted',
+  C: 'bg-bg border-border text-muted',
   D: 'bg-red-400/10 border-red-400/35 text-red-400',
 };
 
@@ -21,7 +22,6 @@ const RUNE_COLOR_STYLES = {
   gold: 'bg-accent4/15 border-accent4/40 text-accent4',
   purple: 'bg-accent3/15 border-accent3/40 text-accent3',
   blue: 'bg-accent/15 border-accent/40 text-accent',
-  mixed: 'bg-bg border-border text-muted',
 };
 
 const RUMOR_ROWS = [
@@ -186,15 +186,6 @@ const RUNE_ROWS = [
     effect:
       'Hồi sinh quái sau khi chết, nhân đôi số lần rớt đồ từ các quái Rare đã được buff.',
   },
-  {
-    tier: 'B–C',
-    note: 'Lấy lấp chỗ trống',
-    name: 'Các Rune tím còn lại > Rune xanh thường',
-    colorLabel: 'Tím / Xanh',
-    colorTone: 'mixed',
-    effect:
-      'Không có hiệu ứng đặc biệt nhưng vẫn cộng thêm số lượng runic modifier để kích hoạt node tăng Item Quantity trên Atlas.',
-  },
 ];
 
 const REMAINING_PURPLE_RUNES = [
@@ -333,6 +324,24 @@ const REMAINING_BLUE_RUNES = [
   },
 ];
 
+const ALL_RUNES = [
+  ...RUNE_ROWS,
+  ...REMAINING_PURPLE_RUNES.map((rune) => ({
+    ...rune,
+    tier: 'B',
+    note: 'Rune tím còn lại',
+    colorLabel: 'Tím',
+    colorTone: 'purple',
+  })),
+  ...REMAINING_BLUE_RUNES.map((rune) => ({
+    ...rune,
+    tier: 'C',
+    note: 'Rune xanh còn lại',
+    colorLabel: 'Xanh',
+    colorTone: 'blue',
+  })),
+];
+
 function TierBadge({ tier, note }) {
   const style = TIER_STYLES[tier] || TIER_STYLES.B;
   return (
@@ -382,74 +391,101 @@ function RumorTab() {
   );
 }
 
-function RemainingRuneGroup({ title, badgeLabel, colorTone, runes }) {
-  const colorStyle = RUNE_COLOR_STYLES[colorTone] || RUNE_COLOR_STYLES.mixed;
-  return (
-    <div className="mt-4">
-      <div className="flex items-center gap-2 mb-2">
-        <span className="text-[13px] font-semibold text-text">{title}</span>
-        <span
-          className={`inline-flex items-center px-2 py-0.5 rounded-md border text-[11px] font-medium ${colorStyle}`}
-        >
-          {badgeLabel} · {runes.length}
-        </span>
-      </div>
+function RuneTab({ trackedRunes, onToggleRune, onClearRunes }) {
+  const [query, setQuery] = useState('');
+  const trackedSet = new Set(trackedRunes);
+  const trackedCount = ALL_RUNES.filter((rune) => trackedSet.has(rune.name)).length;
+  const trimmed = query.trim().toLowerCase();
+  const visibleRunes = trimmed
+    ? ALL_RUNES.filter((row) =>
+        `${row.name} ${row.tier} ${row.note} ${row.colorLabel} ${row.effect}`
+          .toLowerCase()
+          .includes(trimmed)
+      )
+    : ALL_RUNES;
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
-        {runes.map((rune) => (
-          <div
-            key={rune.name}
-            className="flex items-start gap-2.5 bg-panel2 border border-border rounded-xl px-3 py-2.5"
-          >
-            <span className="w-8 h-8 rounded-lg bg-bg border border-border flex items-center justify-center flex-shrink-0 p-1 mt-0.5">
-              <img
-                src={rune.icon}
-                alt={`${rune.name} Rune`}
-                width={24}
-                height={24}
-                className="w-6 h-6 object-contain"
-              />
-            </span>
-            <div className="min-w-0 flex-1">
-              <div className="text-[12.5px] font-semibold text-text">{rune.name}</div>
-              <div className="text-[11.5px] text-muted leading-snug mt-0.5">{rune.effect}</div>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-function RuneTab() {
   return (
     <div>
-      <div className="text-[12.5px] text-muted mb-2.5">
-        Bảng xếp hạng ưu tiên Rune ({RUNE_ROWS.length} mục ưu tiên +{' '}
-        {REMAINING_PURPLE_RUNES.length + REMAINING_BLUE_RUNES.length} rune còn lại)
+      <div className="flex items-center justify-between gap-2 flex-wrap mb-2.5">
+        <div className="text-[12.5px] text-muted">
+          Danh sách Rune (
+          {trimmed ? `${visibleRunes.length}/${ALL_RUNES.length}` : ALL_RUNES.length} rune · Đã có{' '}
+          <span className="text-text font-medium">{trackedCount}</span>/{ALL_RUNES.length})
+        </div>
+        <button
+          type="button"
+          onClick={onClearRunes}
+          disabled={trackedCount === 0}
+          className="flex-shrink-0 bg-transparent border border-border text-muted hover:text-text hover:border-accent/50 px-2.5 py-1 rounded-lg text-[12px] disabled:opacity-40"
+        >
+          Clear all
+        </button>
+      </div>
+
+      <div className="flex items-center gap-2 flex-wrap mb-3">
+        <input
+          type="text"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          placeholder="Tìm rune theo tên, hạng, màu hoặc tác dụng..."
+          className="flex-1 min-w-[180px] bg-bg border border-border text-text px-2.5 py-1.5 rounded-lg text-[13px]"
+        />
+        {query ? (
+          <button
+            type="button"
+            onClick={() => setQuery('')}
+            className="flex-shrink-0 bg-transparent border border-border text-muted hover:text-text hover:border-accent/50 px-2.5 py-1.5 rounded-lg text-[12.5px]"
+          >
+            Xoá
+          </button>
+        ) : null}
       </div>
 
       <div className="overflow-x-auto bg-panel2 border border-border rounded-xl">
         <table className="w-full text-left border-collapse">
           <thead>
             <tr className="border-b border-border text-[11px] uppercase tracking-wider text-muted">
-              <th className="py-2.5 px-3 font-medium w-[200px]">Hạng</th>
+              <th className="py-2.5 px-3 font-medium w-[44px] text-center">Có</th>
+              <th className="py-2.5 px-3 font-medium w-[190px]">Hạng</th>
               <th className="py-2.5 px-3 font-medium w-[190px]">Tên Rune</th>
               <th className="py-2.5 px-3 font-medium w-[130px]">Màu / Loại</th>
               <th className="py-2.5 px-3 font-medium">Tác dụng &amp; Lý do ưu tiên</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-border text-[12.5px]">
-            {RUNE_ROWS.map((row) => {
-              const colorStyle = RUNE_COLOR_STYLES[row.colorTone] || RUNE_COLOR_STYLES.mixed;
-              return (
-                <tr key={`${row.tier}-${row.name}`} className="align-top hover:bg-panel/60">
-                  <td className="py-2.5 px-3">
-                    <TierBadge tier={row.tier} note={row.note} />
-                  </td>
-                  <td className="py-2.5 px-3 font-semibold text-text">
-                    <div className="flex items-center gap-2.5">
-                      {row.icon ? (
+            {visibleRunes.length === 0 ? (
+              <tr>
+                <td colSpan={5} className="py-6 px-3 text-center text-muted">
+                  Không tìm thấy rune phù hợp.
+                </td>
+              </tr>
+            ) : (
+              visibleRunes.map((row) => {
+                const colorStyle = RUNE_COLOR_STYLES[row.colorTone] || RUNE_COLOR_STYLES.blue;
+                const checked = trackedSet.has(row.name);
+                return (
+                  <tr
+                    key={row.name}
+                    onClick={() => onToggleRune(row.name)}
+                    className={`align-top cursor-pointer transition-colors ${
+                      checked ? 'bg-accent/[0.08] hover:bg-accent/[0.12]' : 'hover:bg-panel/60'
+                    }`}
+                  >
+                    <td className="py-2.5 px-3 text-center">
+                      <input
+                        type="checkbox"
+                        checked={checked}
+                        aria-label={`Đã có ${row.name}`}
+                        onClick={(e) => e.stopPropagation()}
+                        onChange={() => onToggleRune(row.name)}
+                        className="mt-1 accent-accent cursor-pointer"
+                      />
+                    </td>
+                    <td className="py-2.5 px-3">
+                      <TierBadge tier={row.tier} note={row.note} />
+                    </td>
+                    <td className="py-2.5 px-3 font-semibold text-text">
+                      <div className="flex items-center gap-2.5">
                         <span className="w-8 h-8 rounded-lg bg-bg border border-border flex items-center justify-center flex-shrink-0 p-1">
                           <img
                             src={row.icon}
@@ -459,43 +495,29 @@ function RuneTab() {
                             className="w-6 h-6 object-contain"
                           />
                         </span>
-                      ) : null}
-                      <span>{row.name}</span>
-                    </div>
-                  </td>
-                  <td className="py-2.5 px-3">
-                    <span
-                      className={`inline-flex items-center px-2 py-0.5 rounded-md border text-[11px] font-medium whitespace-nowrap ${colorStyle}`}
-                    >
-                      {row.colorLabel}
-                    </span>
-                  </td>
-                  <td className="py-2.5 px-3 text-muted leading-relaxed">{row.effect}</td>
-                </tr>
-              );
-            })}
+                        <span>{row.name}</span>
+                      </div>
+                    </td>
+                    <td className="py-2.5 px-3">
+                      <span
+                        className={`inline-flex items-center px-2 py-0.5 rounded-md border text-[11px] font-medium whitespace-nowrap ${colorStyle}`}
+                      >
+                        {row.colorLabel}
+                      </span>
+                    </td>
+                    <td className="py-2.5 px-3 text-muted leading-relaxed">{row.effect}</td>
+                  </tr>
+                );
+              })
+            )}
           </tbody>
         </table>
       </div>
-
-      <RemainingRuneGroup
-        title="Rune Tím còn lại (Hạng B)"
-        badgeLabel="Tím"
-        colorTone="purple"
-        runes={REMAINING_PURPLE_RUNES}
-      />
-
-      <RemainingRuneGroup
-        title="Rune Xanh còn lại (Hạng C)"
-        badgeLabel="Xanh"
-        colorTone="blue"
-        runes={REMAINING_BLUE_RUNES}
-      />
     </div>
   );
 }
 
-export default function ExpeditionPanel() {
+export default function ExpeditionPanel({ trackedRunes = [], onToggleRune, onClearRunes }) {
   const [tab, setTab] = useState('rumor');
 
   return (
@@ -520,7 +542,15 @@ export default function ExpeditionPanel() {
         })}
       </div>
 
-      {tab === 'rumor' ? <RumorTab /> : <RuneTab />}
+      {tab === 'rumor' ? (
+        <RumorTab />
+      ) : (
+        <RuneTab
+          trackedRunes={trackedRunes}
+          onToggleRune={onToggleRune}
+          onClearRunes={onClearRunes}
+        />
+      )}
     </>
   );
 }

@@ -55,6 +55,7 @@ export default function PoePage() {
     duoGroups,
     tripleGroups,
     socketFavorites,
+    expeditionRunes,
     bundledPayloads,
     poeLeague,
     addTradeConfig,
@@ -73,6 +74,8 @@ export default function PoePage() {
     updateTripleGroup,
     removeTripleGroup,
     toggleSocketFavorite,
+    toggleExpeditionRune,
+    clearExpeditionRunes,
     setPoeLeague,
     replacePoeData,
   } = usePoeData();
@@ -219,7 +222,13 @@ export default function PoePage() {
             />
           )}
 
-          {activeId === 'expedition' && <ExpeditionPanel />}
+          {activeId === 'expedition' && (
+            <ExpeditionPanel
+              trackedRunes={expeditionRunes}
+              onToggleRune={toggleExpeditionRune}
+              onClearRunes={clearExpeditionRunes}
+            />
+          )}
 
           {activeId === 'tablet' && <TabletPanel league={poeLeague} />}
 
