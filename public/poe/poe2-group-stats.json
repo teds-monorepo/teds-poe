@@ -5217,5 +5217,343 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "[Charm] Prefix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_2365392475",
+              "value": {
+                "min": 285
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1120862500",
+              "value": {
+                "min": 230
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2676834156",
+              "value": {
+                "min": 355
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2541588185",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Charm] Suffix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3196823591",
+              "value": {
+                "min": 63
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_828533480",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_388617051",
+              "value": {
+                "max": -30
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1366840608",
+              "value": {
+                "min": 63
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1873752457",
+              "value": {
+                "min": 0.25
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Life Flask] Prefix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_700317374",
+              "value": {
+                "min": 76
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_886931978",
+              "value": {
+                "min": 91
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1261982764",
+              "value": {
+                "min": 93
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1526933524",
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2416869319",
+              "value": {
+                "min": 75
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_173226756",
+              "value": {
+                "min": 66
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2503377690",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Life Flask] Suffix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3196823591",
+              "value": {
+                "min": 63
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_828533480",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_388617051",
+              "value": {
+                "max": -30
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1366840608",
+              "value": {
+                "min": 63
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1873752457",
+              "value": {
+                "min": 0.25
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Mana Flask] Prefix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_700317374",
+              "value": {
+                "min": 76
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3276224428",
+              "value": {
+                "min": 91
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1811130680",
+              "value": {
+                "min": 93
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1526933524",
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_173226756",
+              "value": {
+                "min": 66
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2503377690",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Mana Flask] Suffix T1": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_3196823591",
+              "value": {
+                "min": 63
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_828533480",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_388617051",
+              "value": {
+                "max": -30
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1366840608",
+              "value": {
+                "min": 63
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1873752457",
+              "value": {
+                "min": 0.25
+              },
+              "disabled": false
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
   }
 }
