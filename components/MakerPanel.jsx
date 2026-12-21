@@ -14,6 +14,7 @@ import {
   TRADE_GROUPS,
   buildPayloadMap,
   buildTradeSearchSnippet,
+  disableStatGroups,
   extractStatFilters,
   extractStatGroups,
   makerGroupCategory,
@@ -621,10 +622,13 @@ export function ResultTab({
     []
   );
 
-  const autoMerged = useMemo(
-    () => mergeTradePayloads([...(baseConfig ? [baseConfig] : []), ...chosen]),
-    [baseConfig, chosen]
-  );
+  const autoMerged = useMemo(() => {
+    const disabledChosen = chosen.map((entry) => ({
+      ...entry,
+      payload: disableStatGroups(entry.payload),
+    }));
+    return mergeTradePayloads([...(baseConfig ? [baseConfig] : []), ...disabledChosen]);
+  }, [baseConfig, chosen]);
 
   const autoSources = useMemo(() => {
     const sources = [];
