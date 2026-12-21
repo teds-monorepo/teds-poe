@@ -11,6 +11,7 @@ import SocketPanel from '@/components/SocketPanel';
 import ExchangePanel from '@/components/ExchangePanel';
 import ExpeditionPanel from '@/components/ExpeditionPanel';
 import TabletPanel from '@/components/TabletPanel';
+import WaystonePanel from '@/components/WaystonePanel';
 import LeaguePanel from '@/components/LeaguePanel';
 import SystemPanel from '@/components/SystemPanel';
 import { getPoe2Leagues, getStatTexts } from '@/lib/poeClientApi';
@@ -38,6 +39,7 @@ const SECTIONS = [
   { id: 'exchange', label: 'Exchange', desc: 'Cost list, duo and triple cycles', icon: '⇅' },
   { id: 'expedition', label: 'Expedition', desc: 'Rumor & Rune priority tiers', icon: '❖' },
   { id: 'tablet', label: 'Tablet', desc: 'Precursor Tablet prefix & suffix regex builder', icon: '◫' },
+  { id: 'waystone', label: 'Waystone', desc: 'Waystone prefix & suffix regex builder & trade search', icon: '⬡' },
   { id: 'league', label: 'League', desc: 'Trade league', icon: '◍' },
   { id: 'system', label: 'System', desc: 'Export / import data', icon: '⛁' },
 ];
@@ -163,7 +165,8 @@ export default function PoePage() {
                     active.id === 'enchant-notable' ||
                     active.id === 'skill-gem' ||
                     active.id === 'socket' ||
-                    active.id === 'tablet'
+                    active.id === 'tablet' ||
+                    active.id === 'waystone'
                   ? `${active.desc} — run against ${poeLeague}`
                   : active.desc}
             </div>
@@ -219,6 +222,8 @@ export default function PoePage() {
           {activeId === 'expedition' && <ExpeditionPanel />}
 
           {activeId === 'tablet' && <TabletPanel league={poeLeague} />}
+
+          {activeId === 'waystone' && <WaystonePanel league={poeLeague} />}
 
           {activeId === 'league' && (
             <LeaguePanel
