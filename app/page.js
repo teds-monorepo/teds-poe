@@ -9,6 +9,8 @@ import EnchantNotablePanel from '@/components/EnchantNotablePanel';
 import SkillGemPanel from '@/components/SkillGemPanel';
 import SocketPanel from '@/components/SocketPanel';
 import ExchangePanel from '@/components/ExchangePanel';
+import ExpeditionPanel from '@/components/ExpeditionPanel';
+import TabletPanel from '@/components/TabletPanel';
 import LeaguePanel from '@/components/LeaguePanel';
 import SystemPanel from '@/components/SystemPanel';
 import { getPoe2Leagues, getStatTexts } from '@/lib/poeClientApi';
@@ -34,6 +36,8 @@ const SECTIONS = [
     icon: '◎',
   },
   { id: 'exchange', label: 'Exchange', desc: 'Cost list, duo and triple cycles', icon: '⇅' },
+  { id: 'expedition', label: 'Expedition', desc: 'Rumor & Rune priority tiers', icon: '❖' },
+  { id: 'tablet', label: 'Tablet', desc: 'Precursor Tablet prefix & suffix regex builder', icon: '◫' },
   { id: 'league', label: 'League', desc: 'Trade league', icon: '◍' },
   { id: 'system', label: 'System', desc: 'Export / import data', icon: '⛁' },
 ];
@@ -210,6 +214,10 @@ export default function PoePage() {
               onRemoveTriple={removeTripleGroup}
             />
           )}
+
+          {activeId === 'expedition' && <ExpeditionPanel />}
+
+          {activeId === 'tablet' && <TabletPanel />}
 
           {activeId === 'league' && (
             <LeaguePanel
