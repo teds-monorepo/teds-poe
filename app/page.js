@@ -162,7 +162,8 @@ export default function PoePage() {
                 : active.id === 'trade' ||
                     active.id === 'enchant-notable' ||
                     active.id === 'skill-gem' ||
-                    active.id === 'socket'
+                    active.id === 'socket' ||
+                    active.id === 'tablet'
                   ? `${active.desc} — run against ${poeLeague}`
                   : active.desc}
             </div>
@@ -217,7 +218,7 @@ export default function PoePage() {
 
           {activeId === 'expedition' && <ExpeditionPanel />}
 
-          {activeId === 'tablet' && <TabletPanel />}
+          {activeId === 'tablet' && <TabletPanel league={poeLeague} />}
 
           {activeId === 'league' && (
             <LeaguePanel

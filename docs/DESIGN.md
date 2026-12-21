@@ -68,7 +68,7 @@ list _is_ the navigation.
 ## Sections
 
 - **Trade**: three top-level tabs (`Select`, `Addition` in `accent3`, `Result`).
-  `Select` groups saved configs by category (`General`, `Tablet`, `Jewels`,
+  `Select` groups saved configs by category (`General`, `Jewels`,
   `Socket`, `Weapon`, `Armour`, `Accessory`). A config nests two levels of
   surface: the config itself is a `bg-panel2` `rounded-xl` segment inside the
   page's `bg-panel` card, and each of its stat-filter groups is a `bg-bg`
