@@ -1096,7 +1096,7 @@
       "price": "asc"
     }
   },
-  "[Belt] Minion Prefix T1": {
+  "[Belt] The Genesis Tree Minion Prefix T1": {
     "query": {
       "status": {
         "option": "securable"
@@ -1125,17 +1125,6 @@
                 "min": 53
               },
               "disabled": false
-            },
-            {
-              "id": "explicit.stat_54812069",
-              "value": {
-                "min": 5
-              },
-              "disabled": false
-            },
-            {
-              "id": "explicit.stat_1589917703",
-              "disabled": false
             }
           ],
           "value": {
@@ -1148,7 +1137,7 @@
       "price": "asc"
     }
   },
-  "[Belt] Minion Suffix T1": {
+  "[Belt] The Genesis Tree Minion Suffix T1": {
     "query": {
       "status": {
         "option": "securable"
@@ -1172,29 +1161,24 @@
               "disabled": false
             },
             {
-              "id": "explicit.stat_1805633363",
+              "id": "explicit.stat_3811191316",
               "value": {
-                "min": 7
+                "min": 21
               },
               "disabled": false
             },
             {
-              "id": "explicit.stat_999511066",
+              "id": "explicit.stat_1485480327",
               "value": {
-                "min": 35
+                "min": 50
               },
               "disabled": false
             },
             {
-              "id": "explicit.stat_3249412463",
-              "disabled": false
-            },
-            {
-              "id": "explicit.stat_3091578504",
-              "disabled": false
-            },
-            {
-              "id": "explicit.stat_1423639565",
+              "id": "explicit.stat_2957407601",
+              "value": {
+                "min": 46
+              },
               "disabled": false
             }
           ],
