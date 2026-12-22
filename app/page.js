@@ -56,12 +56,10 @@ export default function PoePage() {
     tripleGroups,
     socketFavorites,
     expeditionRunes,
-    bundledPayloads,
     poeLeague,
     addTradeConfig,
     updateTradeConfig,
     removeTradeConfig,
-    resetTradeSeed,
     addMakerGroup,
     removeMakerGroup,
     addExchangeCost,
@@ -179,14 +177,12 @@ export default function PoePage() {
             <TradePanel
               ready={ready}
               configs={tradeConfigs}
-              bundledPayloads={bundledPayloads}
               makerGroups={makerGroups}
               league={poeLeague}
               statTexts={statTexts}
               onAdd={addTradeConfig}
               onUpdate={updateTradeConfig}
               onRemove={removeTradeConfig}
-              onResetSeed={resetTradeSeed}
               onAddMakerGroup={addMakerGroup}
               onRemoveMakerGroup={removeMakerGroup}
             />

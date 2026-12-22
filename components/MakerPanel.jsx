@@ -7,11 +7,10 @@ import { copyText, openWithExtensions } from './Snippet';
 import { StatGroup } from './TradeConfigRow';
 import { downloadBlob } from '@/lib/zip';
 import {
-  DEFAULT_TRADE_GROUP,
   GROUP_STATS_FILE,
   GROUP_STATS_URL,
   MAKER_CATEGORIES,
-  TRADE_GROUPS,
+  MAKER_FEATURE_GROUPS,
   buildPayloadMap,
   buildTradeSearchSnippet,
   disableStatGroups,
@@ -19,7 +18,6 @@ import {
   extractStatGroups,
   makerGroupCategory,
   mergeTradePayloads,
-  normalizeTradeGroup,
   parseTradePayloadJson,
   pickStatGroup,
   removeStatFilter,
@@ -248,10 +246,14 @@ function NewGroupModal({ open, defaultCategory, existingNames, statTexts, onSave
         onChange={(e) => setGroup(e.target.value)}
         className="w-full bg-bg border border-border text-text px-2.5 py-2 rounded-lg text-[13.5px]"
       >
-        {MAKER_CATEGORIES.map((c) => (
-          <option key={c} value={c}>
-            {c}
-          </option>
+        {MAKER_FEATURE_GROUPS.map((fg) => (
+          <optgroup key={fg.id} label={fg.label}>
+            {fg.categories.map((c) => (
+              <option key={c} value={c}>
+                {c}
+              </option>
+            ))}
+          </optgroup>
         ))}
       </select>
 
@@ -348,24 +350,22 @@ function NewGroupModal({ open, defaultCategory, existingNames, statTexts, onSave
 }
 
 /** Modal to save the merged payload as a new Trade config. */
-function SaveAsTradeModal({ open, defaultName, defaultGroup, onSave, onClose }) {
+function SaveAsTradeModal({ open, defaultName, onSave, onClose }) {
   const [name, setName] = useState('');
-  const [group, setGroup] = useState(DEFAULT_TRADE_GROUP);
   const [error, setError] = useState('');
 
   useEffect(() => {
     if (!open) return;
     setName(defaultName || '');
-    setGroup(normalizeTradeGroup(defaultGroup));
     setError('');
-  }, [open, defaultName, defaultGroup]);
+  }, [open, defaultName]);
 
   function save() {
     if (!name.trim()) {
       setError('Give the trade config a name.');
       return;
     }
-    onSave({ name: name.trim(), group: normalizeTradeGroup(group) });
+    onSave({ name: name.trim() });
   }
 
   return (
@@ -381,18 +381,6 @@ function SaveAsTradeModal({ open, defaultName, defaultGroup, onSave, onClose }) 
         placeholder="e.g. Bow + Add Damage"
         className="w-full bg-bg border border-border text-text px-2.5 py-2 rounded-lg text-[13.5px]"
       />
-      <label className="block text-[12.5px] text-muted mt-2.5 mb-1.5">Category</label>
-      <select
-        value={group}
-        onChange={(e) => setGroup(e.target.value)}
-        className="w-full bg-bg border border-border text-text px-2.5 py-2 rounded-lg text-[13.5px]"
-      >
-        {TRADE_GROUPS.map((g) => (
-          <option key={g} value={g}>
-            {g}
-          </option>
-        ))}
-      </select>
       {error ? <div className="text-[12.5px] text-red-400 mt-2">{error}</div> : null}
       <div className="flex justify-end gap-2 mt-4">
         <button
@@ -431,7 +419,8 @@ export function AdditionTab({
   onRemoveGroup,
 }) {
   const [openNames, setOpenNames] = useState(() => new Set());
-  const [category, setCategory] = useState(MAKER_CATEGORIES[0]);
+  const [featureId, setFeatureId] = useState(MAKER_FEATURE_GROUPS[0].id);
+  const [category, setCategory] = useState(MAKER_FEATURE_GROUPS[0].categories[0]);
   const [newOpen, setNewOpen] = useState(false);
 
   const countsByCategory = useMemo(() => {
@@ -444,10 +433,29 @@ export function AdditionTab({
     return counts;
   }, [groups]);
 
-  const categoryTabs = useMemo(
-    () => MAKER_CATEGORIES.filter((c) => c !== 'Other' || (countsByCategory.Other || 0) > 0),
-    [countsByCategory]
+  const countsByFeature = useMemo(() => {
+    const counts = {};
+    for (const fg of MAKER_FEATURE_GROUPS) {
+      counts[fg.id] = fg.categories.reduce((sum, c) => sum + (countsByCategory[c] || 0), 0);
+    }
+    return counts;
+  }, [countsByCategory]);
+
+  const activeFeature = useMemo(
+    () => MAKER_FEATURE_GROUPS.find((fg) => fg.id === featureId) || MAKER_FEATURE_GROUPS[0],
+    [featureId]
   );
+
+  const categoryTabs = useMemo(
+    () => activeFeature.categories.filter((c) => c !== 'Other' || (countsByCategory.Other || 0) > 0),
+    [activeFeature, countsByCategory]
+  );
+
+  function selectFeature(fg) {
+    setFeatureId(fg.id);
+    const visible = fg.categories.filter((c) => c !== 'Other' || (countsByCategory.Other || 0) > 0);
+    setCategory(visible[0] || fg.categories[0]);
+  }
 
   const visibleSaved = useMemo(
     () => saved.filter((g) => makerGroupCategory(g) === category),
@@ -496,27 +504,51 @@ export function AdditionTab({
 
   return (
     <>
-      <div className="flex items-center gap-1.5 flex-wrap pb-2.5 mb-3 border-b border-border">
-        {categoryTabs.map((cat) => {
-          const active = cat === category;
-          const count = countsByCategory[cat] || 0;
+      <div className="flex items-center gap-1.5 flex-wrap pb-2.5 mb-2.5 border-b border-border">
+        {MAKER_FEATURE_GROUPS.map((fg) => {
+          const active = fg.id === activeFeature.id;
+          const count = countsByFeature[fg.id] || 0;
           return (
             <button
-              key={cat}
+              key={fg.id}
               type="button"
-              onClick={() => setCategory(cat)}
-              className={`px-2.5 py-1 rounded-lg text-[12px] border flex items-center gap-1.5 transition-colors ${
+              onClick={() => selectFeature(fg)}
+              className={`px-3 py-1.5 rounded-lg text-[12.5px] border flex items-center gap-1.5 transition-colors ${
                 active
-                  ? 'bg-accent3/[0.16] border-accent3/40 text-text'
+                  ? 'bg-accent3/[0.16] border-accent3/40 text-text font-medium'
                   : 'border-transparent text-muted hover:text-text hover:bg-panel2'
               }`}
             >
-              <span>{cat}</span>
+              <span>{fg.label}</span>
               <span className="text-[11px] text-muted">{count}</span>
             </button>
           );
         })}
       </div>
+
+      {categoryTabs.length > 1 ? (
+        <div className="flex items-center gap-1.5 flex-wrap pb-2.5 mb-3 border-b border-border">
+          {categoryTabs.map((cat) => {
+            const active = cat === category;
+            const count = countsByCategory[cat] || 0;
+            return (
+              <button
+                key={cat}
+                type="button"
+                onClick={() => setCategory(cat)}
+                className={`px-2.5 py-1 rounded-lg text-[12px] border flex items-center gap-1.5 transition-colors ${
+                  active
+                    ? 'bg-accent3/[0.16] border-accent3/40 text-text'
+                    : 'border-transparent text-muted hover:text-text hover:bg-panel2'
+                }`}
+              >
+                <span>{cat}</span>
+                <span className="text-[11px] text-muted">{count}</span>
+              </button>
+            );
+          })}
+        </div>
+      ) : null}
 
       <div className="flex justify-between items-center gap-3 flex-wrap mb-2.5">
         <div className="text-[12.5px] text-muted">
@@ -759,9 +791,6 @@ export function ResultTab({
                 <span className="text-[14.5px] font-semibold text-text truncate">
                   {baseConfig.name}
                 </span>
-                <span className="text-[11px] px-1.5 py-0.5 rounded bg-bg border border-border text-muted">
-                  {normalizeTradeGroup(baseConfig.group)}
-                </span>
               </div>
             ) : (
               <div className="flex items-center gap-2 flex-wrap">
@@ -956,10 +985,9 @@ export function ResultTab({
       <SaveAsTradeModal
         open={saveAsOpen}
         defaultName={chosenNames}
-        defaultGroup={baseConfig ? baseConfig.group : DEFAULT_TRADE_GROUP}
-        onSave={({ name, group }) => {
+        onSave={({ name }) => {
           if (!activePayload || !onSaveAsNew) return;
-          onSaveAsNew({ name, group, payload: activePayload });
+          onSaveAsNew({ name, payload: activePayload });
           setSaveAsOpen(false);
           flashNotice(`Saved "${name}"`);
         }}
