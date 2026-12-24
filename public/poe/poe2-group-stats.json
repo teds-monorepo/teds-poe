@@ -13414,6 +13414,1518 @@
       "price": "asc"
     }
   },
+  "[Jewels] Ruby": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "type": "Ruby",
+      "stats": [
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_280731498",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2866361420",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1776411443",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2843214518",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4147897060",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_440490623",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2301718443",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3141070085",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1569101201",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3962278098",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2653955271",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3791899485",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1181419800",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1181501418",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1002362373",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3811191316",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_770672621",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1310194496",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2523933828",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3166958180",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_83050999",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1315743832",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3851254963",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_686254215",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1594812856",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_429143663",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_101878827",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2440073079",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2518900926",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        },
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_2637470878",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1459321413",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3556824919",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2968503605",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3377888098",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_565784293",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2480498143",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2112395885",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_44972811",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_872504239",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4095671657",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3119612865",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2709367754",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3292710273",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_239367161",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_680068163",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3374165039",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4159248054",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1316278494",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1869147066",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2720982137",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1876670776",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2745872050",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_202130147",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Jewels] Emerald": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "type": "Emerald",
+      "stats": [
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_624954515",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1303248024",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2843214518",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1585769763",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1852872083",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_169946467",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4188894176",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_627767961",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_440490623",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_427684353",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3141070085",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2106365538",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_21071013",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2231156303",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_818778753",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_712554801",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2487305362",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1839076647",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3759663284",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4045894391",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1200678966",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2527686725",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2696027455",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3596695232",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3028809864",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1569159338",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_234296660",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1805182458",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1697951953",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4245807640",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_859094198",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2158964500",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3127297696",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2518900926",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        },
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_1772247089",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3544800472",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_681332047",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4081947835",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1389754388",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3585532255",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1004011302",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3556824919",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3192728503",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1829102168",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1238227257",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1062710370",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_538241406",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1836676211",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3741323227",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3003542304",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_821241191",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4009879772",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2222186378",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3590792340",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2839066308",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1714971114",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2594634307",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1011760251",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2250533757",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2321178454",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3473929743",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2011656677",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1697447343",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_293638271",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3668351662",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_924253255",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1405298142",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3401186585",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1911237468",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3417757416",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3379340589",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3725547027",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2401517567",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3459470913",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1876670776",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2745872050",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Jewels] Sapphire": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "type": "Sapphire",
+      "stats": [
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_1303248024",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_280731498",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_736967255",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3291658075",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3417711605",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2118708619",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_440490623",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_153777645",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2353576063",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3586984690",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3141070085",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2482852589",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1782086450",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3174700878",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3791899485",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1589917703",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3787460122",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2527686725",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2974417149",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2941585404",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3067892458",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3973629633",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_101878827",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3127297696",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2440073079",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2518900926",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        },
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_1772247089",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2891184298",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3485067555",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3556824919",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1104825894",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3824372849",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_458438597",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1829102168",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1238227257",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4236566306",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_538241406",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_473429811",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3780644166",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2968503605",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3377888098",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2023107756",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1444556985",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1030153674",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_789117908",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3676141501",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3091578504",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3837707023",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1854213750",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1423639565",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2957407601",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1697447343",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_293638271",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3668351662",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3102607795",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3248607513",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3417757416",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3725547027",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2401517567",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3459470913",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
+  "[Jewels] Diamond": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "type": "Diamond",
+      "stats": [
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_624954515",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1303248024",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_280731498",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2866361420",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1776411443",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2843214518",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1585769763",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4147897060",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1852872083",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_169946467",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4188894176",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_627767961",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_736967255",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3291658075",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3417711605",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2118708619",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_440490623",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_427684353",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_153777645",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2353576063",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3586984690",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2301718443",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3141070085",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1569101201",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2482852589",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1782086450",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2106365538",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3962278098",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2653955271",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3174700878",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_21071013",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3791899485",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2231156303",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_818778753",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1181419800",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_712554801",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1181501418",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1002362373",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3811191316",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1589917703",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_770672621",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3787460122",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1310194496",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2487305362",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1839076647",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3759663284",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4045894391",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1200678966",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2523933828",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2527686725",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2696027455",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2974417149",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3166958180",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_83050999",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1315743832",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3851254963",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_686254215",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2941585404",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3067892458",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1594812856",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3973629633",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3596695232",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3028809864",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1569159338",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_234296660",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1805182458",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1697951953",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_429143663",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_101878827",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4245807640",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_859094198",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2158964500",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3127297696",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2440073079",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2518900926",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        },
+        {
+          "disabled": true,
+          "type": "count",
+          "filters": [
+            {
+              "id": "explicit.stat_1772247089",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3544800472",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2637470878",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_681332047",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1459321413",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2891184298",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4081947835",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1389754388",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3585532255",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3485067555",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1004011302",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3556824919",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3192728503",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1104825894",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3824372849",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_458438597",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1829102168",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1238227257",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1062710370",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4236566306",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_538241406",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1836676211",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3741323227",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3003542304",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_473429811",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3780644166",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2968503605",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3377888098",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_565784293",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2480498143",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_821241191",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4009879772",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2112395885",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2023107756",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1444556985",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_44972811",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_872504239",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2222186378",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3590792340",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2839066308",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1030153674",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_789117908",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1714971114",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2594634307",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3676141501",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4095671657",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1011760251",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3091578504",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3837707023",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1854213750",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3119612865",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1423639565",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2250533757",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2957407601",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2321178454",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3473929743",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2011656677",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1697447343",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2709367754",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3292710273",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_293638271",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3668351662",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_924253255",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_239367161",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_680068163",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3102607795",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3248607513",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1405298142",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3374165039",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4159248054",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1316278494",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3401186585",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1911237468",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1869147066",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2720982137",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3417757416",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3379340589",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3725547027",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2401517567",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3459470913",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1876670776",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2745872050",
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_202130147",
+              "disabled": true
+            }
+          ],
+          "value": {
+            "min": 1
+          }
+        }
+      ]
+    },
+    "sort": {
+      "price": "asc"
+    }
+  },
   "[Jewels] Time-Lost Ruby": {
     "query": {
       "status": {
