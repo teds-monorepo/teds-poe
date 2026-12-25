@@ -30,6 +30,7 @@ export default function SystemPanel({
   duoGroups,
   tripleGroups,
   socketFavorites,
+  waystoneRatings,
   poeLeague,
   onReplace,
 }) {
@@ -71,9 +72,19 @@ export default function SystemPanel({
         duoGroups,
         tripleGroups,
         socketFavorites,
+        waystoneRatings,
         poeLeague,
       }),
-    [tradeConfigs, makerGroups, exchangeCosts, duoGroups, tripleGroups, socketFavorites, poeLeague]
+    [
+      tradeConfigs,
+      makerGroups,
+      exchangeCosts,
+      duoGroups,
+      tripleGroups,
+      socketFavorites,
+      waystoneRatings,
+      poeLeague,
+    ]
   );
   const exportedText = useMemo(() => JSON.stringify(exported, null, 2), [exported]);
 

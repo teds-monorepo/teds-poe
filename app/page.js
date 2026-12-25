@@ -56,6 +56,7 @@ export default function PoePage() {
     tripleGroups,
     socketFavorites,
     expeditionRunes,
+    waystoneRatings,
     poeLeague,
     addTradeConfig,
     updateTradeConfig,
@@ -74,6 +75,7 @@ export default function PoePage() {
     toggleSocketFavorite,
     toggleExpeditionRune,
     clearExpeditionRunes,
+    setWaystoneRating,
     setPoeLeague,
     replacePoeData,
   } = usePoeData();
@@ -228,7 +230,13 @@ export default function PoePage() {
 
           {activeId === 'tablet' && <TabletPanel league={poeLeague} />}
 
-          {activeId === 'waystone' && <WaystonePanel league={poeLeague} />}
+          {activeId === 'waystone' && (
+            <WaystonePanel
+              league={poeLeague}
+              ratings={waystoneRatings}
+              onRate={setWaystoneRating}
+            />
+          )}
 
           {activeId === 'league' && (
             <LeaguePanel
@@ -250,6 +258,7 @@ export default function PoePage() {
               duoGroups={duoGroups}
               tripleGroups={tripleGroups}
               socketFavorites={socketFavorites}
+              waystoneRatings={waystoneRatings}
               poeLeague={poeLeague}
               onReplace={replacePoeData}
             />
